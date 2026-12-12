@@ -1,0 +1,1568 @@
+{
+ "version": 2,
+ "place": "marvel-street",
+ "land": "ioa-marvel",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 79017,
+  "glbBytes": 183172,
+  "encoding": "gzip",
+  "gpuBytes": 501934,
+  "kinds": {
+   "POSITION Int16 norm": 134040,
+   "NORMAL Int8 norm": 67020,
+   "COLOR_0 Uint8 norm": 67020,
+   "index": 96378,
+   "TEXCOORD_0 Float32": 2704,
+   "TEXCOORD_0 Uint16 norm": 732
+  },
+  "meshes": 22,
+  "primitives": 22,
+  "vertices": 22340,
+  "triangles": 16063,
+  "rawVertexBytes": 808408
+ },
+ "textures": [
+  {
+   "id": "ioa-marvel-street-silo-color",
+   "file": "ioa-marvel-street-silo-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-street-silo-color.top.ktx2",
+    "bytes": 680,
+    "width": 64,
+    "height": 512
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 3.12,
+   "upShare": 0,
+   "srcW": 64,
+   "srcH": 512,
+   "width": 64,
+   "height": 512,
+   "pxPerM": 59,
+   "srcPxPerM": 58.8,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 1084,
+   "gpu": {
+    "desktop": 43792,
+    "phone": 11024,
+    "astc4": 11024,
+    "etc2": 5512
+   }
+  },
+  {
+   "id": "ioa-marvel-street-flag-color",
+   "file": "ioa-marvel-street-flag-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-street-flag-color.top.ktx2",
+    "bytes": 3448,
+    "width": 256,
+    "height": 160
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 14.97,
+   "upShare": 0,
+   "srcW": 256,
+   "srcH": 160,
+   "width": 256,
+   "height": 160,
+   "pxPerM": 150,
+   "srcPxPerM": 150.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 2989,
+   "gpu": {
+    "desktop": 54704,
+    "phone": 13744,
+    "astc4": 13744,
+    "etc2": 6872
+   }
+  },
+  {
+   "id": "ioa-marvel-street-round-color",
+   "file": "ioa-marvel-street-round-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-street-round-color.top.ktx2",
+    "bytes": 653,
+    "width": 64,
+    "height": 512
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.12,
+   "upShare": 0,
+   "srcW": 64,
+   "srcH": 512,
+   "width": 64,
+   "height": 512,
+   "pxPerM": 65,
+   "srcPxPerM": 64.7,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 1031,
+   "gpu": {
+    "desktop": 43792,
+    "phone": 11024,
+    "astc4": 11024,
+    "etc2": 5512
+   }
+  },
+  {
+   "id": "ioa-marvel-street-skyline-left-color",
+   "file": "ioa-marvel-street-skyline-left-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-street-skyline-left-color.top.ktx2",
+    "bytes": 11440,
+    "width": 512,
+    "height": 552
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 9.09,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 548,
+   "width": 512,
+   "height": 552,
+   "pxPerM": 92,
+   "srcPxPerM": 92.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 15179,
+   "gpu": {
+    "desktop": 377392,
+    "phone": 94768,
+    "astc4": 94768,
+    "etc2": 94768
+   }
+  },
+  {
+   "id": "ioa-marvel-street-skyline-right-color",
+   "file": "ioa-marvel-street-skyline-right-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-street-skyline-right-color.top.ktx2",
+    "bytes": 9959,
+    "width": 512,
+    "height": 392
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 10.29,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 388,
+   "width": 512,
+   "height": 392,
+   "pxPerM": 96,
+   "srcPxPerM": 95.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 13664,
+   "gpu": {
+    "desktop": 268080,
+    "phone": 67376,
+    "astc4": 67376,
+    "etc2": 67376
+   }
+  },
+  {
+   "id": "ioa-marvel-street-goods-color",
+   "file": "ioa-marvel-street-goods-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-street-goods-color.top.ktx2",
+    "bytes": 5007,
+    "width": 256,
+    "height": 256
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.2,
+   "upShare": 0,
+   "srcW": 256,
+   "srcH": 256,
+   "width": 256,
+   "height": 256,
+   "pxPerM": 160,
+   "srcPxPerM": 160,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 5250,
+   "gpu": {
+    "desktop": 87408,
+    "phone": 21872,
+    "astc4": 21872,
+    "etc2": 10936
+   }
+  },
+  {
+   "id": "ioa-marvel-street-web-color",
+   "file": "ioa-marvel-street-web-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-street-web-color.top.ktx2",
+    "bytes": 19884,
+    "width": 256,
+    "height": 512
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.97,
+   "upShare": 0,
+   "srcW": 256,
+   "srcH": 512,
+   "width": 256,
+   "height": 512,
+   "pxPerM": 184,
+   "srcPxPerM": 184.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 16671,
+   "gpu": {
+    "desktop": 174800,
+    "phone": 43728,
+    "astc4": 43728,
+    "etc2": 43728
+   }
+  },
+  {
+   "id": "ioa-marvel-street-letters-shop-color",
+   "file": "ioa-marvel-street-letters-shop-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-street-letters-shop-color.top.ktx2",
+    "bytes": 10143,
+    "width": 512,
+    "height": 160
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.32,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 160,
+   "width": 512,
+   "height": 160,
+   "pxPerM": 174,
+   "srcPxPerM": 174.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 11320,
+   "gpu": {
+    "desktop": 109392,
+    "phone": 27472,
+    "astc4": 27472,
+    "etc2": 27472
+   }
+  },
+  {
+   "id": "ioa-marvel-street-plaque-color",
+   "file": "ioa-marvel-street-plaque-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-street-plaque-color.top.ktx2",
+    "bytes": 3968,
+    "width": 96,
+    "height": 512
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 12.07,
+   "upShare": 0,
+   "srcW": 96,
+   "srcH": 512,
+   "width": 96,
+   "height": 512,
+   "pxPerM": 197,
+   "srcPxPerM": 197.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 7661,
+   "gpu": {
+    "desktop": 65680,
+    "phone": 16528,
+    "astc4": 16528,
+    "etc2": 8264
+   }
+  },
+  {
+   "id": "ioa-marvel-street-letters-dime-color",
+   "file": "ioa-marvel-street-letters-dime-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-street-letters-dime-color.top.ktx2",
+    "bytes": 9128,
+    "width": 512,
+    "height": 128
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.22,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 128,
+   "width": 512,
+   "height": 128,
+   "pxPerM": 213,
+   "srcPxPerM": 213.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 9945,
+   "gpu": {
+    "desktop": 87440,
+    "phone": 21904,
+    "astc4": 21904,
+    "etc2": 21904
+   }
+  },
+  {
+   "id": "ioa-marvel-street-letters-shop-drum-color",
+   "file": "ioa-marvel-street-letters-shop-drum-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-street-letters-shop-drum-color.top.ktx2",
+    "bytes": 9401,
+    "width": 512,
+    "height": 160
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.29,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 160,
+   "width": 512,
+   "height": 160,
+   "pxPerM": 216,
+   "srcPxPerM": 216.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 10852,
+   "gpu": {
+    "desktop": 109392,
+    "phone": 27472,
+    "astc4": 27472,
+    "etc2": 27472
+   }
+  },
+  {
+   "id": "ioa-marvel-street-letters-pretzels-color",
+   "file": "ioa-marvel-street-letters-pretzels-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-street-letters-pretzels-color.top.ktx2",
+    "bytes": 53422,
+    "width": 1024,
+    "height": 600
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.26,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 600,
+   "width": 1024,
+   "height": 600,
+   "pxPerM": 150,
+   "srcPxPerM": 149.9,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 66045,
+   "gpu": {
+    "desktop": 820112,
+    "phone": 205712,
+    "astc4": 205712,
+    "etc2": 205712
+   }
+  },
+  {
+   "id": "ioa-marvel-street-letters-comics-color",
+   "file": "ioa-marvel-street-letters-comics-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-street-letters-comics-color.top.ktx2",
+    "bytes": 11923,
+    "width": 512,
+    "height": 128
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.04,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 128,
+   "width": 512,
+   "height": 128,
+   "pxPerM": 159,
+   "srcPxPerM": 158.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 12335,
+   "gpu": {
+    "desktop": 87440,
+    "phone": 21904,
+    "astc4": 21904,
+    "etc2": 10952
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-marvel-street",
+   "bounds": {
+    "min": [
+     -110.85,
+     1.55,
+     774.89
+    ],
+    "max": [
+     6.35,
+     17.92,
+     914.01
+    ]
+   },
+   "triangles": 834,
+   "vertices": 962,
+   "nodes": 235,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 12290,
+   "decodedBytes": 24320,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-marvel-street--paint--paint-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--membrane--membrane-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "membrane",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--look--silo-far",
+   "material": "ioa-marvel-street-silo",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "rough": 0.38,
+     "metal": 0.4
+    }
+   },
+   "mat": {
+    "roughness": 0.38,
+    "metalness": 0.4,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-street-silo-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--gloss--gloss-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0.05,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--look--flag-far",
+   "material": "ioa-marvel-street-flag",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "rough": 0.8,
+     "double": true
+    }
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-street-flag-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--matte--matte-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--look--round-far",
+   "material": "ioa-marvel-street-round",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "rough": 0.7
+    }
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-street-round-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--look--skyline-left-far",
+   "material": "ioa-marvel-street-skyline-left",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": true,
+     "rough": 0.85,
+     "glow": 0.1,
+     "double": true
+    }
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-street-skyline-left-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--look--skyline-right-far",
+   "material": "ioa-marvel-street-skyline-right",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": true,
+     "rough": 0.85,
+     "glow": 0.1,
+     "double": true
+    }
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-street-skyline-right-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--matte--matte-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--look--goods-near",
+   "material": "ioa-marvel-street-goods",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "glow": 0.18
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-street-goods-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--gloss--gloss-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0.05,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--look--web-near",
+   "material": "ioa-marvel-street-web",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": true,
+     "rough": 0.3,
+     "glow": 0.1
+    }
+   },
+   "mat": {
+    "roughness": 0.3,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-street-web-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--lit--lit-near",
+   "material": "ioa-marvel-street-lit",
+   "branch": "archetype",
+   "archetype": "lit",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#6f6555",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--look--letters-shop-near",
+   "material": "ioa-marvel-street-letters-shop",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": true,
+     "glow": 0.15
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-street-letters-shop-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--look--plaque-near",
+   "material": "ioa-marvel-street-plaque",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "glow": 0.12
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-street-plaque-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--look--letters-dime-near",
+   "material": "ioa-marvel-street-letters-dime",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": true,
+     "glow": 0.15
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-street-letters-dime-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street-letters-dime-back-near",
+   "material": "ioa-marvel-street-letters-dime-back",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#2a1410",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-street-letters-dime-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--look--letters-shop-drum-near",
+   "material": "ioa-marvel-street-letters-shop-drum",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": true,
+     "glow": 0.35
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-street-letters-shop-drum-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--look--letters-pretzels-near",
+   "material": "ioa-marvel-street-letters-pretzels",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": true,
+     "glow": 0.26
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-street-letters-pretzels-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--paint--paint-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-street--look--letters-comics-near",
+   "material": "ioa-marvel-street-letters-comics",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "glow": 0.15
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-street-letters-comics-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -62,
+   800
+  ],
+  "nearM": 240,
+  "nearPhoneM": 120,
+  "near": [
+   "ioa-marvel-street--matte--matte-near",
+   "ioa-marvel-street--look--goods-near",
+   "ioa-marvel-street--gloss--gloss-near",
+   "ioa-marvel-street--look--web-near",
+   "ioa-marvel-street--lit--lit-near",
+   "ioa-marvel-street--look--letters-shop-near",
+   "ioa-marvel-street--look--plaque-near",
+   "ioa-marvel-street--look--letters-dime-near",
+   "ioa-marvel-street-letters-dime-back-near",
+   "ioa-marvel-street--look--letters-shop-drum-near",
+   "ioa-marvel-street--look--letters-pretzels-near",
+   "ioa-marvel-street--paint--paint-near",
+   "ioa-marvel-street--look--letters-comics-near"
+  ],
+  "collisionId": "ioa-marvel-street",
+  "marks": [
+   {
+    "id": "shop-sign",
+    "c": [
+     -52.946154,
+     6.32,
+     775.6451920000001
+    ],
+    "n": [
+     0.4631,
+     -0.8863
+    ],
+    "w": 3
+   },
+   {
+    "id": "stark-l",
+    "c": [
+     -64.00457745883386,
+     14.92,
+     785.832230401495
+    ],
+    "n": [
+     -0.8005,
+     -0.5993
+    ],
+    "w": 0.5865671773348559
+   },
+   {
+    "id": "stark-r",
+    "c": [
+     -63.175712541166135,
+     14.92,
+     784.7251755985048
+    ],
+    "n": [
+     -0.8005,
+     -0.5993
+    ],
+    "w": 0.5865671773348559
+   },
+   {
+    "id": "striped",
+    "c": [
+     -63.358000000000004,
+     11.02,
+     785.4525
+    ],
+    "n": [
+     -0.8005,
+     -0.5993
+    ],
+    "w": 12.36360420751161
+   },
+   {
+    "id": "dime",
+    "c": [
+     -56.511565465808424,
+     6.069,
+     774.5459989824458
+    ],
+    "n": [
+     -0.3420201433256686,
+     -0.9396926207859084
+    ],
+    "w": 2.400000000000012
+   },
+   {
+    "id": "shop-drum",
+    "c": [
+     -45.70764072017103,
+     5.189,
+     782.6750462145105
+    ],
+    "n": [
+     0.9659258262890683,
+     -0.25881904510252074
+    ],
+    "w": 2.5
+   },
+   {
+    "id": "pretzels",
+    "c": [
+     -80.89601,
+     8.069966468950454,
+     794.70012
+    ],
+    "n": [
+     0.0283,
+     -0.9996
+    ],
+    "w": 6.6846471314497995
+   },
+   {
+    "id": "comics",
+    "c": [
+     -109.59339200000001,
+     6.317,
+     812.30552
+    ],
+    "n": [
+     -0.3212,
+     0.947
+    ],
+    "w": 2.9
+   }
+  ],
+  "mounts": [
+   {
+    "id": "striped-left",
+    "c": [
+     -60.01301795881896,
+     9.02,
+     780.4843089458072
+    ],
+    "n": [
+     -0.8005,
+     -0.5993
+    ],
+    "what": "none seen on this front in 2023-24 (the sunburst figure of photos 24-25 hangs on the shop to the east)"
+   },
+   {
+    "id": "silo-figure",
+    "c": [
+     -55.01652149879814,
+     8.818999999999999,
+     774.2678919226538
+    ],
+    "n": [
+     -0.3420201433256686,
+     -0.9396926207859084
+    ],
+    "what": "the yellow sunburst and the figure on the copper drum's left side (photos 24, 25)"
+   },
+   {
+    "id": "shop-sunburst",
+    "c": [
+     -47.62986609608526,
+     10.989,
+     777.715038927543
+    ],
+    "n": [
+     0.07323819712763169,
+     -0.9973144772244581
+    ],
+    "what": "the yellow sunburst cut-out and the figure on the shop's NW corner (photos 24, 25); 8.3j-b: on the lime cage over the old spot"
+   },
+   {
+    "id": "pretzels-arm",
+    "c": [
+     -83.42957,
+     8.969,
+     794.3281400000001
+    ],
+    "n": [
+     0.0283,
+     -0.9996
+    ],
+    "what": "the mechanical arm over the PRETZELS board (photo 25)"
+   },
+   {
+    "id": "comics-figures",
+    "c": [
+     -113.37491859164378,
+     5.117,
+     811.3808815049056
+    ],
+    "n": [
+     -0.3212,
+     0.947
+    ],
+    "what": "the cut-out figures either side of Comics (photo 22: a caped figure on the yellow wall left, a flying figure right)"
+   }
+  ],
+  "stats": {
+   "meshes": 22,
+   "tris": 16063,
+   "nearTris": 2652,
+   "farTris": 13411,
+   "colliders": 8,
+   "masses": 20,
+   "seams": 4
+  },
+  "bake": {
+   "split": 0,
+   "keys": {
+    "paint": 2,
+    "membrane": 1,
+    "gloss": 2,
+    "matte": 2,
+    "lit": 1
+   },
+   "looks": {
+    "tex": 13,
+    "plain": 1
+   },
+   "art": [
+    "ioa-marvel-street-silo",
+    "ioa-marvel-street-flag",
+    "ioa-marvel-street-round",
+    "ioa-marvel-street-goods",
+    "ioa-marvel-street-web"
+   ],
+   "canvases": 13,
+   "shared": 0
+  }
+ },
+ "bounds": {
+  "min": [
+   -112.03816223144531,
+   1.4474374055862427,
+   773.9569091796875
+  ],
+  "max": [
+   49.26599884033203,
+   20.969200134277344,
+   914
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

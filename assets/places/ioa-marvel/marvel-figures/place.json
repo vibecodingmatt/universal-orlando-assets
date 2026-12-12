@@ -1,0 +1,1696 @@
+{
+ "version": 2,
+ "place": "marvel-figures",
+ "land": "ioa-marvel",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 43218,
+  "glbBytes": 109728,
+  "encoding": "gzip",
+  "gpuBytes": 136982,
+  "kinds": {
+   "TEXCOORD_0 Float32": 27712,
+   "POSITION Int16 norm": 29646,
+   "COLOR_0 Uint8 norm": 14823,
+   "NORMAL Int8 norm": 14823,
+   "index": 14424,
+   "TEXCOORD_0 Uint16 norm": 5908
+  },
+  "meshes": 26,
+  "primitives": 26,
+  "vertices": 4941,
+  "triangles": 2404,
+  "rawVertexBytes": 217404
+ },
+ "textures": [
+  {
+   "id": "ioa-marvel-figures-board-a-color",
+   "file": "ioa-marvel-figures-board-a-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-figures-board-a-color.top.ktx2",
+    "bytes": 379267,
+    "width": 2048,
+    "height": 2048
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 0.13,
+   "upShare": 0,
+   "srcW": 2048,
+   "srcH": 2048,
+   "width": 2048,
+   "height": 2048,
+   "pxPerM": 83,
+   "srcPxPerM": 82.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 458739,
+   "gpu": {
+    "desktop": 5592432,
+    "phone": 1398128,
+    "astc4": 1398128,
+    "etc2": 1398128
+   }
+  },
+  {
+   "id": "ioa-marvel-figures-board-b-color",
+   "file": "ioa-marvel-figures-board-b-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-figures-board-b-color.top.ktx2",
+    "bytes": 146706,
+    "width": 1848,
+    "height": 832
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 1.9,
+   "upShare": 0,
+   "srcW": 1848,
+   "srcH": 832,
+   "width": 1848,
+   "height": 832,
+   "pxPerM": 83,
+   "srcPxPerM": 82.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 145874,
+   "gpu": {
+    "desktop": 2050912,
+    "phone": 513376,
+    "astc4": 513376,
+    "etc2": 513376
+   }
+  },
+  {
+   "id": "ioa-marvel-figures-pylon-color",
+   "file": "ioa-marvel-figures-pylon-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-figures-pylon-color.top.ktx2",
+    "bytes": 212777,
+    "width": 1360,
+    "height": 760
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0.04,
+   "upShare": 0,
+   "srcW": 1360,
+   "srcH": 760,
+   "width": 1360,
+   "height": 760,
+   "pxPerM": 114,
+   "srcPxPerM": 113.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 185120,
+   "gpu": {
+    "desktop": 1379520,
+    "phone": 345920,
+    "astc4": 345920,
+    "etc2": 345920
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-marvel-figures-plaza",
+   "bounds": {
+    "min": [
+     -91.8,
+     1.97,
+     767.68
+    ],
+    "max": [
+     -83.52,
+     8.29,
+     775.8
+    ]
+   },
+   "triangles": 120,
+   "vertices": 88,
+   "nodes": 39,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 1871,
+   "decodedBytes": 3272,
+   "encoding": "gzip"
+  },
+  {
+   "id": "ioa-marvel-figures-diner",
+   "bounds": {
+    "min": [
+     -70.05,
+     1.85,
+     770.05
+    ],
+    "max": [
+     -68.21,
+     4.26,
+     772.68
+    ]
+   },
+   "triangles": 20,
+   "vertices": 16,
+   "nodes": 3,
+   "kind": "scene",
+   "file": "collision-1.bvhz",
+   "bytes": 483,
+   "decodedBytes": 648,
+   "encoding": "gzip"
+  },
+  {
+   "id": "ioa-marvel-figures-street",
+   "bounds": {
+    "min": [
+     -89.14,
+     1.98,
+     795.39
+    ],
+    "max": [
+     -86.42,
+     4.29,
+     796.25
+    ]
+   },
+   "triangles": 10,
+   "vertices": 8,
+   "nodes": 1,
+   "kind": "scene",
+   "file": "collision-2.bvhz",
+   "bytes": 354,
+   "decodedBytes": 432,
+   "encoding": "gzip"
+  },
+  {
+   "id": "ioa-marvel-figures-doom",
+   "bounds": {
+    "min": [
+     -21.64,
+     2.05,
+     794.47
+    ],
+    "max": [
+     -20.46,
+     4.46,
+     795.64
+    ]
+   },
+   "triangles": 10,
+   "vertices": 8,
+   "nodes": 1,
+   "kind": "scene",
+   "file": "collision-3.bvhz",
+   "bytes": 351,
+   "decodedBytes": 432,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-marvel-figures-cafe4--fire--flame",
+   "material": "ioa-marvel-figures-fire",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "envMapIntensity": 1,
+     "graph": false,
+     "type": "MeshBasicNodeMaterial"
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-diner--paint--streamer",
+   "material": "ioa-marvel-figures-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-diner--paint--post",
+   "material": "ioa-marvel-figures-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-street--paint--bomb-trail",
+   "material": "ioa-marvel-figures-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-cafe4--board--board-a",
+   "material": "ioa-marvel-figures-board-a",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-cafe4--board--board-b",
+   "material": "ioa-marvel-figures-board-b",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-b-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-cafe4--ink--ink-a",
+   "material": "ioa-marvel-figures-ink-a",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-cafe4--ink--ink-b",
+   "material": "ioa-marvel-figures-ink-b",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-b-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-diner--board--board-a",
+   "material": "ioa-marvel-figures-board-a",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-diner--board--board-b",
+   "material": "ioa-marvel-figures-board-b",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-b-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-diner--ink--ink-a",
+   "material": "ioa-marvel-figures-ink-a",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-diner--ink--ink-b",
+   "material": "ioa-marvel-figures-ink-b",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-b-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-diner--back--board-back-a",
+   "material": "ioa-marvel-figures-back-a",
+   "branch": "archetype",
+   "archetype": "back",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-street--board--board-a",
+   "material": "ioa-marvel-figures-board-a",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-street--board--board-b",
+   "material": "ioa-marvel-figures-board-b",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-b-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-street--ink--ink-a",
+   "material": "ioa-marvel-figures-ink-a",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-street--ink--ink-b",
+   "material": "ioa-marvel-figures-ink-b",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-b-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-doom--board--board-a",
+   "material": "ioa-marvel-figures-board-a",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-doom--ink--ink-a",
+   "material": "ioa-marvel-figures-ink-a",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-doom--back--board-back-a",
+   "material": "ioa-marvel-figures-back-a",
+   "branch": "archetype",
+   "archetype": "back",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-storm--board--board-b",
+   "material": "ioa-marvel-figures-board-b",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-b-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-storm--ink--ink-b",
+   "material": "ioa-marvel-figures-ink-b",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-board-b-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-plaza--paint--cloud",
+   "material": "ioa-marvel-figures-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-plaza--pylon--pylon",
+   "material": "ioa-marvel-figures-pylon",
+   "branch": "archetype",
+   "archetype": "pylon",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-figures-pylon-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-plaza--paint--shard",
+   "material": "ioa-marvel-figures-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-figures-doom--paint--doom-seat",
+   "material": "ioa-marvel-figures-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -60,
+   775
+  ],
+  "nearM": 240,
+  "nearPhoneM": 120,
+  "plaza": [
+   -87.6,
+   771.6
+  ],
+  "hosts": [
+   {
+    "key": "plaza",
+    "meshes": [
+     "ioa-marvel-figures-plaza--paint--cloud",
+     "ioa-marvel-figures-plaza--pylon--pylon",
+     "ioa-marvel-figures-plaza--paint--shard"
+    ],
+    "near": [
+     "ioa-marvel-figures-plaza--paint--cloud",
+     "ioa-marvel-figures-plaza--pylon--pylon",
+     "ioa-marvel-figures-plaza--paint--shard"
+    ],
+    "parts": [
+     "ioa-marvel-figures-plaza"
+    ],
+    "closes": [
+     [
+      -90.14318376190789,
+      771.0594296038738,
+      -0.20791169081775912,
+      0.9781476007338057,
+      0.77,
+      0.53
+     ],
+     [
+      -84.27130219296696,
+      770.5184405196877,
+      -0.30901699437494734,
+      -0.9510565162951536,
+      0.77,
+      0.53
+     ],
+     [
+      -87.49530150989249,
+      768.6018275189427,
+      -0.9993908270190958,
+      -0.03489949670250114,
+      0.77,
+      0.53
+     ],
+     [
+      -86.67294901687515,
+      774.4531695488855,
+      0.9510565162951535,
+      -0.30901699437494745,
+      0.77,
+      0.53
+     ],
+     [
+      -89.61872771997932,
+      775.3966746492935,
+      0.8829475928589271,
+      0.46947156278589053,
+      1,
+      0.35
+     ],
+     [
+      -91.44082202893632,
+      773.6422012981186,
+      0.46947156278589103,
+      0.8829475928589268,
+      0.9,
+      0.33999999999999997
+     ],
+     [
+      -83.95339318652736,
+      769.3213471637972,
+      -0.5299192642332059,
+      -0.8480480961564254,
+      0.9500000000000001,
+      0.35
+     ],
+     [
+      -89.97656983975067,
+      768.076590316641,
+      -0.8290375725550414,
+      0.5591929034707472,
+      0.85,
+      0.32999999999999996
+     ]
+    ],
+    "marks": [
+     {
+      "id": "plaza-pylons",
+      "c": [
+       -90.14318376190789,
+       4.835308546013259,
+       771.0594296038738
+      ],
+      "n": [
+       -0.9781476007338057,
+       -0.20791169081775912
+      ],
+      "w": 2.4,
+      "h": 3.2,
+      "what": "a painted hero pylon on the meet plaza (SMT 1:20-1:40)"
+     }
+    ]
+   },
+   {
+    "key": "cafe4",
+    "meshes": [
+     "ioa-marvel-figures-cafe4--board--board-a",
+     "ioa-marvel-figures-cafe4--board--board-b",
+     "ioa-marvel-figures-cafe4--ink--ink-a",
+     "ioa-marvel-figures-cafe4--ink--ink-b",
+     "ioa-marvel-figures-cafe4--fire--flame"
+    ],
+    "near": [],
+    "parts": [],
+    "closes": [],
+    "marks": [
+     {
+      "id": "cafe4-fantastic-four",
+      "c": [
+       -16.327630870174094,
+       10.91,
+       735.7163405570257
+      ],
+      "n": [
+       -0.24361501178602255,
+       -0.9698720152847468
+      ],
+      "w": 8.7,
+      "h": 3.2,
+      "what": "the Thing, Mister Fantastic and the Invisible Woman on the terrace canopy (SIW 2:22, EO 16:44)"
+     },
+     {
+      "id": "cafe4-torch",
+      "c": [
+       -34.80424553264132,
+       5.585000000000001,
+       741.3235332629831
+      ],
+      "n": [
+       -0.24361501178602255,
+       -0.9698720152847468
+      ],
+      "w": 3.6,
+      "h": 1.8250000000000002,
+      "what": "the Human Torch diving head-first out of his flame into the 4 ring (EO 16:44)"
+     },
+     {
+      "id": "cafe4-kingpin",
+      "c": [
+       -42.41584407999379,
+       10.01,
+       758.7793965187356
+      ],
+      "n": [
+       -0.7348,
+       -0.6783
+      ],
+      "w": 7.199999999999999,
+      "h": 2.55,
+      "what": "the crime boss with his fist and flying tokens over the ARCADE (EO 16:44)"
+     }
+    ]
+   },
+   {
+    "key": "diner",
+    "meshes": [
+     "ioa-marvel-figures-diner--board--board-a",
+     "ioa-marvel-figures-diner--board--board-b",
+     "ioa-marvel-figures-diner--ink--ink-a",
+     "ioa-marvel-figures-diner--ink--ink-b",
+     "ioa-marvel-figures-diner--paint--streamer",
+     "ioa-marvel-figures-diner--paint--post",
+     "ioa-marvel-figures-diner--back--board-back-a"
+    ],
+    "near": [],
+    "parts": [
+     "ioa-marvel-figures-diner"
+    ],
+    "closes": [
+     [
+      -68.98267716939272,
+      771.0813648792954,
+      0.46478758850471363,
+      -0.8854222142977739,
+      0.4,
+      0.4
+     ],
+     [
+      -69.13140919771422,
+      771.3646999878707,
+      0.46478758850471363,
+      -0.8854222142977739,
+      1.4000000000000001,
+      0.44999999999999996
+     ]
+    ],
+    "marks": [
+     {
+      "id": "diner-modok",
+      "c": [
+       -122.7760476383709,
+       8.6923360317175,
+       799.5293182840145
+      ],
+      "n": [
+       0.8853656986865105,
+       0.46489523506844765
+      ],
+      "w": 8.06,
+      "h": 3.2175000000000002,
+      "what": "the floating head in his chair out of a burst, the thrown shield beside him (SMT 0:30-0:40)"
+     },
+     {
+      "id": "diner-captain",
+      "c": [
+       -110.44959882949574,
+       7.429999999999999,
+       779.3852160685772
+      ],
+      "n": [
+       -0.1297,
+       0.9916
+      ],
+      "w": 8,
+      "h": 2.3,
+      "what": "Captain America flying from the blue slab (photo 20, SMT 0:30-0:40)"
+     },
+     {
+      "id": "diner-electro",
+      "c": [
+       -99.12733589966236,
+       8.09,
+       779.5906707023204
+      ],
+      "n": [
+       0.484809620246337,
+       0.8746197071393959
+      ],
+      "w": 4.9,
+      "h": 2.3,
+      "what": "the electric villain crouched on the FRUIT drum (SMT 1:18-1:22)"
+     },
+     {
+      "id": "shop-wolverine",
+      "c": [
+       -66.249726148985,
+       6.406359853142112,
+       765.8750822592245
+      ],
+      "n": [
+       0.8854222142977739,
+       0.46478758850471363
+      ],
+      "w": 15.3,
+      "h": 4.35,
+      "what": "the clawed figure pouncing along the promenade face by the glass-block STORE tower (SMT 2:18-2:24, 3:40, EO 16:00)"
+     },
+     {
+      "id": "shop-snacks-burst",
+      "c": [
+       -74.525,
+       6.1066240000000045,
+       773.1504809471617
+      ],
+      "n": [
+       0.8660254037844387,
+       0.4999999999999998
+      ],
+      "w": 5.3,
+      "h": 1.45,
+      "what": "the explosion over SNACKS & DRINKS on the green kiosk, facing the promenade junction (SMT 2:14-2:18)"
+     },
+     {
+      "id": "shop-rogue",
+      "c": [
+       -75.16913493883791,
+       6.585,
+       764.6374630733944
+      ],
+      "n": [
+       -0.5785,
+       0.8157
+      ],
+      "w": 10.899999999999999,
+      "h": 4.574999999999999,
+      "what": "the flier on the plaza face just west of the STORE tower (SMT 1:14-1:16)"
+     },
+     {
+      "id": "shop-profx",
+      "c": [
+       -57.241953044946875,
+       10.605,
+       752.4949893702161
+      ],
+      "n": [
+       0.858,
+       0.5136
+      ],
+      "w": 5,
+      "h": 2.125,
+      "what": "the professor in his yellow hover chair over the STORE blade (SMT 4:04-4:08)"
+     }
+    ]
+   },
+   {
+    "key": "street",
+    "meshes": [
+     "ioa-marvel-figures-street--board--board-a",
+     "ioa-marvel-figures-street--board--board-b",
+     "ioa-marvel-figures-street--ink--ink-a",
+     "ioa-marvel-figures-street--ink--ink-b",
+     "ioa-marvel-figures-street--paint--bomb-trail"
+    ],
+    "near": [],
+    "parts": [
+     "ioa-marvel-figures-street"
+    ],
+    "closes": [
+     [
+      -87.77812099347288,
+      795.8218629099302,
+      -0.9785220902907281,
+      -0.20614198702123723,
+      1.4500000000000002,
+      0.25
+     ]
+    ],
+    "marks": [
+     {
+      "id": "street-goblin",
+      "c": [
+       -47.5458914998697,
+       10.989,
+       775.5695906603526
+      ],
+      "n": [
+       -0.8660254037844386,
+       -0.5000000000000001
+      ],
+      "w": 7.4,
+      "h": 3.1,
+      "what": "the goblin on his glider and the burst on the yellow shop (photos 24, 25)"
+     },
+     {
+      "id": "street-silo-bomb",
+      "c": [
+       -55.406282653055364,
+       10.368999999999998,
+       773.9206366237279
+      ],
+      "n": [
+       -0.9063077870366499,
+       -0.4226182617406996
+      ],
+      "w": 2.5,
+      "h": 0.95,
+      "what": "the pumpkin bomb on the copper silo (photos 24, 25)"
+     },
+     {
+      "id": "comics-magneto",
+      "c": [
+       -109.75980762113534,
+       8.517,
+       797.4499999999999
+      ],
+      "n": [
+       -0.8660254037844384,
+       0.5000000000000004
+      ],
+      "w": 4.8,
+      "h": 3.1,
+      "what": "the caped master of magnetism at Comics (photo 22, SMT 0:30-0:40)"
+     },
+     {
+      "id": "comics-submariner",
+      "c": [
+       -107.15156859164378,
+       6.717,
+       815.6035815049055
+      ],
+      "n": [
+       -0.3212,
+       0.947
+      ],
+      "w": 4.5,
+      "h": 1.2,
+      "what": "the swimmer flying in on the right of the Comics door (photo 22)"
+     },
+     {
+      "id": "comics-swirl",
+      "c": [
+       -108.96956332158483,
+       7.159,
+       800.9894652543237
+      ],
+      "n": [
+       -0.9747860654927257,
+       -0.22314149439584585
+      ],
+      "w": 4.800000000000001,
+      "h": 2.388,
+      "what": "the big blue-purple swirl on the Comics block's west face (SMT 0:28-0:36)"
+     },
+     {
+      "id": "street-docock",
+      "c": [
+       -87.72301062934771,
+       4.463999999999999,
+       795.8028143465726
+      ],
+      "n": [
+       0.20614198702123723,
+       -0.9785220902907281
+      ],
+      "w": 3.6,
+      "h": 2.475,
+      "what": "the eight-armed scientist by PRETZELS (SMT 1:06-1:10)"
+     },
+     {
+      "id": "street-doc-reach",
+      "c": [
+       -83.68212224,
+       10.693999999999999,
+       794.17092973
+      ],
+      "n": [
+       0.0283,
+       -0.9996
+      ],
+      "w": 2.5,
+      "h": 1.4749999999999996,
+      "what": "the long arm's claw and burst over PRETZELS (photo 25, SMT 1:06-1:10)"
+     }
+    ]
+   },
+   {
+    "key": "doom",
+    "meshes": [
+     "ioa-marvel-figures-doom--board--board-a",
+     "ioa-marvel-figures-doom--ink--ink-a",
+     "ioa-marvel-figures-doom--back--board-back-a",
+     "ioa-marvel-figures-doom--paint--doom-seat"
+    ],
+    "near": [
+     "ioa-marvel-figures-doom--paint--doom-seat"
+    ],
+    "parts": [
+     "ioa-marvel-figures-doom"
+    ],
+    "closes": [
+     [
+      -21.049843,
+      795.0539165,
+      -0.76154,
+      0.64812,
+      0.55,
+      0.475
+     ]
+    ],
+    "marks": [
+     {
+      "id": "doom-test-seat",
+      "c": [
+       -20.9753092,
+       4.451216454136265,
+       795.1414936
+      ],
+      "n": [
+       -0.64812,
+       -0.76154
+      ],
+      "w": 0.6,
+      "h": 0.33,
+      "what": "the green TEST THIS SEAT sign over the test seat beside Doom's door (photo 18, SMT 3:14-3:16)"
+     }
+    ]
+   },
+   {
+    "key": "storm",
+    "meshes": [
+     "ioa-marvel-figures-storm--board--board-b",
+     "ioa-marvel-figures-storm--ink--ink-b"
+    ],
+    "near": [],
+    "parts": [],
+    "closes": [],
+    "marks": [
+     {
+      "id": "storm-force-storm",
+      "c": [
+       26.81169864601935,
+       7.52,
+       750.0593917867711
+      ],
+      "n": [
+       -0.6691306063588581,
+       -0.7431448254773944
+      ],
+      "w": 4.1819999999999995,
+      "h": 2.55,
+      "what": "Storm sweeping down over the canopy beside the board (SMT 5:50-6:00)"
+     }
+    ]
+   }
+  ],
+  "empty": [
+   {
+    "id": "mount-shop-crown",
+    "why": "nothing known on the candy dome's top"
+   },
+   {
+    "id": "comics-kneeling",
+    "why": "the kneeling white-haired figure by the gear on the yellow wall (photo 22): not identified with confidence from the photos, so left empty rather than guessed"
+   },
+   {
+    "id": "comics-west-swirl-figure",
+    "why": "8.3k-c-a: the orange-red figure with black-striped limbs diving head-first down the swirl (SMT 0:28-0:36, photo 22): still not identified with confidence from SMT 0:26-0:41 and photo 22, so the swirl is built as plain shapes and its figure left out"
+   },
+   {
+    "id": "doom-door-figure",
+    "why": "8.3k-c-b: the painted blue armored figure on a purple and lime burst left of Doom's door (photo 18, SMT 3:14) is not identified with confidence from any frame: left out rather than guessed"
+   }
+  ],
+  "stats": {
+   "meshes": 20,
+   "tris": 2404,
+   "boards": 21,
+   "ribbons": 3,
+   "pylons": 4,
+   "shards": 4,
+   "colliders": 12,
+   "atlasPx": 7128448
+  },
+  "pages": [
+   {
+    "id": "ioa-marvel-figures-a",
+    "width": 2048,
+    "height": 2048,
+    "pieces": [
+     "modok",
+     "ff-front",
+     "hobgoblin",
+     "magneto",
+     "rogue",
+     "wolverine",
+     "kingpin",
+     "docock",
+     "comics-swirl",
+     "snacks-burst",
+     "submariner",
+     "silo-bomb",
+     "doom-test-seat",
+     "doc-reach"
+    ]
+   },
+   {
+    "id": "ioa-marvel-figures-b",
+    "width": 1848,
+    "height": 832,
+    "pieces": [
+     "doc-arms",
+     "captain",
+     "electro",
+     "ff-back",
+     "torch",
+     "storm",
+     "profx"
+    ]
+   }
+  ],
+  "bake": {
+   "atlas": [
+    2048,
+    2976
+   ],
+   "parts": [
+    "ioa-marvel-figures-plaza",
+    "ioa-marvel-figures-diner",
+    "ioa-marvel-figures-street",
+    "ioa-marvel-figures-doom"
+   ],
+   "doomMarks": 10
+  }
+ },
+ "bounds": {
+  "min": [
+   -124.77352905273438,
+   1.95635986328125,
+   734.6566162109375
+  ],
+  "max": [
+   28.459293365478516,
+   14.338041305541992,
+   816.3262939453125
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

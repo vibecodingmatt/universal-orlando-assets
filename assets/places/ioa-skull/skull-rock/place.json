@@ -1,0 +1,1542 @@
+{
+ "version": 2,
+ "place": "skull-rock",
+ "land": "ioa-skull",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 2333758,
+  "glbBytes": 2935908,
+  "encoding": "gzip",
+  "gpuBytes": 8750194,
+  "kinds": {
+   "POSITION Int16 norm": 1252404,
+   "NORMAL Int8 norm": 626202,
+   "COLOR_0 Uint16 norm": 1252404,
+   "index": 4059540,
+   "_NLEN Uint16 norm": 307240
+  },
+  "meshes": 8,
+  "primitives": 10,
+  "vertices": 208734,
+  "triangles": 415564,
+  "rawVertexBytes": 8128904,
+  "shaped": {
+   "ioa-skull-face-rock": {
+    "normalLength": 16
+   }
+  }
+ },
+ "textures": [],
+ "collision": [
+  {
+   "id": "ioa-skull-rock",
+   "bounds": {
+    "min": [
+     -394.55,
+     3.1,
+     901.53
+    ],
+    "max": [
+     -322.18,
+     13.33,
+     929.88
+    ]
+   },
+   "triangles": 13968,
+   "vertices": 7330,
+   "nodes": 3993,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 182812,
+   "decodedBytes": 299792,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-skull-rock-sign",
+   "material": "ioa-skull-rock-blocks",
+   "branch": "archetype",
+   "archetype": "blocks",
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-skull-rock-arch",
+   "material": "ioa-skull-rock-blocks",
+   "branch": "archetype",
+   "archetype": "blocks",
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-skull-rock-queue",
+   "material": "ioa-skull-rock-blocks",
+   "branch": "archetype",
+   "archetype": "blocks",
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-skull-rock-east",
+   "material": "ioa-skull-rock-blocks",
+   "branch": "archetype",
+   "archetype": "blocks",
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-skull-face-rock",
+   "material": "ioa-skull-face-rock",
+   "branch": "archetype",
+   "archetype": "face",
+   "normalLength": 16,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.97,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-skull-face-fangs",
+   "material": "ioa-skull-face-fang",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.97,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-skull-face-torches",
+   "material": "ioa-skull-face-wood",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-skull-face-flames",
+   "material": "ioa-skull-face-flame",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "envMapIntensity": 1,
+     "graph": false,
+     "type": "MeshBasicNodeMaterial"
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -367.058,
+   912.687
+  ],
+  "collisionId": "ioa-skull-rock",
+  "marks": [
+   {
+    "name": "sign-letters",
+    "kind": "letters",
+    "at": [
+     -376.119,
+     6.724,
+     904.422
+    ],
+    "out": [
+     -0.0872,
+     0,
+     -0.9962
+    ],
+    "note": "8.5j: SKULL ISLAND / REIGN OF KONG carved on the flat face (photo 12): its middle; the face 2.78 m wide by 2.15 m, tilted back 3 degrees (8.5j-a: the photos' size)",
+    "size": [
+     2.78,
+     2.15
+    ]
+   },
+   {
+    "name": "sign-skulls",
+    "kind": "skulls",
+    "at": [
+     -376.166,
+     5.824,
+     904.005
+    ],
+    "out": [
+     -0.0872,
+     0,
+     -0.9962
+    ],
+    "note": "8.5j: the skull heap on the ledge under the letters (photos 12-14), 3.4 m along"
+   },
+   {
+    "name": "sign-lantern",
+    "kind": "mount",
+    "at": [
+     -373.698,
+     7.074,
+     903.989
+    ],
+    "out": [
+     -0.0872,
+     0,
+     -0.9962
+    ],
+    "note": "8.5j-a: where 8.5j's lantern hangs on its post at the sign rock's east side (photo 12 has one lantern; kind mount, not lantern, so 8.5k hangs no second one here: it stood in front of the S from the walk east of it)"
+   },
+   {
+    "name": "arch-lantern-west",
+    "kind": "lantern",
+    "at": [
+     -383.5,
+     7.214,
+     911.8
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ],
+    "note": "8.5k: a lantern under the span's west lip"
+   },
+   {
+    "name": "arch-lantern-east",
+    "kind": "lantern",
+    "at": [
+     -374.7,
+     7.214,
+     911.8
+    ],
+    "out": [
+     0,
+     0,
+     -1
+    ],
+    "note": "8.5k: a lantern under the span's east lip"
+   },
+   {
+    "name": "face-mouth",
+    "kind": "mount",
+    "at": [
+     -367.117,
+     8.939,
+     911.564
+    ],
+    "out": [
+     -0.0523,
+     0,
+     -0.9986
+    ],
+    "note": "8.5e-a: the mouth's top middle under the teeth (15 ft 11 in)"
+   },
+   {
+    "name": "face-brow",
+    "kind": "mount",
+    "at": [
+     -367.164,
+     11.388,
+     910.665
+    ],
+    "out": [
+     -0.0523,
+     0,
+     -0.9986
+    ],
+    "note": "8.5e-a: the brow ridge's front over the eyes"
+   },
+   {
+    "name": "face-eye-west",
+    "kind": "mount",
+    "at": [
+     -368.503,
+     10.621,
+     911.862
+    ],
+    "out": [
+     -0.0523,
+     0,
+     -0.9986
+    ],
+    "note": "8.5e-a: the west eye socket's hollow (8.5e-l: set apart)"
+   },
+   {
+    "name": "face-eye-east",
+    "kind": "mount",
+    "at": [
+     -365.707,
+     10.621,
+     911.715
+    ],
+    "out": [
+     -0.0523,
+     0,
+     -0.9986
+    ],
+    "note": "8.5e-a: the east eye socket's hollow (8.5e-l: set apart)"
+   },
+   {
+    "name": "face-torch-west",
+    "kind": "torch",
+    "at": [
+     -370.523,
+     9.382,
+     915.64
+    ],
+    "out": [
+     -0.0523,
+     0,
+     -0.9986
+    ],
+    "note": "8.5e-a / 8.5k: the torch west of the mouth, behind 8.5c's wall (photo 08); 8.5e-i: stepped back with the wall in the moved frame"
+   },
+   {
+    "name": "face-torch-east",
+    "kind": "torch",
+    "at": [
+     -364.11,
+     10.238,
+     910.692
+    ],
+    "out": [
+     -0.0523,
+     0,
+     -0.9986
+    ],
+    "note": "8.5e-a / 8.5k: the torch east of the mouth (photo 08); 8.5e-j: its flame out of the east cheek's front, the short pole's foot in e7 (07, 08)"
+   },
+   {
+    "name": "face-room-daylight",
+    "kind": "opening",
+    "at": [
+     -365.36,
+     6.192,
+     914.325
+    ],
+    "out": [
+     -0.0523,
+     0,
+     -0.9986
+    ],
+    "note": "8.5e-a for 8.5d-b: the dark room's east wall and back, where photo 07 and 4KU 11:07-11:10 show daylight and bamboo at the left inside the mouth (the outdoor queue court); 8.5d-b opened it: the court (tools/geo/ioa_skull_court.py)"
+   },
+   {
+    "name": "queue-lantern",
+    "kind": "lantern",
+    "at": [
+     -390.557,
+     7.131,
+     924.331
+    ],
+    "out": [
+     -0.6691,
+     0,
+     -0.7431
+    ],
+    "note": "8.5k: a lantern at the queue's walk-facing rock (photo 18)"
+   }
+  ],
+  "eyes": [
+   [
+    -384,
+    4.3,
+    910.6
+   ],
+   [
+    -384,
+    4.32,
+    911.8
+   ],
+   [
+    -384,
+    4.33,
+    913
+   ],
+   [
+    -382.5,
+    4.31,
+    910.6
+   ],
+   [
+    -382.5,
+    4.32,
+    911.8
+   ],
+   [
+    -382.5,
+    4.33,
+    913
+   ],
+   [
+    -381,
+    4.3,
+    910.6
+   ],
+   [
+    -381,
+    4.31,
+    911.8
+   ],
+   [
+    -381,
+    4.34,
+    913
+   ],
+   [
+    -379.5,
+    4.29,
+    910.6
+   ],
+   [
+    -379.5,
+    4.3,
+    911.8
+   ],
+   [
+    -379.5,
+    4.37,
+    913
+   ],
+   [
+    -378,
+    4.29,
+    910.6
+   ],
+   [
+    -378,
+    4.3,
+    911.8
+   ],
+   [
+    -378,
+    4.4,
+    913
+   ],
+   [
+    -376.5,
+    4.29,
+    910.6
+   ],
+   [
+    -376.5,
+    4.33,
+    911.8
+   ],
+   [
+    -376.5,
+    4.44,
+    913
+   ],
+   [
+    -375,
+    4.29,
+    910.6
+   ],
+   [
+    -375,
+    4.34,
+    911.8
+   ],
+   [
+    -375,
+    4.44,
+    913
+   ],
+   [
+    -373.5,
+    4.29,
+    910.6
+   ],
+   [
+    -373.5,
+    4.34,
+    911.8
+   ],
+   [
+    -373.5,
+    4.4,
+    913
+   ],
+   [
+    -372,
+    4.33,
+    910.6
+   ],
+   [
+    -372,
+    4.36,
+    911.8
+   ],
+   [
+    -372,
+    4.38,
+    913
+   ],
+   [
+    -367.25,
+    4.18,
+    909.09
+   ],
+   [
+    -367.01,
+    4.2,
+    911.68
+   ],
+   [
+    -366.95,
+    4.17,
+    914.68
+   ],
+   [
+    -370.48,
+    4.14,
+    908.46
+   ],
+   [
+    -362.68,
+    4.24,
+    908.25
+   ],
+   [
+    -360.7,
+    4.21,
+    909.85
+   ],
+   [
+    -362.29,
+    4.44,
+    918.02
+   ],
+   [
+    -366.02,
+    4.45,
+    921.79
+   ],
+   [
+    -370.09,
+    4.45,
+    925.92
+   ],
+   [
+    -364.63,
+    4.37,
+    918.04
+   ],
+   [
+    -367.19,
+    4.39,
+    920.63
+   ],
+   [
+    -371.26,
+    4.41,
+    924.76
+   ],
+   [
+    -367.03,
+    4.3,
+    918.05
+   ],
+   [
+    -368.4,
+    4.34,
+    919.44
+   ],
+   [
+    -372.47,
+    4.38,
+    923.57
+   ],
+   [
+    -369.93,
+    4.3,
+    918.07
+   ],
+   [
+    -369.93,
+    4.3,
+    918.07
+   ],
+   [
+    -373.93,
+    4.36,
+    922.13
+   ],
+   [
+    -357.94,
+    4.4,
+    918.87
+   ],
+   [
+    -360.15,
+    4.38,
+    916.7
+   ],
+   [
+    -369.87,
+    4.27,
+    916.59
+   ]
+  ],
+  "masses": [
+   {
+    "id": "sign",
+    "group": "sign",
+    "name": "the sign rock w985239022 (its carved face plain for 8.5j)",
+    "est": "position from the lidar mass and OSM; the top cut to its photographed outline from 10 and 16 (8.5e-n-f: 16 ft on the carved face, 17 ft 5 in at the peak behind it; lidar 22-26 ft is canopy over it); the carved face about 9 ft wide from photos 09, 10 and 15 against the guests (8.5j-a)",
+    "ring": [
+     [
+      -378.74,
+      904.92
+     ],
+     [
+      -380.62,
+      905.27
+     ],
+     [
+      -380.59,
+      905.61
+     ],
+     [
+      -381.13,
+      905.75
+     ],
+     [
+      -380.84,
+      907.17
+     ],
+     [
+      -380.66,
+      907.18
+     ],
+     [
+      -380.63,
+      909.12
+     ],
+     [
+      -379.03,
+      909.14
+     ],
+     [
+      -379.29,
+      909.24
+     ],
+     [
+      -379.04,
+      910.22
+     ],
+     [
+      -377.41,
+      909.83
+     ],
+     [
+      -377.35,
+      909.93
+     ],
+     [
+      -375.23,
+      909.72
+     ],
+     [
+      -375.13,
+      910.01
+     ],
+     [
+      -373.57,
+      909.68
+     ],
+     [
+      -372.13,
+      909.75
+     ],
+     [
+      -372.07,
+      908.56
+     ],
+     [
+      -374.02,
+      908.53
+     ],
+     [
+      -374.32,
+      905.09
+     ],
+     [
+      -374.44,
+      904.43
+     ],
+     [
+      -374.82,
+      904.44
+     ],
+     [
+      -374.81,
+      903.84
+     ],
+     [
+      -376.9,
+      903.71
+     ],
+     [
+      -376.96,
+      904.22
+     ],
+     [
+      -378.51,
+      904.24
+     ],
+     [
+      -378.71,
+      904.4
+     ]
+    ]
+   },
+   {
+    "id": "arch",
+    "group": "arch",
+    "name": "the rock span over the walk's south band (the sign rock to the station front)",
+    "est": "spans, piers and headroom from the lidar's tops over the band; underside est",
+    "ring": [
+     [
+      -378.25,
+      908.99
+     ],
+     [
+      -381.21,
+      909.11
+     ],
+     [
+      -381.05,
+      914.79
+     ],
+     [
+      -377.69,
+      914.88
+     ],
+     [
+      -376.86,
+      914.79
+     ],
+     [
+      -376.83,
+      909.15
+     ]
+    ]
+   },
+   {
+    "id": "face",
+    "group": "face",
+    "name": "the skull-face rock's footprint (8.5e and 8.5e-a sculpt it: src/world/ioa-skull-face-geom.ts)",
+    "est": "the bearing (357, 8.5e-n-d: the fang pairs in photos 16 and 10, +- 5), the mouth's size and the room's depth (photos 07, 08; 4KU 11:07); set back behind 8.5c's wall",
+    "ring": [
+     [
+      -365.14,
+      908.52
+     ],
+     [
+      -378.13,
+      913.98
+     ],
+     [
+      -378.09,
+      914.9
+     ],
+     [
+      -377.42,
+      917.23
+     ],
+     [
+      -371.67,
+      917.47
+     ],
+     [
+      -369.9,
+      917.49
+     ],
+     [
+      -369.3,
+      917.47
+     ],
+     [
+      -363.8,
+      916.37
+     ],
+     [
+      -362.63,
+      911.06
+     ],
+     [
+      -362.68,
+      909.97
+     ],
+     [
+      -363.75,
+      909.22
+     ]
+    ]
+   },
+   {
+    "id": "arch2",
+    "group": "arch",
+    "name": "8.5e-n-a: the rock over the walk where the skull head stood before its move (an overhang from the south)",
+    "est": "est: 4KU 10:49-11:04 and the lidar's hard tops over the walk's south half (25 to 32 ft); no rock over its north half",
+    "ring": [
+     [
+      -356.27,
+      905.84
+     ],
+     [
+      -358.09,
+      906.33
+     ],
+     [
+      -361.13,
+      907.45
+     ],
+     [
+      -364.33,
+      909.04
+     ],
+     [
+      -363.41,
+      911.55
+     ],
+     [
+      -359.63,
+      911.56
+     ],
+     [
+      -356.59,
+      910.46
+     ],
+     [
+      -354.97,
+      909.5
+     ]
+    ]
+   },
+   {
+    "id": "queue",
+    "group": "queue",
+    "name": "the queue's walk-facing rock at r17295437's north-east edge",
+    "est": "est: lidar 26-29 ft (part canopy), no still shows it",
+    "ring": [
+     [
+      -388.57,
+      922.99
+     ],
+     [
+      -390.04,
+      923.94
+     ],
+     [
+      -389.94,
+      924.16
+     ],
+     [
+      -391.07,
+      925.36
+     ],
+     [
+      -392.57,
+      926.52
+     ],
+     [
+      -392.53,
+      926.64
+     ],
+     [
+      -394.49,
+      928.02
+     ],
+     [
+      -393.49,
+      929.26
+     ],
+     [
+      -391.91,
+      927.98
+     ],
+     [
+      -390.06,
+      930
+     ],
+     [
+      -387.06,
+      927.3
+     ],
+     [
+      -388.96,
+      925.14
+     ],
+     [
+      -387.72,
+      924.26
+     ]
+    ]
+   },
+   {
+    "id": "east-1",
+    "group": "east",
+    "name": "a low rock outcrop in the east entry's beds",
+    "est": "est (the east entry is trees in the frames)",
+    "ring": [
+     [
+      -331.87,
+      902.89
+     ],
+     [
+      -329.79,
+      903.82
+     ],
+     [
+      -329.13,
+      902.28
+     ],
+     [
+      -331.21,
+      901.38
+     ]
+    ]
+   },
+   {
+    "id": "east-2",
+    "group": "east",
+    "name": "a low rock outcrop in the east entry's beds",
+    "est": "est (the east entry is trees in the frames)",
+    "ring": [
+     [
+      -326.61,
+      907.26
+     ],
+     [
+      -323.95,
+      905.71
+     ],
+     [
+      -325.01,
+      903.93
+     ],
+     [
+      -327.65,
+      905.49
+     ]
+    ]
+   },
+   {
+    "id": "east-3",
+    "group": "east",
+    "name": "a low rock outcrop in the east entry's beds",
+    "est": "est (the east entry is trees in the frames)",
+    "ring": [
+     [
+      -326.98,
+      913.71
+     ],
+     [
+      -324.46,
+      914.28
+     ],
+     [
+      -324.03,
+      912.26
+     ],
+     [
+      -326.54,
+      911.72
+     ]
+    ]
+   },
+   {
+    "id": "east-4",
+    "group": "east",
+    "name": "a low rock outcrop in the east entry's beds",
+    "est": "est (the east entry is trees in the frames)",
+    "ring": [
+     [
+      -325.64,
+      917.87
+     ],
+     [
+      -323.77,
+      917.65
+     ],
+     [
+      -323.98,
+      916.1
+     ],
+     [
+      -325.83,
+      916.35
+     ]
+    ]
+   },
+   {
+    "id": "east-5",
+    "group": "east",
+    "name": "a low rock outcrop in the east entry's beds",
+    "est": "est (the east entry is trees in the frames)",
+    "ring": [
+     [
+      -325.96,
+      926.52
+     ],
+     [
+      -323.62,
+      928.53
+     ],
+     [
+      -322.03,
+      926.65
+     ],
+     [
+      -324.38,
+      924.67
+     ]
+    ]
+   }
+  ],
+  "face": {
+   "triangles": 314304,
+   "forms": 52,
+   "ms": 10434,
+   "marks": [
+    {
+     "name": "face-torch-west",
+     "at": [
+      -370.57820684862054,
+      9.898499999999999,
+      915.6404315827144
+     ],
+     "note": "8.5e-a: the torch flame (8.5l: fire sound; night later)"
+    },
+    {
+     "name": "face-torch-east",
+     "at": [
+      -364.21971270367135,
+      10.6065,
+      910.6982290640269
+     ],
+     "note": "8.5e-a: the torch flame (8.5l: fire sound; night later)"
+    },
+    {
+     "name": "face-mouth",
+     "at": [
+      -367.116878,
+      8.792503333333332,
+      911.56354125
+     ],
+     "note": "8.5e-a: the mouth's top middle under the teeth (15 ft 3 in)"
+    },
+    {
+     "name": "face-brow",
+     "at": [
+      -367.1600552,
+      11.388,
+      910.7396715
+     ],
+     "note": "8.5e-a: the brow ridge's front"
+    }
+   ],
+   "frames": 1184,
+   "maxSliceMs": 74.3,
+   "firstMs": 63.8
+  },
+  "stats": {
+   "meshes": 8,
+   "triangles": 415564,
+   "blocks": 120,
+   "colliders": 13968,
+   "ms": 499,
+   "skipped": [
+    "skull-8.5e-face"
+   ]
+  },
+  "closes": [
+   [
+    -376.6,
+    906.965,
+    1,
+    0,
+    4.530000000000001,
+    3.2549999999999955
+   ],
+   [
+    -368.551,
+    914.568,
+    0.99863,
+    -0.05234,
+    0.105,
+    1.575
+   ],
+   [
+    -369.627,
+    915.826,
+    0.62932,
+    -0.77715,
+    1.05,
+    0.675
+   ],
+   [
+    -369.019,
+    916.057,
+    0.99863,
+    -0.05234,
+    0.595,
+    0.315
+   ],
+   [
+    -369.634,
+    916.84,
+    0.99863,
+    -0.05234,
+    0.27,
+    0.601
+   ],
+   [
+    -372.962,
+    915.013,
+    0.88295,
+    -0.46947,
+    0.77,
+    0.75
+   ],
+   [
+    -374.699,
+    915.897,
+    0.88295,
+    -0.46947,
+    0.7,
+    0.675
+   ],
+   [
+    -372.67,
+    916.157,
+    0.93969,
+    0.34202,
+    0.665,
+    0.75
+   ],
+   [
+    -369.907,
+    915.84,
+    0.99863,
+    -0.05234,
+    0.49,
+    0.525
+   ],
+   [
+    -363.709,
+    913.052,
+    0.99863,
+    -0.05234,
+    0.42,
+    0.375
+   ],
+   [
+    -363.736,
+    911.875,
+    0.99863,
+    -0.05234,
+    0.385,
+    0.413
+   ],
+   [
+    -363.415,
+    912.308,
+    0.99863,
+    -0.05234,
+    0.298,
+    0.412
+   ],
+   [
+    -364.158,
+    911.183,
+    0.99863,
+    -0.05234,
+    0.42,
+    0.45
+   ],
+   [
+    -365.037,
+    909.126,
+    0.75471,
+    0.65606,
+    0.434,
+    0.36
+   ],
+   [
+    -363.628,
+    910.254,
+    0.99863,
+    -0.05234,
+    0.367,
+    0.465
+   ],
+   [
+    -363.635,
+    911.118,
+    0.99863,
+    -0.05234,
+    0.315,
+    0.315
+   ],
+   [
+    -362.931,
+    910.518,
+    0.99863,
+    -0.05234,
+    0.231,
+    0.525
+   ],
+   [
+    -364.659,
+    914.514,
+    0.99863,
+    -0.05234,
+    0.75,
+    1.85
+   ],
+   [
+    -368.958,
+    912.737,
+    0.99863,
+    -0.05234,
+    0.3,
+    0.35
+   ],
+   [
+    -364.963,
+    911.576,
+    0.99863,
+    -0.05234,
+    0.45,
+    1.3
+   ],
+   [
+    -370.238,
+    913.84,
+    -0.88154,
+    0.47212,
+    0.888,
+    1.65
+   ],
+   [
+    -372.727,
+    914.867,
+    -0.92222,
+    0.38666,
+    2.422,
+    1.5
+   ],
+   [
+    -376.406,
+    915.841,
+    -0.96496,
+    0.26241,
+    1.3,
+    1.05
+   ],
+   [
+    -376.683,
+    914.363,
+    -0.99863,
+    0.05234,
+    1.4,
+    0.42
+   ],
+   [
+    -372.366,
+    916.5,
+    0.90899,
+    0.41681,
+    1,
+    0.55
+   ],
+   [
+    -364.703,
+    909.86,
+    0.99863,
+    -0.05234,
+    0.95,
+    0.55
+   ],
+   [
+    -369.161,
+    912.297,
+    0.99863,
+    -0.05234,
+    0.34,
+    0.78
+   ],
+   [
+    -359.65,
+    908.7,
+    1,
+    0,
+    4.679999999999978,
+    2.859999999999957
+   ],
+   [
+    -390.775,
+    926.495,
+    1,
+    0,
+    3.7150000000000034,
+    3.5049999999999955
+   ],
+   [
+    -330.5,
+    902.6,
+    1,
+    0,
+    1.3700000000000045,
+    1.2200000000000273
+   ],
+   [
+    -325.79999999999995,
+    905.595,
+    1,
+    0,
+    1.8499999999999943,
+    1.6650000000000205
+   ],
+   [
+    -325.505,
+    913,
+    1,
+    0,
+    1.4750000000000227,
+    1.2799999999999727
+   ],
+   [
+    -324.79999999999995,
+    916.985,
+    1,
+    0,
+    1.0300000000000011,
+    0.8849999999999909
+   ],
+   [
+    -323.995,
+    926.5999999999999,
+    1,
+    0,
+    1.9650000000000034,
+    1.9300000000000068
+   ]
+  ],
+  "blocksGroundY": 4.192,
+  "faceFrame": {
+   "o": [
+    -367.058,
+    912.687
+   ],
+   "u": [
+    0.99863,
+    -0.052336
+   ],
+   "n": [
+    -0.052336,
+    -0.99863
+   ],
+   "groundY": 4.192
+  },
+  "head": {
+   "on": true,
+   "j2": true
+  }
+ },
+ "bounds": {
+  "min": [
+   -394.66619873046875,
+   3.0719549655914307,
+   901.503173828125
+  ],
+  "max": [
+   -322.0235290527344,
+   13.557291984558105,
+   929.93798828125
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

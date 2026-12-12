@@ -1,0 +1,35 @@
+{
+ "credit": "The Great Ape: from \"King Kong Maya Rig\" by Truong CG Artist (truongcgartist.gumroad.com), a free fan rig for non-commercial use",
+ "source": "https://truongcgartist.gumroad.com/l/kingkong",
+ "shells": 6,
+ "hull": {
+  "triangles": 4199,
+  "error": 0.0026
+ },
+ "files": {
+  "desktop": {
+   "file": "kong.glb",
+   "bytes": 5442560,
+   "triangles": {
+    "kong-body": 20678,
+    "kong-parts": 12226,
+    "kong-far": 4199,
+    "kong-coat": 18780
+   },
+   "trianglesPerShell": 3130,
+   "shells": 6
+  },
+  "phone": {
+   "file": "kong-phone.glb",
+   "bytes": 1535364,
+   "triangles": {
+    "kong-body": 6250,
+    "kong-parts": 2725,
+    "kong-far": 4199,
+    "kong-coat": 6260
+   },
+   "trianglesPerShell": 3130,
+   "shells": 2
+  }
+ }
+}

@@ -1,0 +1,574 @@
+{
+ "version": 2,
+ "place": "jp-vc-track",
+ "land": "ioa-jurassic",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 1017946,
+  "glbBytes": 1734796,
+  "encoding": "gzip",
+  "gpuBytes": 5863332,
+  "kinds": {
+   "POSITION Int16 norm": 1589220,
+   "NORMAL Int8 norm": 794610,
+   "COLOR_0 Uint8 norm": 794610,
+   "index": 1095672
+  },
+  "meshes": 13,
+  "primitives": 14,
+  "vertices": 264870,
+  "triangles": 182612,
+  "rawVertexBytes": 9535320
+ },
+ "textures": [],
+ "collision": [
+  {
+   "id": "ioa-jurassic-vc-track",
+   "bounds": {
+    "min": [
+     -389.4,
+     -1.46,
+     592.06
+    ],
+    "max": [
+     -262.92,
+     10.49,
+     798.13
+    ]
+   },
+   "triangles": 9448,
+   "vertices": 5119,
+   "nodes": 2459,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 95728,
+   "decodedBytes": 197064,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-jurassic-vc-spine",
+   "material": "ioa-jurassic-vc-spine",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-vc-rails",
+   "material": "ioa-jurassic-vc-rails",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.3,
+    "metalness": 0.85,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-vc-steel",
+   "material": "ioa-jurassic-vc-steel",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.62,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-vc-footings",
+   "material": "ioa-jurassic-vc-concrete",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-vc-catwalk",
+   "material": "ioa-jurassic-vc-catwalk",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0.4,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-vc-lacing-near-0",
+   "material": "ioa-jurassic-vc-lacing",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-vc-lacing-far-0",
+   "material": "ioa-jurassic-vc-lacing",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-vc-lacing-near-1",
+   "material": "ioa-jurassic-vc-lacing",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-vc-lacing-far-1",
+   "material": "ioa-jurassic-vc-lacing",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-vc-lacing-near-2",
+   "material": "ioa-jurassic-vc-lacing",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-vc-lacing-far-2",
+   "material": "ioa-jurassic-vc-lacing",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-vc-lacing-near-3",
+   "material": "ioa-jurassic-vc-lacing",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-vc-lacing-far-3",
+   "material": "ioa-jurassic-vc-lacing",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "triangles": 180524,
+  "stats": {
+   "points": 1424,
+   "ties": 711,
+   "legs": 173,
+   "footings": 180,
+   "towerMembers": 60,
+   "catwalkM": 319.9226442792157,
+   "trussM": 180,
+   "laceMembers": 348,
+   "lacePieces": 4,
+   "laceNearTris": 8352,
+   "laceFarTris": 2088
+  },
+  "length3d": 1423.58,
+  "farClash": [],
+  "lace": [
+   {
+    "c": [
+     -275.788,
+     13.079,
+     598.935
+    ],
+    "levels": [
+     [
+      "ioa-jurassic-vc-lacing-near-0",
+      0
+     ],
+     [
+      "ioa-jurassic-vc-lacing-far-0",
+      110
+     ]
+    ],
+    "gone": 450
+   },
+   {
+    "c": [
+     -309.64,
+     5.937,
+     585.495
+    ],
+    "levels": [
+     [
+      "ioa-jurassic-vc-lacing-near-1",
+      0
+     ],
+     [
+      "ioa-jurassic-vc-lacing-far-1",
+      110
+     ]
+    ],
+    "gone": 450
+   },
+   {
+    "c": [
+     -285.508,
+     6.593,
+     595.906
+    ],
+    "levels": [
+     [
+      "ioa-jurassic-vc-lacing-near-2",
+      0
+     ],
+     [
+      "ioa-jurassic-vc-lacing-far-2",
+      110
+     ]
+    ],
+    "gone": 450
+   },
+   {
+    "c": [
+     -266.809,
+     8.893,
+     680.633
+    ],
+    "levels": [
+     [
+      "ioa-jurassic-vc-lacing-near-3",
+      0
+     ],
+     [
+      "ioa-jurassic-vc-lacing-far-3",
+      110
+     ]
+    ],
+    "gone": 450
+   }
+  ]
+ },
+ "bounds": {
+  "min": [
+   -389.43701171875,
+   -2.9609999656677246,
+   581.833984375
+  ],
+  "max": [
+   -259.4599914550781,
+   46.373016357421875,
+   798.1229858398438
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

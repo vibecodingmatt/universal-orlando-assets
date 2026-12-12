@@ -1,0 +1,314 @@
+{
+ "version": 2,
+ "place": "jp-ground",
+ "land": "ioa-jurassic",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 770121,
+  "glbBytes": 1177236,
+  "encoding": "gzip",
+  "gpuBytes": 2641465,
+  "kinds": {
+   "POSITION Float32": 885420,
+   "_AUX Float32": 345776,
+   "COLOR_0 Uint16 norm": 356364,
+   "NORMAL Int8 norm": 221355,
+   "index": 710298,
+   "_AUX Uint16 norm": 64688,
+   "TEXCOORD_0 Uint16 norm": 57564
+  },
+  "meshes": 5,
+  "primitives": 5,
+  "vertices": 73785,
+  "triangles": 118383,
+  "rawVertexBytes": 3073848
+ },
+ "textures": [
+  {
+   "id": "ioa-jurassic-walk-marks-color",
+   "file": "ioa-jurassic-walk-marks-color.ktx2",
+   "top": {
+    "file": "ioa-jurassic-walk-marks-color.top.ktx2",
+    "bytes": 376571,
+    "width": 2048,
+    "height": 1856
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 1.48,
+   "upShare": 1,
+   "srcW": 2048,
+   "srcH": 1854,
+   "width": 2048,
+   "height": 1856,
+   "pxPerM": 11,
+   "srcPxPerM": 10.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 215261,
+   "gpu": {
+    "desktop": 5068400,
+    "phone": 1267312,
+    "astc4": 1267312,
+    "etc2": 1267312
+   }
+  },
+  {
+   "id": "ioa-jurassic-walk-marks-south-color",
+   "file": "ioa-jurassic-walk-marks-south-color.ktx2",
+   "top": {
+    "file": "ioa-jurassic-walk-marks-south-color.top.ktx2",
+    "bytes": 237978,
+    "width": 1312,
+    "height": 1664
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 4.64,
+   "upShare": 1,
+   "srcW": 1312,
+   "srcH": 1664,
+   "width": 1312,
+   "height": 1664,
+   "pxPerM": 16,
+   "srcPxPerM": 16,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 147661,
+   "gpu": {
+    "desktop": 2911392,
+    "phone": 728224,
+    "astc4": 728224,
+    "etc2": 728224
+   }
+  }
+ ],
+ "collision": [],
+ "meshes": [
+  {
+   "name": "ioa-jurassic-walls",
+   "material": "ioa-jurassic-walls",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-stone",
+   "material": "ioa-jurassic-stone",
+   "branch": "archetype",
+   "archetype": "stone",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.93,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-log-rails",
+   "material": "ioa-jurassic-log-rails",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.88,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-walk-marks",
+   "material": "ioa-jurassic-walk-marks",
+   "branch": "archetype",
+   "archetype": "stamp",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.94,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": true,
+    "maps": {
+     "map": "ioa-jurassic-walk-marks-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-walk-marks-south",
+   "material": "ioa-jurassic-walk-marks-south",
+   "branch": "archetype",
+   "archetype": "stamp",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.94,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": true,
+    "maps": {
+     "map": "ioa-jurassic-walk-marks-south-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {
+  "stamp": {
+   "base": "#9e9389",
+   "cell": 0.55,
+   "jitter": 0.95,
+   "joint": 0.015,
+   "jointA": 0.26,
+   "jointCol": "#5d4c42",
+   "tone": 0.04,
+   "rustTint": "#c99a86",
+   "rustA": 0.3,
+   "grain": 0.05
+  },
+  "stats": {
+   "walls": 124,
+   "wallStations": 4071,
+   "rails": 40,
+   "posts": 170,
+   "wallTriangles": 75468,
+   "stoneTriangles": 5504,
+   "railTriangles": 27128,
+   "decalTriangles": 5018,
+   "texturePx": 5980160,
+   "bridges": 2,
+   "abutments": 4,
+   "tiles": {}
+  }
+ },
+ "bounds": {
+  "min": [
+   -455.4405822753906,
+   -1.4980000257492065,
+   589.66943359375
+  ],
+  "max": [
+   -265.34332275390625,
+   8.053999900817871,
+   862.0800170898438
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

@@ -1,0 +1,2184 @@
+{
+ "version": 2,
+ "place": "toon-barges",
+ "land": "ioa-toon",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 1027576,
+  "glbBytes": 2239052,
+  "encoding": "gzip",
+  "gpuBytes": 6741540,
+  "kinds": {
+   "POSITION Int16 norm": 1477416,
+   "NORMAL Int8 norm": 738708,
+   "TEXCOORD_0 Uint16 norm": 736648,
+   "COLOR_0 Uint8 norm": 738708,
+   "index": 1076052,
+   "TEXCOORD_0 Float32": 496592
+  },
+  "meshes": 48,
+  "primitives": 49,
+  "vertices": 246236,
+  "triangles": 149308,
+  "rawVertexBytes": 10834384
+ },
+ "textures": [
+  {
+   "id": "ioa-toon-barges-sign-bilge-rat-barges-color",
+   "file": "ioa-toon-barges-sign-bilge-rat-barges-color.ktx2",
+   "top": {
+    "file": "ioa-toon-barges-sign-bilge-rat-barges-color.top.ktx2",
+    "bytes": 82502,
+    "width": 1024,
+    "height": 608
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 1.51,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 610,
+   "width": 1024,
+   "height": 608,
+   "pxPerM": 436,
+   "srcPxPerM": 435.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 74389,
+   "gpu": {
+    "desktop": 830352,
+    "phone": 207760,
+    "astc4": 207760,
+    "etc2": 103880
+   }
+  },
+  {
+   "id": "ioa-toon-barges-sign-popeye-bluto-color",
+   "file": "ioa-toon-barges-sign-popeye-bluto-color.ktx2",
+   "top": {
+    "file": "ioa-toon-barges-sign-popeye-bluto-color.top.ktx2",
+    "bytes": 12302,
+    "width": 512,
+    "height": 256
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 2.97,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 256,
+   "width": 512,
+   "height": 256,
+   "pxPerM": 512,
+   "srcPxPerM": 512,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 16364,
+   "gpu": {
+    "desktop": 174800,
+    "phone": 43728,
+    "astc4": 43728,
+    "etc2": 21864
+   }
+  },
+  {
+   "id": "ioa-toon-barges-sign-blutos-garage-color",
+   "file": "ioa-toon-barges-sign-blutos-garage-color.ktx2",
+   "top": {
+    "file": "ioa-toon-barges-sign-blutos-garage-color.top.ktx2",
+    "bytes": 27248,
+    "width": 1024,
+    "height": 480
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 6.33,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 480,
+   "width": 1024,
+   "height": 480,
+   "pxPerM": 275,
+   "srcPxPerM": 275.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 36464,
+   "gpu": {
+    "desktop": 655568,
+    "phone": 164048,
+    "astc4": 164048,
+    "etc2": 82024
+   }
+  },
+  {
+   "id": "ioa-toon-barges-sign-warning-color",
+   "file": "ioa-toon-barges-sign-warning-color.ktx2",
+   "top": {
+    "file": "ioa-toon-barges-sign-warning-color.top.ktx2",
+    "bytes": 12234,
+    "width": 400,
+    "height": 520
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 0.08,
+   "upShare": 0,
+   "srcW": 400,
+   "srcH": 520,
+   "width": 400,
+   "height": 520,
+   "pxPerM": 510,
+   "srcPxPerM": 509.9,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 17369,
+   "gpu": {
+    "desktop": 277936,
+    "phone": 69936,
+    "astc4": 69936,
+    "etc2": 34968
+   }
+  },
+  {
+   "id": "ioa-toon-barges-fence-net-color",
+   "file": "ioa-toon-barges-fence-net-color.ktx2",
+   "top": {
+    "file": "ioa-toon-barges-fence-net-color.top.ktx2",
+    "bytes": 3402,
+    "width": 128,
+    "height": 128
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 4.12,
+   "upShare": 0,
+   "srcW": 128,
+   "srcH": 128,
+   "width": 128,
+   "height": 128,
+   "pxPerM": 231,
+   "srcPxPerM": 230.9,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2281,
+   "gpu": {
+    "desktop": 21872,
+    "phone": 5488,
+    "astc4": 5488,
+    "etc2": 5488
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-toon-barges",
+   "bounds": {
+    "min": [
+     -322.3,
+     -1.53,
+     738.99
+    ],
+    "max": [
+     -179.12,
+     17.21,
+     829.28
+    ]
+   },
+   "triangles": 29142,
+   "vertices": 16392,
+   "nodes": 8725,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 324355,
+   "decodedBytes": 651016,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-toon-barges--plank--wall-plank-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "plank",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--roof--roof-roof-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "roof",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--paint--wall-paint-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--roof--roof-blue-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "roof",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--matte--fascia-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--rock--rock-mass-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "rock",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--rock--rocks-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "rock",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--plank--wall-shed-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "plank",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--roof--roof-shed-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "roof",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--matte--wash-wall-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--matte--wash-roof-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--matte--matte-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--plank--deck-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "plank",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--roof--roof-queue-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "roof",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--roof--roof-canopy-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "roof",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--plank--nest-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "plank",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--matte--nest-rim-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--matte--chute-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--rock--chute-wall-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "rock",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--plank--sign-hull-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "plank",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges-sign-bilge-rat-barges-far",
+   "material": "ioa-toon-barges-sign-bilge-rat-barges",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.62,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-barges-sign-bilge-rat-barges-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--plank--plank-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "plank",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--plank--sign-mast-cap-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "plank",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--gloss--gloss-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0.1,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--matte--mulch-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges-sign-popeye-bluto-far",
+   "material": "ioa-toon-barges-sign-popeye-bluto",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-barges-sign-popeye-bluto-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges-signback-popeye-bluto-far",
+   "material": "ioa-toon-barges-signback-popeye-bluto",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#4a2a1c",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges-sign-blutos-garage-far",
+   "material": "ioa-toon-barges-sign-blutos-garage",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-barges-sign-blutos-garage-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges-signback-blutos-garage-far",
+   "material": "ioa-toon-barges-signback-blutos-garage",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#5a5f66",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges-sign-warning-far",
+   "material": "ioa-toon-barges-sign-warning",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-barges-sign-warning-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges-signback-warning-far",
+   "material": "ioa-toon-barges-signback-warning",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#5a3424",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--matte--matte-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--dark--dark-near",
+   "material": "ioa-toon-barges-dark",
+   "branch": "archetype",
+   "archetype": "dark",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 1,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--plank--plank-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "plank",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--paint--boat-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--plank--pile-cap-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "plank",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--rock--rocks-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "rock",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--rock--blocks-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "rock",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--rock--carved-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "rock",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges-fence-net-near",
+   "material": "ioa-toon-barges-fence-net",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-barges-fence-net-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--matte--chute-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--churn--churn-near",
+   "material": "ioa-toon-barges-churn",
+   "branch": "archetype",
+   "archetype": "churn",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.2,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--rock--chute-wall-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "rock",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--plank--portal-timber-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "plank",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--gloss--gloss-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0.1,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--gloss--lamp-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0.1,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--plank--oar-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "plank",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-barges--matte--fence-piles",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -245,
+   795
+  ],
+  "nearM": 260,
+  "nearPhoneM": 130,
+  "near": [
+   "ioa-toon-barges--matte--matte-near",
+   "ioa-toon-barges--dark--dark-near",
+   "ioa-toon-barges--plank--plank-near",
+   "ioa-toon-barges--paint--boat-near",
+   "ioa-toon-barges--plank--pile-cap-near",
+   "ioa-toon-barges--rock--rocks-near",
+   "ioa-toon-barges--rock--blocks-near",
+   "ioa-toon-barges--rock--carved-near",
+   "ioa-toon-barges-fence-net-near",
+   "ioa-toon-barges--matte--chute-near",
+   "ioa-toon-barges--churn--churn-near",
+   "ioa-toon-barges--rock--chute-wall-near",
+   "ioa-toon-barges--plank--portal-timber-near",
+   "ioa-toon-barges--gloss--gloss-near",
+   "ioa-toon-barges--gloss--lamp-near",
+   "ioa-toon-barges--plank--oar-near",
+   "ioa-toon-barges--matte--fence-piles"
+  ],
+  "marks": [
+   {
+    "id": "bilge-rat-barges",
+    "kind": "sign",
+    "c": [
+     -218.6,
+     7.3,
+     822.6
+    ],
+    "n": [
+     -0.10452846326765305,
+     0.9945218953682734
+    ],
+    "w": 2.35
+   },
+   {
+    "id": "popeye-bluto",
+    "kind": "sign",
+    "c": [
+     -218.6136187301113,
+     8.425,
+     822.5382381170126
+    ],
+    "n": [
+     -0.10452846326765305,
+     0.9945218953682734
+    ],
+    "w": 1
+   },
+   {
+    "id": "blutos-garage",
+    "kind": "sign",
+    "c": [
+     -224.4,
+     7.83,
+     804.6
+    ],
+    "n": [
+     0.13917310096006574,
+     0.9902680687415703
+    ],
+    "w": 3.6
+   },
+   {
+    "id": "warning",
+    "kind": "sign",
+    "c": [
+     -219.45,
+     5.66,
+     825.6
+    ],
+    "n": [
+     -0.0348994967025009,
+     0.9993908270190958
+    ],
+    "w": 0.8
+   },
+   {
+    "id": "yellow-popeye-board",
+    "kind": "mount",
+    "c": [
+     -230.9,
+     8.2,
+     811.9
+    ],
+    "n": [
+     0,
+     1
+    ],
+    "w": 1.6,
+    "y": [
+     7.2,
+     9.2
+    ],
+    "what": "the drawn Popeye face board on the yellow house's front (photo 09)"
+   },
+   {
+    "id": "warning-figure",
+    "kind": "mount",
+    "c": [
+     -219.45,
+     6.4,
+     825.55
+    ],
+    "n": [
+     -0.03,
+     1
+    ],
+    "w": 0.6,
+    "y": [
+     6.15,
+     7.1
+    ],
+    "what": "the small sailor figure on the rules board (photo 09)"
+   },
+   {
+    "id": "bluto-garage",
+    "kind": "mount",
+    "c": [
+     -220.4,
+     5.6,
+     807.6
+    ],
+    "n": [
+     0,
+     1
+    ],
+    "w": 1.4,
+    "y": [
+     4.6,
+     7
+    ],
+    "what": "Bluto at his garage door (none seen in the 2025 frames: 8.4j decides)"
+   }
+  ],
+  "closes": [
+   [
+    -232.60000000000014,
+    795.2,
+    0.6999285823596574,
+    0.7142128391425069,
+    8.252321233628304,
+    4.60197941277097
+   ],
+   [
+    -231.09197080291963,
+    808.2970802919706,
+    0.031730046834776496,
+    -0.9994964752953672,
+    3.387283204553012,
+    2.992244121460087
+   ],
+   [
+    -224.9314374617424,
+    803.3873087125075,
+    -0.7142128391425097,
+    0.6999285823596544,
+    4.713100728021493,
+    3.2621773453034906
+   ],
+   [
+    -236.57,
+    800.0699999999999,
+    -0.7071067811865475,
+    -0.7071067811865475,
+    7.978174593052029,
+    1.713208511739208
+   ],
+   [
+    -250.2544165946412,
+    775.3898357821952,
+    -0.999567754464353,
+    0.029399051601892736,
+    16.120762404488982,
+    14.796629120339741
+   ],
+   [
+    -241.94011538461538,
+    787.6745769230769,
+    -0.2631174057921088,
+    -0.9647638212377322,
+    4.006431803792464,
+    2.0299815572841284
+   ],
+   [
+    -266.7882840236686,
+    761.2451183431953,
+    -0.9230769230769231,
+    0.38461538461538464,
+    7.378076923076958,
+    4.738461538461547
+   ],
+   [
+    -244.40704528187212,
+    780.3274836650965,
+    -0.50540311150686,
+    -0.862883361109243,
+    1.419808899979455,
+    0.8728024835620658
+   ],
+   [
+    -245.23302548440404,
+    788.2563510238825,
+    0.9912474320201315,
+    -0.13201715234580322,
+    2.553809886854208,
+    1.2319378034677129
+   ],
+   [
+    -244.40984128957638,
+    763.3112591585948,
+    -0.9474740621531973,
+    -0.3198326148892873,
+    2.5436275926224825,
+    1.0353041950741158
+   ],
+   [
+    -252.325,
+    759.28,
+    1,
+    0,
+    6.935,
+    3.479999999999973
+   ],
+   [
+    -258.04441116751264,
+    757.0997563451778,
+    0.9240168324218858,
+    -0.38235179272631187,
+    2.99132740014893,
+    1.4197022187969537
+   ],
+   [
+    -297.5192307692307,
+    754.6538461538462,
+    -0.5547001962252291,
+    0.8320502943378436,
+    16.00895559241901,
+    6.925739879230915
+   ],
+   [
+    -294.57522123893807,
+    749.6216814159292,
+    -0.658504607868518,
+    0.7525766947068778,
+    6.220613557655054,
+    6.432275753041336
+   ],
+   [
+    -311.6967997015339,
+    796.5559533672212,
+    -0.5880162951242837,
+    0.8088490815154032,
+    11.313044098327179,
+    10.241841746470609
+   ],
+   [
+    -312.885294117647,
+    801.3588235294118,
+    0.7761140001162655,
+    0.6305926250944657,
+    8.252182751206245,
+    6.202756719649256
+   ],
+   [
+    -311.46120689655163,
+    801.6594827586205,
+    -0.39391929857916763,
+    0.9191450300180578,
+    6.174442695117432,
+    6.40422895262189
+   ],
+   [
+    -183.75,
+    764.1185999999999,
+    1,
+    0,
+    0.6077108447859063,
+    0.6077108447859063
+   ],
+   [
+    -190.1454,
+    815.63,
+    1,
+    0,
+    0.6033727826271206,
+    0.6033727826271206
+   ],
+   [
+    -191.92,
+    816.38,
+    1,
+    0,
+    0.6663877335563302,
+    0.6663877335563302
+   ],
+   [
+    -191.95,
+    822.38,
+    1,
+    0,
+    0.6455565025983377,
+    0.6455565025983377
+   ],
+   [
+    -179.541,
+    760.5026,
+    1,
+    0,
+    0.619459936809726,
+    0.619459936809726
+   ],
+   [
+    -221.61,
+    812.4649999999999,
+    0.10396318599196,
+    0.9945811459898087,
+    1.6428184223941706,
+    0.3
+   ],
+   [
+    -225.66500000000002,
+    828.88,
+    -0.9714215330176552,
+    -0.23736091756990796,
+    1.3375082417283837,
+    0.3
+   ],
+   [
+    -227.875,
+    828.915,
+    -0.9639540508753116,
+    0.26606876517373695,
+    1.346320199595201,
+    0.3
+   ],
+   [
+    -221.125,
+    825.3499999999999,
+    -0.08038418992030952,
+    -0.9967639550118452,
+    1.7550321540084097,
+    0.3
+   ],
+   [
+    -221.675,
+    816.05,
+    -0.048330551423324056,
+    -0.998831396082,
+    1.7518134552838611,
+    0.3
+   ],
+   [
+    -218.6,
+    822.6,
+    -0.9945218953682734,
+    -0.10452846326765305,
+    1.175,
+    0.55
+   ],
+   [
+    -219.44651005032975,
+    825.5000609172981,
+    1,
+    0,
+    0.35,
+    0.35
+   ]
+  ],
+  "stats": {
+   "meshes": 47,
+   "tris": 147958,
+   "nearTris": 112664,
+   "farTris": 35294,
+   "colliders": 516,
+   "masses": 12,
+   "rocks": 3741,
+   "piles": 81,
+   "portals": 9,
+   "foam": 3
+  },
+  "collisionId": "ioa-toon-barges",
+  "water": {
+   "ids": [
+    "r2457544",
+    "r2455602-mid",
+    "r2455602",
+    "north-loop"
+   ],
+   "box": [
+    -325,
+    735
+   ],
+   "mask": {
+    "nx": 165,
+    "nz": 100,
+    "gz": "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"
+   },
+   "shore": {
+    "nx": 165,
+    "nz": 100,
+    "b64": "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"
+   }
+  },
+  "bake": {
+   "tiles": 39,
+   "instanced": 9,
+   "backs": 3,
+   "split": 0,
+   "canvases": 5,
+   "shared": 0
+  }
+ },
+ "bounds": {
+  "min": [
+   -322.2900085449219,
+   -1.5199999809265137,
+   728.1126708984375
+  ],
+  "max": [
+   -164.01060485839844,
+   17.200000762939453,
+   836.4064331054688
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

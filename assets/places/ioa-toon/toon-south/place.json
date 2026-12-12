@@ -1,0 +1,2405 @@
+{
+ "version": 2,
+ "place": "toon-south",
+ "land": "ioa-toon",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 406992,
+  "glbBytes": 921560,
+  "encoding": "gzip",
+  "gpuBytes": 3763811,
+  "kinds": {
+   "POSITION Int16 norm": 844464,
+   "NORMAL Int8 norm": 422232,
+   "TEXCOORD_0 Uint16 norm": 383552,
+   "COLOR_0 Uint8 norm": 417537,
+   "index": 492714,
+   "TEXCOORD_0 Float32": 358848
+  },
+  "meshes": 29,
+  "primitives": 30,
+  "vertices": 140744,
+  "triangles": 82119,
+  "rawVertexBytes": 6173956
+ },
+ "textures": [
+  {
+   "id": "toon-south-word-AESOP-SON-color",
+   "file": "toon-south-word-AESOP-SON-color.ktx2",
+   "top": {
+    "file": "toon-south-word-AESOP-SON-color.top.ktx2",
+    "bytes": 36391,
+    "width": 1192,
+    "height": 160
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.79,
+   "upShare": 0,
+   "srcW": 1195,
+   "srcH": 156,
+   "width": 1192,
+   "height": 160,
+   "pxPerM": 284,
+   "srcPxPerM": 284.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 30852,
+   "gpu": {
+    "desktop": 254848,
+    "phone": 64128,
+    "astc4": 64128,
+    "etc2": 64128
+   }
+  },
+  {
+   "id": "toon-south-word-edge-AESOP-SON-color",
+   "file": "toon-south-word-edge-AESOP-SON-color.ktx2",
+   "top": {
+    "file": "toon-south-word-edge-AESOP-SON-color.top.ktx2",
+    "bytes": 23217,
+    "width": 1192,
+    "height": 160
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.79,
+   "upShare": 0,
+   "srcW": 1195,
+   "srcH": 156,
+   "width": 1192,
+   "height": 160,
+   "pxPerM": 284,
+   "srcPxPerM": 284.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 29001,
+   "gpu": {
+    "desktop": 254848,
+    "phone": 64128,
+    "astc4": 64128,
+    "etc2": 64128
+   }
+  },
+  {
+   "id": "toon-south-word-SPIKE-color",
+   "file": "toon-south-word-SPIKE-color.ktx2",
+   "top": {
+    "file": "toon-south-word-SPIKE-color.top.ktx2",
+    "bytes": 14654,
+    "width": 584,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.25,
+   "upShare": 0,
+   "srcW": 587,
+   "srcH": 169,
+   "width": 584,
+   "height": 168,
+   "pxPerM": 271,
+   "srcPxPerM": 272.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 13423,
+   "gpu": {
+    "desktop": 131664,
+    "phone": 33552,
+    "astc4": 33552,
+    "etc2": 33552
+   }
+  },
+  {
+   "id": "toon-south-word-edge-SPIKE-color",
+   "file": "toon-south-word-edge-SPIKE-color.ktx2",
+   "top": {
+    "file": "toon-south-word-edge-SPIKE-color.top.ktx2",
+    "bytes": 7034,
+    "width": 584,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.25,
+   "upShare": 0,
+   "srcW": 587,
+   "srcH": 169,
+   "width": 584,
+   "height": 168,
+   "pxPerM": 271,
+   "srcPxPerM": 272.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 10289,
+   "gpu": {
+    "desktop": 131664,
+    "phone": 33552,
+    "astc4": 33552,
+    "etc2": 33552
+   }
+  },
+  {
+   "id": "toon-south-word-Cathy-s-color",
+   "file": "toon-south-word-Cathy-s-color.ktx2",
+   "top": {
+    "file": "toon-south-word-Cathy-s-color.top.ktx2",
+    "bytes": 13402,
+    "width": 328,
+    "height": 144
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.88,
+   "upShare": 0,
+   "srcW": 439,
+   "srcH": 188,
+   "width": 328,
+   "height": 144,
+   "pxPerM": 255,
+   "srcPxPerM": 341.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 9871,
+   "gpu": {
+    "desktop": 63296,
+    "phone": 16064,
+    "astc4": 16064,
+    "etc2": 16064
+   }
+  },
+  {
+   "id": "toon-south-word-edge-Cathy-s-color",
+   "file": "toon-south-word-edge-Cathy-s-color.ktx2",
+   "top": {
+    "file": "toon-south-word-edge-Cathy-s-color.top.ktx2",
+    "bytes": 7528,
+    "width": 328,
+    "height": 144
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.88,
+   "upShare": 0,
+   "srcW": 439,
+   "srcH": 188,
+   "width": 328,
+   "height": 144,
+   "pxPerM": 255,
+   "srcPxPerM": 341.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 8830,
+   "gpu": {
+    "desktop": 63296,
+    "phone": 16064,
+    "astc4": 16064,
+    "etc2": 16064
+   }
+  },
+  {
+   "id": "toon-south-word-ICE-CREAM-color",
+   "file": "toon-south-word-ICE-CREAM-color.ktx2",
+   "top": {
+    "file": "toon-south-word-ICE-CREAM-color.top.ktx2",
+    "bytes": 23432,
+    "width": 1040,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.54,
+   "upShare": 0,
+   "srcW": 1036,
+   "srcH": 165,
+   "width": 1040,
+   "height": 168,
+   "pxPerM": 289,
+   "srcPxPerM": 287.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 22642,
+   "gpu": {
+    "desktop": 234224,
+    "phone": 59504,
+    "astc4": 59504,
+    "etc2": 59504
+   }
+  },
+  {
+   "id": "toon-south-word-edge-ICE-CREAM-color",
+   "file": "toon-south-word-edge-ICE-CREAM-color.ktx2",
+   "top": {
+    "file": "toon-south-word-edge-ICE-CREAM-color.top.ktx2",
+    "bytes": 11503,
+    "width": 1040,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.54,
+   "upShare": 0,
+   "srcW": 1036,
+   "srcH": 165,
+   "width": 1040,
+   "height": 168,
+   "pxPerM": 289,
+   "srcPxPerM": 287.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 18095,
+   "gpu": {
+    "desktop": 234224,
+    "phone": 59504,
+    "astc4": 59504,
+    "etc2": 59504
+   }
+  },
+  {
+   "id": "toon-south-tower-page-color",
+   "file": "toon-south-tower-page-color.ktx2",
+   "top": {
+    "file": "toon-south-tower-page-color.top.ktx2",
+    "bytes": 7280,
+    "width": 768,
+    "height": 1024
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0.19,
+   "upShare": 0,
+   "srcW": 768,
+   "srcH": 1024,
+   "width": 768,
+   "height": 1024,
+   "pxPerM": 71,
+   "srcPxPerM": 70.9,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 22477,
+   "gpu": {
+    "desktop": 1048624,
+    "phone": 262192,
+    "astc4": 262192,
+    "etc2": 131096
+   }
+  },
+  {
+   "id": "toon-south-word-COMIC-color",
+   "file": "toon-south-word-COMIC-color.ktx2",
+   "top": {
+    "file": "toon-south-word-COMIC-color.top.ktx2",
+    "bytes": 22176,
+    "width": 648,
+    "height": 176
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 9.23,
+   "upShare": 0,
+   "srcW": 644,
+   "srcH": 173,
+   "width": 648,
+   "height": 176,
+   "pxPerM": 90,
+   "srcPxPerM": 89.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 19283,
+   "gpu": {
+    "desktop": 152544,
+    "phone": 38496,
+    "astc4": 38496,
+    "etc2": 38496
+   }
+  },
+  {
+   "id": "toon-south-word-edge-COMIC-color",
+   "file": "toon-south-word-edge-COMIC-color.ktx2",
+   "top": {
+    "file": "toon-south-word-edge-COMIC-color.top.ktx2",
+    "bytes": 8362,
+    "width": 648,
+    "height": 176
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 9.23,
+   "upShare": 0,
+   "srcW": 644,
+   "srcH": 173,
+   "width": 648,
+   "height": 176,
+   "pxPerM": 90,
+   "srcPxPerM": 89.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 12506,
+   "gpu": {
+    "desktop": 152544,
+    "phone": 38496,
+    "astc4": 38496,
+    "etc2": 38496
+   }
+  },
+  {
+   "id": "toon-south-word-STRIP-color",
+   "file": "toon-south-word-STRIP-color.ktx2",
+   "top": {
+    "file": "toon-south-word-STRIP-color.top.ktx2",
+    "bytes": 16233,
+    "width": 584,
+    "height": 176
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.41,
+   "upShare": 0,
+   "srcW": 582,
+   "srcH": 173,
+   "width": 584,
+   "height": 176,
+   "pxPerM": 89,
+   "srcPxPerM": 88.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 15582,
+   "gpu": {
+    "desktop": 137504,
+    "phone": 34720,
+    "astc4": 34720,
+    "etc2": 34720
+   }
+  },
+  {
+   "id": "toon-south-word-edge-STRIP-color",
+   "file": "toon-south-word-edge-STRIP-color.ktx2",
+   "top": {
+    "file": "toon-south-word-edge-STRIP-color.top.ktx2",
+    "bytes": 5431,
+    "width": 584,
+    "height": 176
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.41,
+   "upShare": 0,
+   "srcW": 582,
+   "srcH": 173,
+   "width": 584,
+   "height": 176,
+   "pxPerM": 89,
+   "srcPxPerM": 88.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 9313,
+   "gpu": {
+    "desktop": 137504,
+    "phone": 34720,
+    "astc4": 34720,
+    "etc2": 34720
+   }
+  },
+  {
+   "id": "toon-south-word-CAFE-color",
+   "file": "toon-south-word-CAFE-color.ktx2",
+   "top": {
+    "file": "toon-south-word-CAFE-color.top.ktx2",
+    "bytes": 14588,
+    "width": 520,
+    "height": 176
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.25,
+   "upShare": 0,
+   "srcW": 520,
+   "srcH": 173,
+   "width": 520,
+   "height": 176,
+   "pxPerM": 87,
+   "srcPxPerM": 86.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 14118,
+   "gpu": {
+    "desktop": 122432,
+    "phone": 30912,
+    "astc4": 30912,
+    "etc2": 30912
+   }
+  },
+  {
+   "id": "toon-south-word-edge-CAFE-color",
+   "file": "toon-south-word-edge-CAFE-color.ktx2",
+   "top": {
+    "file": "toon-south-word-edge-CAFE-color.top.ktx2",
+    "bytes": 5705,
+    "width": 520,
+    "height": 176
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.25,
+   "upShare": 0,
+   "srcW": 520,
+   "srcH": 173,
+   "width": 520,
+   "height": 176,
+   "pxPerM": 87,
+   "srcPxPerM": 86.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 9221,
+   "gpu": {
+    "desktop": 122432,
+    "phone": 30912,
+    "astc4": 30912,
+    "etc2": 30912
+   }
+  },
+  {
+   "id": "toon-south-word-HOME-OF-THE-DAGWOOD-color",
+   "file": "toon-south-word-HOME-OF-THE-DAGWOOD-color.ktx2",
+   "top": {
+    "file": "toon-south-word-HOME-OF-THE-DAGWOOD-color.top.ktx2",
+    "bytes": 12802,
+    "width": 664,
+    "height": 48
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 6.27,
+   "upShare": 0,
+   "srcW": 2253,
+   "srcH": 159,
+   "width": 664,
+   "height": 48,
+   "pxPerM": 255,
+   "srcPxPerM": 866.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 8703,
+   "gpu": {
+    "desktop": 42896,
+    "phone": 11024,
+    "astc4": 11024,
+    "etc2": 11024
+   }
+  },
+  {
+   "id": "toon-south-word-edge-HOME-OF-THE-DAGWOOD-color",
+   "file": "toon-south-word-edge-HOME-OF-THE-DAGWOOD-color.ktx2",
+   "top": {
+    "file": "toon-south-word-edge-HOME-OF-THE-DAGWOOD-color.top.ktx2",
+    "bytes": 9299,
+    "width": 664,
+    "height": 48
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 6.27,
+   "upShare": 0,
+   "srcW": 2253,
+   "srcH": 159,
+   "width": 664,
+   "height": 48,
+   "pxPerM": 255,
+   "srcPxPerM": 866.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 9332,
+   "gpu": {
+    "desktop": 42896,
+    "phone": 11024,
+    "astc4": 11024,
+    "etc2": 11024
+   }
+  },
+  {
+   "id": "toon-south-word-BLONDIE-S-color",
+   "file": "toon-south-word-BLONDIE-S-color.ktx2",
+   "top": {
+    "file": "toon-south-word-BLONDIE-S-color.top.ktx2",
+    "bytes": 33426,
+    "width": 1000,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 10.35,
+   "upShare": 0,
+   "srcW": 1002,
+   "srcH": 169,
+   "width": 1000,
+   "height": 168,
+   "pxPerM": 312,
+   "srcPxPerM": 313.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 25735,
+   "gpu": {
+    "desktop": 225312,
+    "phone": 57312,
+    "astc4": 57312,
+    "etc2": 57312
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-toon-south",
+   "bounds": {
+    "min": [
+     -234.4,
+     1.54,
+     856.32
+    ],
+    "max": [
+     -90.72,
+     9.7,
+     952.57
+    ]
+   },
+   "triangles": 570,
+   "vertices": 596,
+   "nodes": 167,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 8410,
+   "decodedBytes": 16160,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-toon-south-scoop-far",
+   "material": "toon-south-scoop",
+   "branch": "archetype",
+   "archetype": "scoop",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-paint-far",
+   "material": "toon-south-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.62,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-glass-far",
+   "material": "toon-south-glass",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.1,
+    "metalness": 0.2,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-metal-far",
+   "material": "toon-south-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0.5,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-ink-far",
+   "material": "toon-south-ink",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-stone-far",
+   "material": "toon-south-stone",
+   "branch": "archetype",
+   "archetype": "stone",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-AESOP-SON",
+   "material": "toon-south-word-AESOP-SON",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-AESOP-SON-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-edge-AESOP-SON",
+   "material": "toon-south-word-edge-AESOP-SON",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#4a4258",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-edge-AESOP-SON-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-SPIKE",
+   "material": "toon-south-word-SPIKE",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-SPIKE-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-edge-SPIKE",
+   "material": "toon-south-word-edge-SPIKE",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#3a1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-edge-SPIKE-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-SPIKE-d2",
+   "material": "toon-south-word-SPIKE-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-SPIKE-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-edge-SPIKE-d2",
+   "material": "toon-south-word-edge-SPIKE-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#3a1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-edge-SPIKE-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-Cathy-s",
+   "material": "toon-south-word-Cathy-s",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-Cathy-s-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-edge-Cathy-s",
+   "material": "toon-south-word-edge-Cathy-s",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#7a1020",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-edge-Cathy-s-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-ICE-CREAM",
+   "material": "toon-south-word-ICE-CREAM",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-ICE-CREAM-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-edge-ICE-CREAM",
+   "material": "toon-south-word-edge-ICE-CREAM",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#14244a",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-edge-ICE-CREAM-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-tower-front",
+   "material": "toon-south-tower-page",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-tower-page-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-COMIC",
+   "material": "toon-south-word-COMIC",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-COMIC-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-edge-COMIC",
+   "material": "toon-south-word-edge-COMIC",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#141218",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-edge-COMIC-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-STRIP",
+   "material": "toon-south-word-STRIP",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-STRIP-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-edge-STRIP",
+   "material": "toon-south-word-edge-STRIP",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#141218",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-edge-STRIP-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-CAFE",
+   "material": "toon-south-word-CAFE",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-CAFE-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-edge-CAFE",
+   "material": "toon-south-word-edge-CAFE",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#141218",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-edge-CAFE-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-HOME-OF-THE-DAGWOOD",
+   "material": "toon-south-word-HOME-OF-THE-DAGWOOD",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-HOME-OF-THE-DAGWOOD-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-edge-HOME-OF-THE-DAGWOOD",
+   "material": "toon-south-word-edge-HOME-OF-THE-DAGWOOD",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#2a1010",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-edge-HOME-OF-THE-DAGWOOD-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-word-BLONDIE-S",
+   "material": "toon-south-word-BLONDIE-S",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-south-word-BLONDIE-S-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-ink-near",
+   "material": "toon-south-ink",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-paint-near",
+   "material": "toon-south-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.62,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-south-metal-near",
+   "material": "toon-south-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0.5,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -185,
+   895
+  ],
+  "nearM": 170,
+  "nearPhoneM": 95,
+  "near": [
+   "ioa-toon-south-ink-near",
+   "ioa-toon-south-paint-near",
+   "ioa-toon-south-metal-near"
+  ],
+  "marks": [
+   {
+    "name": "mount-aesop-bust-1",
+    "kind": "mount",
+    "at": [
+     -213.25,
+     5.22,
+     895.83
+    ],
+    "out": [
+     -0.563,
+     0,
+     -0.827
+    ],
+    "note": "a bust on its pedestal (Aesop or his son, EO 28:20): 8.4j"
+   },
+   {
+    "name": "mount-aesop-bust-2",
+    "kind": "mount",
+    "at": [
+     -211.6,
+     5.22,
+     894.7
+    ],
+    "out": [
+     -0.563,
+     0,
+     -0.827
+    ],
+    "note": "a bust on its pedestal (Aesop or his son, EO 28:20): 8.4j"
+   },
+   {
+    "name": "mount-cathy",
+    "kind": "mount",
+    "at": [
+     -200.66,
+     11.14,
+     890.77
+    ],
+    "out": [
+     -0.451,
+     0,
+     -0.892
+    ],
+    "note": "Cathy sitting on the scoops with her spoon (photo 07, EO 1:20): 8.4j"
+   },
+   {
+    "name": "mount-tower-redhead",
+    "kind": "mount",
+    "at": [
+     -189.34,
+     17.75,
+     888.83
+    ],
+    "out": [
+     0.04,
+     0,
+     -0.999
+    ],
+    "note": "the cafe's redhead over the top of the page (photo 02): 8.4j"
+   },
+   {
+    "name": "mount-tower-panel-left",
+    "kind": "mount",
+    "at": [
+     -188.39,
+     7.46,
+     889.97
+    ],
+    "out": [
+     0.04,
+     0,
+     -0.999
+    ],
+    "note": "the green panel figure (TASTE THE CHICKEN, EO 1:25): 8.4j"
+   },
+   {
+    "name": "mount-tower-panel-right",
+    "kind": "mount",
+    "at": [
+     -192.97,
+     6.64,
+     889.56
+    ],
+    "out": [
+     0.04,
+     0,
+     -0.999
+    ],
+    "note": "the panel figure on the right leg (EO 1:25): 8.4j"
+   },
+   {
+    "name": "mount-tower-balloons",
+    "kind": "mount",
+    "at": [
+     -195.12,
+     10.17,
+     888.29
+    ],
+    "out": [
+     0.04,
+     0,
+     -0.999
+    ],
+    "note": "the speech balloons and the pennant on the page (photo 02): 8.4j"
+   },
+   {
+    "name": "mount-dagwood-face",
+    "kind": "mount",
+    "at": [
+     -215.47,
+     7.9,
+     863.33
+    ],
+    "out": [
+     0.939,
+     0,
+     0.343
+    ],
+    "note": "Dagwood's big face on the east corner (EO 6:57-7:07): 8.4j"
+   },
+   {
+    "name": "mount-blondies-standee",
+    "kind": "mount",
+    "at": [
+     -215.13,
+     4.29,
+     869.32
+    ],
+    "out": [
+     0.987,
+     0,
+     -0.16
+    ],
+    "note": "the Dagwood cut-out with his sandwich by the door (EO 7:05): 8.4j"
+   }
+  ],
+  "closes": [
+   [
+    -212.8073628637686,
+    901.1488923264565,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -213.4182275007684,
+    898.5297555236638,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -212.86376505820223,
+    897.1081021021239,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -210.67559974062243,
+    895.617745694507,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -208.48743442304263,
+    894.12738928689,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -206.29926910546283,
+    892.6370328792731,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -204.8046966127792,
+    893.1812598746488,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -204.341709493183,
+    894.8256841536505,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -213.25371483404896,
+    895.8250046107705,
+    1,
+    0,
+    0.4,
+    0.4
+   ],
+   [
+    -211.60070673952774,
+    894.6991430564722,
+    1,
+    0,
+    0.4,
+    0.4
+   ],
+   [
+    -203.03295767764047,
+    888.9636012378187,
+    1,
+    0,
+    0.6,
+    0.6
+   ],
+   [
+    -200.71363720266478,
+    887.790911110022,
+    1,
+    0,
+    0.6,
+    0.6
+   ],
+   [
+    -200.8,
+    890.5,
+    1,
+    0,
+    2.3,
+    2.3
+   ],
+   [
+    -189.00127846604514,
+    890.3639488613582,
+    1,
+    0,
+    1.7,
+    0.6
+   ],
+   [
+    -193.397762684421,
+    890.1880894926231,
+    1,
+    0,
+    0.49999999999999994,
+    0.6
+   ],
+   [
+    -197.2,
+    892.6,
+    1,
+    0,
+    1.1,
+    1.1
+   ],
+   [
+    -194.6,
+    893.8,
+    1,
+    0,
+    1.1,
+    1.1
+   ],
+   [
+    -172,
+    887,
+    1,
+    0,
+    1.1,
+    1.1
+   ],
+   [
+    -165.5,
+    889.6,
+    1,
+    0,
+    1.1,
+    1.1
+   ],
+   [
+    -211.4,
+    859.6,
+    1,
+    0,
+    1.1,
+    1.1
+   ],
+   [
+    -210.2,
+    863.6,
+    1,
+    0,
+    1.1,
+    1.1
+   ],
+   [
+    -211.9,
+    866.7,
+    1,
+    0,
+    1.1,
+    1.1
+   ],
+   [
+    -207.6,
+    861,
+    1,
+    0,
+    1.1,
+    1.1
+   ]
+  ],
+  "walk": [
+   [
+    [
+     -216.071,
+     866.633,
+     -215.767,
+     868.508,
+     -216.488,
+     868.625,
+     -216.792,
+     866.749
+    ]
+   ],
+   [
+    [
+     -215.894,
+     879.987,
+     -212.63,
+     878.248,
+     -212.694,
+     878.378,
+     -212.695,
+     878.378,
+     -212.695,
+     878.379,
+     -212.695,
+     878.379,
+     -212.695,
+     878.38,
+     -212.695,
+     878.38,
+     -212.695,
+     878.381,
+     -212.695,
+     878.381,
+     -212.695,
+     878.381,
+     -212.695,
+     878.382,
+     -212.694,
+     878.382,
+     -211.164,
+     881.252,
+     -211.164,
+     881.253,
+     -211.164,
+     881.253,
+     -211.164,
+     881.254,
+     -211.163,
+     881.254,
+     -211.163,
+     881.254,
+     -211.162,
+     881.254,
+     -211.162,
+     881.255,
+     -211.162,
+     881.255,
+     -211.161,
+     881.255,
+     -211.161,
+     881.255,
+     -211.16,
+     881.255,
+     -211.16,
+     881.255,
+     -211.159,
+     881.255,
+     -211.159,
+     881.255,
+     -211.158,
+     881.255,
+     -211.158,
+     881.254,
+     -211.157,
+     881.254,
+     -211.157,
+     881.254,
+     -211.157,
+     881.254,
+     -211.156,
+     881.253,
+     -211.156,
+     881.253,
+     -211.156,
+     881.252,
+     -211.155,
+     881.252,
+     -211.155,
+     881.252,
+     -211.155,
+     881.251,
+     -211.155,
+     881.251,
+     -211.105,
+     880.873,
+     -210.967,
+     880.77,
+     -210.45,
+     881.74,
+     -213.962,
+     883.612
+    ]
+   ],
+   [
+    [
+     -210.3,
+     881.7,
+     -210.965,
+     880.768,
+     -210.398,
+     880.345,
+     -209.632,
+     880.365,
+     -209.129,
+     880.809,
+     -208.62,
+     881.9
+    ]
+   ],
+   [
+    [
+     -208.36,
+     887.03,
+     -208.251,
+     885.086,
+     -208.902,
+     885.125,
+     -209.01,
+     883.328,
+     -208.475,
+     883.296,
+     -208.475,
+     883.72,
+     -208.475,
+     883.72,
+     -208.475,
+     883.721,
+     -208.475,
+     883.721,
+     -208.199,
+     884.665,
+     -208.174,
+     885.068,
+     -207.98,
+     885.088,
+     -207.264,
+     885.814,
+     -207.263,
+     885.814,
+     -207.263,
+     885.814,
+     -207.263,
+     885.814,
+     -207.262,
+     885.815,
+     -207.262,
+     885.815,
+     -206.542,
+     886.075,
+     -206.541,
+     886.075,
+     -206.541,
+     886.075,
+     -206.54,
+     886.075,
+     -205.595,
+     886.105,
+     -205.555,
+     887.507,
+     -205.741,
+     887.615,
+     -206.753,
+     887.446
+    ]
+   ],
+   [
+    [
+     -197.91,
+     894.404,
+     -197.577,
+     893.877,
+     -196.056,
+     894.84,
+     -196.389,
+     895.367
+    ]
+   ],
+   [
+    [
+     -177.758,
+     891.904,
+     -181.958,
+     889.955,
+     -181.797,
+     889.824,
+     -181.796,
+     889.824,
+     -181.796,
+     889.823,
+     -181.796,
+     889.823,
+     -181.796,
+     889.822,
+     -181.795,
+     889.822,
+     -181.795,
+     889.822,
+     -181.795,
+     889.821,
+     -181.795,
+     889.821,
+     -181.795,
+     889.82,
+     -181.795,
+     889.82,
+     -181.795,
+     889.819,
+     -181.795,
+     889.819,
+     -181.795,
+     889.818,
+     -181.796,
+     889.818,
+     -181.796,
+     889.817,
+     -181.796,
+     889.817,
+     -181.796,
+     889.817,
+     -181.797,
+     889.816,
+     -181.797,
+     889.816,
+     -181.797,
+     889.816,
+     -181.798,
+     889.815,
+     -182.486,
+     889.496,
+     -182.555,
+     889.28,
+     -180.668,
+     885.535,
+     -175.982,
+     887.709,
+     -176.344,
+     888.856
+    ]
+   ],
+   [
+    [
+     -192.606,
+     896.087,
+     -192.687,
+     895.472,
+     -190.308,
+     895.152,
+     -190.226,
+     895.775
+    ]
+   ],
+   [
+    [
+     -168.777,
+     902.497,
+     -170.351,
+     902.209,
+     -170.219,
+     901.491,
+     -168.646,
+     901.779
+    ]
+   ],
+   [
+    [
+     -161.686,
+     905.505,
+     -160.977,
+     905.681,
+     -161.266,
+     906.846,
+     -161.975,
+     906.67
+    ]
+   ],
+   [
+    [
+     -162.705,
+     909.61,
+     -161.997,
+     909.786,
+     -162.286,
+     910.951,
+     -162.994,
+     910.775
+    ]
+   ]
+  ],
+  "collisionId": "ioa-toon-south",
+  "stats": {
+   "meshes": 29,
+   "tris": 82119,
+   "nearTris": 4232,
+   "colliders": 570,
+   "words": 10,
+   "walkPieces": 0
+  },
+  "eyes": [
+   [
+    -190.6,
+    4.14,
+    893.2
+   ],
+   [
+    -183.6,
+    4.13,
+    891
+   ],
+   [
+    -178,
+    4.26,
+    885
+   ],
+   [
+    -206,
+    4.25,
+    888
+   ],
+   [
+    -209.5,
+    4.28,
+    878
+   ],
+   [
+    -209,
+    4.23,
+    870
+   ],
+   [
+    -213,
+    4.32,
+    856
+   ],
+   [
+    -226,
+    4.26,
+    852
+   ],
+   [
+    -150,
+    4.51,
+    878
+   ],
+   [
+    -140,
+    4.79,
+    876
+   ],
+   [
+    -156,
+    4.33,
+    893
+   ],
+   [
+    -179.1,
+    4.3,
+    888.77
+   ]
+  ],
+  "replaced": [
+   "r2453716",
+   "r2453718",
+   "r2454790",
+   "r2453719"
+  ],
+  "bake": {
+   "split": 0,
+   "canvases": 20,
+   "shared": 2
+  }
+ },
+ "bounds": {
+  "min": [
+   -234.53292846679688,
+   1.5499999523162842,
+   856.253173828125
+  ],
+  "max": [
+   -90.64344787597656,
+   20,
+   952.6407470703125
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

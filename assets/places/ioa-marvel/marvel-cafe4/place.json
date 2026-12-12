@@ -1,0 +1,1454 @@
+{
+ "version": 2,
+ "place": "marvel-cafe4",
+ "land": "ioa-marvel",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 91188,
+  "glbBytes": 324968,
+  "encoding": "gzip",
+  "gpuBytes": 952696,
+  "kinds": {
+   "POSITION Int16 norm": 214620,
+   "NORMAL Int8 norm": 107310,
+   "TEXCOORD_0 Uint16 norm": 143080,
+   "COLOR_0 Uint8 norm": 107310,
+   "index": 165756
+  },
+  "meshes": 22,
+  "primitives": 22,
+  "vertices": 35770,
+  "triangles": 27626,
+  "rawVertexBytes": 1573880
+ },
+ "textures": [
+  {
+   "id": "ioa-marvel-cafe4-sign-arcade-color",
+   "file": "ioa-marvel-cafe4-sign-arcade-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-cafe4-sign-arcade-color.top.ktx2",
+    "bytes": 11603,
+    "width": 432,
+    "height": 128
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.71,
+   "upShare": 0,
+   "srcW": 428,
+   "srcH": 128,
+   "width": 432,
+   "height": 128,
+   "pxPerM": 153,
+   "srcPxPerM": 151.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 10246,
+   "gpu": {
+    "desktop": 73824,
+    "phone": 18528,
+    "astc4": 18528,
+    "etc2": 9264
+   }
+  },
+  {
+   "id": "ioa-marvel-cafe4-sign-arcade-edge-color",
+   "file": "ioa-marvel-cafe4-sign-arcade-edge-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-cafe4-sign-arcade-edge-color.top.ktx2",
+    "bytes": 8806,
+    "width": 704,
+    "height": 128
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.69,
+   "upShare": 0,
+   "srcW": 704,
+   "srcH": 128,
+   "width": 704,
+   "height": 128,
+   "pxPerM": 160,
+   "srcPxPerM": 160,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 10084,
+   "gpu": {
+    "desktop": 120240,
+    "phone": 30128,
+    "astc4": 30128,
+    "etc2": 30128
+   }
+  },
+  {
+   "id": "ioa-marvel-cafe4-sign-cafe-color",
+   "file": "ioa-marvel-cafe4-sign-cafe-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-cafe4-sign-cafe-color.top.ktx2",
+    "bytes": 14275,
+    "width": 2048,
+    "height": 192
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.34,
+   "upShare": 0,
+   "srcW": 2048,
+   "srcH": 192,
+   "width": 2048,
+   "height": 192,
+   "pxPerM": 139,
+   "srcPxPerM": 138.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 16104,
+   "gpu": {
+    "desktop": 524560,
+    "phone": 131344,
+    "astc4": 131344,
+    "etc2": 65672
+   }
+  },
+  {
+   "id": "ioa-marvel-cafe4-disc-4-color",
+   "file": "ioa-marvel-cafe4-disc-4-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-cafe4-disc-4-color.top.ktx2",
+    "bytes": 14015,
+    "width": 512,
+    "height": 512
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0.89,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 512,
+   "width": 512,
+   "height": 512,
+   "pxPerM": 155,
+   "srcPxPerM": 155.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 19179,
+   "gpu": {
+    "desktop": 349552,
+    "phone": 87408,
+    "astc4": 87408,
+    "etc2": 87408
+   }
+  },
+  {
+   "id": "ioa-marvel-cafe4-interior-arcade-color",
+   "file": "ioa-marvel-cafe4-interior-arcade-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-cafe4-interior-arcade-color.top.ktx2",
+    "bytes": 2026,
+    "width": 256,
+    "height": 256
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.38,
+   "upShare": 0,
+   "srcW": 256,
+   "srcH": 256,
+   "width": 256,
+   "height": 256,
+   "pxPerM": 94,
+   "srcPxPerM": 93.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 2583,
+   "gpu": {
+    "desktop": 87408,
+    "phone": 21872,
+    "astc4": 21872,
+    "etc2": 10936
+   }
+  },
+  {
+   "id": "ioa-marvel-cafe4-sign-costumes-color",
+   "file": "ioa-marvel-cafe4-sign-costumes-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-cafe4-sign-costumes-color.top.ktx2",
+    "bytes": 8760,
+    "width": 736,
+    "height": 128
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.39,
+   "upShare": 0,
+   "srcW": 736,
+   "srcH": 128,
+   "width": 736,
+   "height": 128,
+   "pxPerM": 320,
+   "srcPxPerM": 320,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 14956,
+   "gpu": {
+    "desktop": 125712,
+    "phone": 31504,
+    "astc4": 31504,
+    "etc2": 15752
+   }
+  },
+  {
+   "id": "ioa-marvel-cafe4-sign-restrooms-color",
+   "file": "ioa-marvel-cafe4-sign-restrooms-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-cafe4-sign-restrooms-color.top.ktx2",
+    "bytes": 14096,
+    "width": 872,
+    "height": 128
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.52,
+   "upShare": 0,
+   "srcW": 872,
+   "srcH": 128,
+   "width": 872,
+   "height": 128,
+   "pxPerM": 291,
+   "srcPxPerM": 290.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 20527,
+   "gpu": {
+    "desktop": 149040,
+    "phone": 37424,
+    "astc4": 37424,
+    "etc2": 37424
+   }
+  },
+  {
+   "id": "ioa-marvel-cafe4-sign-lockers-color",
+   "file": "ioa-marvel-cafe4-sign-lockers-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-cafe4-sign-lockers-color.top.ktx2",
+    "bytes": 17776,
+    "width": 1088,
+    "height": 128
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.11,
+   "upShare": 0,
+   "srcW": 1084,
+   "srcH": 128,
+   "width": 1088,
+   "height": 128,
+   "pxPerM": 494,
+   "srcPxPerM": 492.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 14629,
+   "gpu": {
+    "desktop": 185808,
+    "phone": 46544,
+    "astc4": 46544,
+    "etc2": 46544
+   }
+  },
+  {
+   "id": "ioa-marvel-cafe4-interior-cafe-color",
+   "file": "ioa-marvel-cafe4-interior-cafe-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-cafe4-interior-cafe-color.top.ktx2",
+    "bytes": 3155,
+    "width": 256,
+    "height": 256
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.49,
+   "upShare": 0,
+   "srcW": 256,
+   "srcH": 256,
+   "width": 256,
+   "height": 256,
+   "pxPerM": 86,
+   "srcPxPerM": 86.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 3869,
+   "gpu": {
+    "desktop": 87408,
+    "phone": 21872,
+    "astc4": 21872,
+    "etc2": 10936
+   }
+  },
+  {
+   "id": "ioa-marvel-cafe4-carved-4-color",
+   "file": "ioa-marvel-cafe4-carved-4-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-cafe4-carved-4-color.top.ktx2",
+    "bytes": 5290,
+    "width": 256,
+    "height": 256
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 2.19,
+   "upShare": 0,
+   "srcW": 256,
+   "srcH": 256,
+   "width": 256,
+   "height": 256,
+   "pxPerM": 197,
+   "srcPxPerM": 196.9,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 8381,
+   "gpu": {
+    "desktop": 87408,
+    "phone": 21872,
+    "astc4": 21872,
+    "etc2": 21872
+   }
+  },
+  {
+   "id": "ioa-marvel-cafe4-sign-lockers-post-color",
+   "file": "ioa-marvel-cafe4-sign-lockers-post-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-cafe4-sign-lockers-post-color.top.ktx2",
+    "bytes": 8765,
+    "width": 512,
+    "height": 96
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 1.14,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 96,
+   "width": 512,
+   "height": 96,
+   "pxPerM": 284,
+   "srcPxPerM": 284.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 8532,
+   "gpu": {
+    "desktop": 65680,
+    "phone": 16528,
+    "astc4": 16528,
+    "etc2": 16528
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-marvel-cafe4",
+   "bounds": {
+    "min": [
+     -50.09,
+     1.59,
+     731.7
+    ],
+    "max": [
+     19.57,
+     15.97,
+     788.15
+    ]
+   },
+   "triangles": 1494,
+   "vertices": 1087,
+   "nodes": 431,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 17756,
+   "decodedBytes": 36056,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-marvel-cafe4--paint--paint-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--membrane--membrane-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "membrane",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--gloss--gloss-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0.05,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--matte--matte-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--look--ioa-marvel-cafe4-sign-arcade-far",
+   "material": "ioa-marvel-cafe4-sign-arcade",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": false,
+     "glow": 0.12
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-cafe4-sign-arcade-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--stone--stone-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "stone",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--look--ioa-marvel-cafe4-sign-arcade-edge-far",
+   "material": "ioa-marvel-cafe4-sign-arcade-edge",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "ink",
+     "color": "#1c2b1e"
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#1c2b1e",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-cafe4-sign-arcade-edge-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--glass--glass-far",
+   "material": "ioa-marvel-cafe4-glass",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.18,
+    "metalness": 0.25,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--look--ioa-marvel-cafe4-sign-cafe-far",
+   "material": "ioa-marvel-cafe4-sign-cafe",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "glow": 0.1
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-cafe4-sign-cafe-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--look--ioa-marvel-cafe4-disc-4-far",
+   "material": "ioa-marvel-cafe4-disc-4",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": true,
+     "glow": 0.06,
+     "double": true
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-cafe4-disc-4-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--paint--paint-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--look--interior-arcade-near",
+   "material": "ioa-marvel-cafe4-interior-arcade",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "glow": 0.45,
+     "rough": 0.9
+    }
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-cafe4-interior-arcade-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--matte--matte-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--gloss--gloss-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0.05,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--glass--glass-near",
+   "material": "ioa-marvel-cafe4-glass",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.18,
+    "metalness": 0.25,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--stone--stone-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "stone",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--look--ioa-marvel-cafe4-sign-costumes-near",
+   "material": "ioa-marvel-cafe4-sign-costumes",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": true,
+     "glow": 0.1
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-cafe4-sign-costumes-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--look--ioa-marvel-cafe4-sign-restrooms-near",
+   "material": "ioa-marvel-cafe4-sign-restrooms",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": true,
+     "glow": 0.1
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-cafe4-sign-restrooms-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--look--ioa-marvel-cafe4-sign-lockers-near",
+   "material": "ioa-marvel-cafe4-sign-lockers",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": true,
+     "glow": 0.1
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-cafe4-sign-lockers-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--look--interior-cafe-near",
+   "material": "ioa-marvel-cafe4-interior-cafe",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "glow": 0.3,
+     "rough": 0.9
+    }
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-cafe4-interior-cafe-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--look--ioa-marvel-cafe4-carved-4-near",
+   "material": "ioa-marvel-cafe4-carved-4",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": true
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-cafe4-carved-4-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-cafe4--look--ioa-marvel-cafe4-sign-lockers-post-near",
+   "material": "ioa-marvel-cafe4-sign-lockers-post",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": true,
+     "glow": 0.08
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-cafe4-sign-lockers-post-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -15,
+   761
+  ],
+  "nearM": 240,
+  "nearPhoneM": 120,
+  "near": [
+   "ioa-marvel-cafe4--paint--paint-near",
+   "ioa-marvel-cafe4--look--interior-arcade-near",
+   "ioa-marvel-cafe4--matte--matte-near",
+   "ioa-marvel-cafe4--gloss--gloss-near",
+   "ioa-marvel-cafe4--glass--glass-near",
+   "ioa-marvel-cafe4--stone--stone-near",
+   "ioa-marvel-cafe4--look--ioa-marvel-cafe4-sign-costumes-near",
+   "ioa-marvel-cafe4--look--ioa-marvel-cafe4-sign-restrooms-near",
+   "ioa-marvel-cafe4--look--ioa-marvel-cafe4-sign-lockers-near",
+   "ioa-marvel-cafe4--look--interior-cafe-near",
+   "ioa-marvel-cafe4--look--ioa-marvel-cafe4-carved-4-near",
+   "ioa-marvel-cafe4--look--ioa-marvel-cafe4-sign-lockers-post-near"
+  ],
+  "collisionId": "ioa-marvel-cafe4",
+  "ground": 1.96,
+  "marks": [
+   {
+    "id": "sign-sw-arcadecorner",
+    "c": [
+     -47.830093153925624,
+     6.035,
+     770.756515867995
+    ],
+    "n": [
+     -0.4046,
+     0.9145
+    ],
+    "w": 2.5
+   },
+   {
+    "id": "sign-nw-arcadenw",
+    "c": [
+     -42.36215407999379,
+     5.71,
+     759.2372415187355
+    ],
+    "n": [
+     -0.7348,
+     -0.6783
+    ],
+    "w": 4.4
+   },
+   {
+    "id": "sign-nw-arcadecorner",
+    "c": [
+     -48.531792399982336,
+     6.035,
+     768.1039421481266
+    ],
+    "n": [
+     -0.7348,
+     -0.6783
+    ],
+    "w": 2.3999999999999986
+   },
+   {
+    "id": "cafe-drum",
+    "c": [
+     -29.207449999999998,
+     5.4350000000000005,
+     735.84968
+    ],
+    "n": [
+     -0.2895,
+     -0.9572
+    ],
+    "w": 6.2
+   },
+   {
+    "id": "disc-4",
+    "c": [
+     -32.985162,
+     4.16,
+     741.3821429999999
+    ],
+    "n": [
+     -0.0474,
+     -0.9989
+    ],
+    "w": 3.3
+   },
+   {
+    "id": "fin-4",
+    "c": [
+     -10.079295493501848,
+     4.46,
+     733.8216753610989
+    ],
+    "n": [
+     0.9647,
+     0.2632
+    ],
+    "w": 1.3
+   }
+  ],
+  "mounts": [
+   {
+    "id": "terrace-roof-figures",
+    "c": [
+     -15.224,
+     10.085,
+     735.8
+    ],
+    "y": [
+     7.71,
+     12.46
+    ],
+    "w": 9,
+    "n": [
+     -0.24361501178602255,
+     -0.9698720152847468
+    ],
+    "what": "the painted figures standing on the terrace canopy's roof (SIW 2:17-2:33, EO 16:44)"
+   },
+   {
+    "id": "flame-arc",
+    "c": [
+     -28.31,
+     8.66,
+     738.817
+    ],
+    "y": [
+     6.36,
+     10.96
+    ],
+    "w": 6,
+    "n": [
+     -0.28903179694447134,
+     -0.9573194975320674
+    ],
+    "what": "the flame trail arching over the CAFE saucer (SIW 2:17, EO 16:44)"
+   },
+   {
+    "id": "store-figure",
+    "c": [
+     -37.69852162782372,
+     6.96,
+     775.4147991693925
+    ],
+    "y": [
+     2.96,
+     10.96
+    ],
+    "w": 5,
+    "n": [
+     -0.4046,
+     0.9145
+    ],
+    "what": "the leaping clawed figure over the STORE door (SMT 2:15-2:25)",
+    "misplaced": "8.3g-b: belongs on w45834909's south-east corner (SMT 2:20-2:24, EO 16:00)"
+   },
+   {
+    "id": "snacks-burst",
+    "c": [
+     -43.55111070110195,
+     7.010000000000001,
+     772.8249727004289
+    ],
+    "y": [
+     5.66,
+     8.36
+    ],
+    "w": 3.6,
+    "n": [
+     -0.4046,
+     0.9145
+    ],
+    "what": "the painted burst over SNACKS & DRINKS (SMT 2:14-2:16)",
+    "misplaced": "8.3g-b: belongs over SNACKS & DRINKS on w184064178 or w45834909's south face (SMT 2:14-2:16)"
+   }
+  ],
+  "stats": {
+   "meshes": 22,
+   "tris": 27626,
+   "nearTris": 18484,
+   "farTris": 9142,
+   "colliders": 66,
+   "bays": 14
+  },
+  "bake": {
+   "split": 0,
+   "keys": {
+    "paint": 2,
+    "membrane": 1,
+    "gloss": 2,
+    "matte": 2,
+    "stone": 2,
+    "glass": 2
+   },
+   "looks": {
+    "tex": 10,
+    "ink": 1
+   },
+   "art": [
+    "ioa-marvel-cafe4-interior-arcade",
+    "ioa-marvel-cafe4-interior-cafe"
+   ],
+   "canvases": 11,
+   "shared": 0
+  }
+ },
+ "bounds": {
+  "min": [
+   -50.086788177490234,
+   1.5964996814727783,
+   731.6416015625
+  ],
+  "max": [
+   19.650344848632812,
+   21.15999984741211,
+   788.6561279296875
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

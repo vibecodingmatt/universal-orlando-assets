@@ -1,0 +1,1733 @@
+{
+ "version": 2,
+ "place": "toon-station",
+ "land": "ioa-toon",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 128406,
+  "glbBytes": 272028,
+  "encoding": "gzip",
+  "gpuBytes": 831460,
+  "kinds": {
+   "POSITION Int16 norm": 196410,
+   "NORMAL Int8 norm": 98205,
+   "TEXCOORD_0 Uint16 norm": 128988,
+   "COLOR_0 Uint8 norm": 97833,
+   "index": 109710,
+   "TEXCOORD_0 Float32": 3904
+  },
+  "meshes": 18,
+  "primitives": 18,
+  "vertices": 32735,
+  "triangles": 18285,
+  "rawVertexBytes": 1438852
+ },
+ "textures": [
+  {
+   "id": "station-letters-dudley-color",
+   "file": "station-letters-dudley-color.ktx2",
+   "top": {
+    "file": "station-letters-dudley-color.top.ktx2",
+    "bytes": 17669,
+    "width": 488,
+    "height": 120
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 6.01,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 256,
+   "width": 488,
+   "height": 120,
+   "pxPerM": 257,
+   "srcPxPerM": 540.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 11885,
+   "gpu": {
+    "desktop": 78576,
+    "phone": 20016,
+    "astc4": 20016,
+    "etc2": 20016
+   }
+  },
+  {
+   "id": "station-cut-rip-f-color",
+   "file": "station-cut-rip-f-color.ktx2",
+   "top": {
+    "file": "station-cut-rip-f-color.top.ktx2",
+    "bytes": 26080,
+    "width": 504,
+    "height": 320
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.81,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 640,
+   "width": 504,
+   "height": 320,
+   "pxPerM": 254,
+   "srcPxPerM": 516.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 21337,
+   "gpu": {
+    "desktop": 215328,
+    "phone": 54048,
+    "astc4": 54048,
+    "etc2": 54048
+   }
+  },
+  {
+   "id": "station-cut-rip-b-color",
+   "file": "station-cut-rip-b-color.ktx2",
+   "top": {
+    "file": "station-cut-rip-b-color.top.ktx2",
+    "bytes": 6666,
+    "width": 520,
+    "height": 320
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.81,
+   "upShare": 0.02,
+   "srcW": 1024,
+   "srcH": 640,
+   "width": 520,
+   "height": 320,
+   "pxPerM": 257,
+   "srcPxPerM": 506.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 7216,
+   "gpu": {
+    "desktop": 222224,
+    "phone": 55824,
+    "astc4": 55824,
+    "etc2": 55824
+   }
+  },
+  {
+   "id": "station-cut-saw-f-color",
+   "file": "station-cut-saw-f-color.ktx2",
+   "top": {
+    "file": "station-cut-saw-f-color.top.ktx2",
+    "bytes": 35836,
+    "width": 592,
+    "height": 328
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.64,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 576,
+   "width": 592,
+   "height": 328,
+   "pxPerM": 257,
+   "srcPxPerM": 444.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 28384,
+   "gpu": {
+    "desktop": 259680,
+    "phone": 65504,
+    "astc4": 65504,
+    "etc2": 65504
+   }
+  },
+  {
+   "id": "station-cut-saw-b-color",
+   "file": "station-cut-saw-b-color.ktx2",
+   "top": {
+    "file": "station-cut-saw-b-color.top.ktx2",
+    "bytes": 8910,
+    "width": 600,
+    "height": 336
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.64,
+   "upShare": 0.02,
+   "srcW": 1024,
+   "srcH": 576,
+   "width": 600,
+   "height": 336,
+   "pxPerM": 256,
+   "srcPxPerM": 436.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 9356,
+   "gpu": {
+    "desktop": 269456,
+    "phone": 67856,
+    "astc4": 67856,
+    "etc2": 67856
+   }
+  },
+  {
+   "id": "station-cut-falls-f-color",
+   "file": "station-cut-falls-f-color.ktx2",
+   "top": {
+    "file": "station-cut-falls-f-color.top.ktx2",
+    "bytes": 38938,
+    "width": 1024,
+    "height": 320
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.37,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 320,
+   "width": 1024,
+   "height": 320,
+   "pxPerM": 481,
+   "srcPxPerM": 480.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 41664,
+   "gpu": {
+    "desktop": 437072,
+    "phone": 109392,
+    "astc4": 109392,
+    "etc2": 109392
+   }
+  },
+  {
+   "id": "station-cut-falls-b-color",
+   "file": "station-cut-falls-b-color.ktx2",
+   "top": {
+    "file": "station-cut-falls-b-color.top.ktx2",
+    "bytes": 17999,
+    "width": 1024,
+    "height": 320
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.37,
+   "upShare": 0.04,
+   "srcW": 1024,
+   "srcH": 320,
+   "width": 1024,
+   "height": 320,
+   "pxPerM": 469,
+   "srcPxPerM": 469.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 18803,
+   "gpu": {
+    "desktop": 437072,
+    "phone": 109392,
+    "astc4": 109392,
+    "etc2": 109392
+   }
+  },
+  {
+   "id": "station-letters-express-color",
+   "file": "station-letters-express-color.ktx2",
+   "top": {
+    "file": "station-letters-express-color.top.ktx2",
+    "bytes": 28022,
+    "width": 1024,
+    "height": 384
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 1.96,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 384,
+   "width": 1024,
+   "height": 384,
+   "pxPerM": 747,
+   "srcPxPerM": 746.9,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 36037,
+   "gpu": {
+    "desktop": 524368,
+    "phone": 131152,
+    "astc4": 131152,
+    "etc2": 131152
+   }
+  },
+  {
+   "id": "station-letters-wait-color",
+   "file": "station-letters-wait-color.ktx2",
+   "top": {
+    "file": "station-letters-wait-color.top.ktx2",
+    "bytes": 22448,
+    "width": 512,
+    "height": 1024
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 0.72,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 1024,
+   "width": 512,
+   "height": 1024,
+   "pxPerM": 833,
+   "srcPxPerM": 832.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 32179,
+   "gpu": {
+    "desktop": 699088,
+    "phone": 174800,
+    "astc4": 174800,
+    "etc2": 174800
+   }
+  },
+  {
+   "id": "station-letters-lockers-color",
+   "file": "station-letters-lockers-color.ktx2",
+   "top": {
+    "file": "station-letters-lockers-color.top.ktx2",
+    "bytes": 21745,
+    "width": 1024,
+    "height": 256
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.33,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 256,
+   "width": 1024,
+   "height": 256,
+   "pxPerM": 628,
+   "srcPxPerM": 628.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 22136,
+   "gpu": {
+    "desktop": 349584,
+    "phone": 87440,
+    "astc4": 87440,
+    "etc2": 87440
+   }
+  },
+  {
+   "id": "station-net-color",
+   "file": "station-net-color.ktx2",
+   "top": {
+    "file": "station-net-color.top.ktx2",
+    "bytes": 869,
+    "width": 64,
+    "height": 64
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.29,
+   "upShare": 0,
+   "srcW": 64,
+   "srcH": 64,
+   "width": 64,
+   "height": 64,
+   "pxPerM": 427,
+   "srcPxPerM": 426.7,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 1025,
+   "gpu": {
+    "desktop": 5488,
+    "phone": 1392,
+    "astc4": 1392,
+    "etc2": 1392
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-toon-station",
+   "bounds": {
+    "min": [
+     -274.3,
+     4.36,
+     903.62
+    ],
+    "max": [
+     -209.85,
+     9.15,
+     937.51
+    ]
+   },
+   "triangles": 1419,
+   "vertices": 1245,
+   "nodes": 387,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 20512,
+   "decodedBytes": 36096,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-toon-station-paint-far",
+   "material": "station-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-wood-far",
+   "material": "station-wood",
+   "branch": "archetype",
+   "archetype": "wood",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-metal-far",
+   "material": "station-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0.5,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-water-far",
+   "material": "station-water",
+   "branch": "archetype",
+   "archetype": "water",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "waterId": "r2455551"
+   },
+   "mat": {
+    "roughness": 0.12,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-letters-dudley",
+   "material": "station-letters-dudley",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "station-letters-dudley-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-cut-rip-f",
+   "material": "station-cut-rip-f",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "station-cut-rip-f-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-cut-rip-b",
+   "material": "station-cut-rip-b",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "station-cut-rip-b-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-cut-saw-f",
+   "material": "station-cut-saw-f",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "station-cut-saw-f-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-cut-saw-b",
+   "material": "station-cut-saw-b",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "station-cut-saw-b-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-cut-falls-f",
+   "material": "station-cut-falls-f",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "station-cut-falls-f-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-cut-falls-b",
+   "material": "station-cut-falls-b",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "station-cut-falls-b-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-letters-express",
+   "material": "station-letters-express",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "station-letters-express-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-letters-wait",
+   "material": "station-letters-wait",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "station-letters-wait-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-letters-lockers",
+   "material": "station-letters-lockers",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "station-letters-lockers-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-paint-near",
+   "material": "station-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-lamp-near",
+   "material": "station-lamp",
+   "branch": "archetype",
+   "archetype": "lamp",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-metal-near",
+   "material": "station-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0.5,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-station-net-near",
+   "material": "station-net",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "station-net-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -246,
+   925
+  ],
+  "nearM": 160,
+  "nearPhoneM": 90,
+  "near": [
+   "ioa-toon-station-paint-near",
+   "ioa-toon-station-lamp-near",
+   "ioa-toon-station-metal-near",
+   "ioa-toon-station-net-near"
+  ],
+  "marks": [
+   {
+    "name": "mount-gate-dudley",
+    "kind": "mount",
+    "at": [
+     -236.40660000000003,
+     5.9399999999999995,
+     920.3833750000001
+    ],
+    "out": [
+     0.3752,
+     0,
+     -0.9269
+    ],
+    "note": "Dudley Do-Right's cut-out pointing at the EXPRESS board on the gate's east wing (EO 27:45-27:55): 8.4j"
+   },
+   {
+    "name": "mount-gate-top",
+    "kind": "mount",
+    "at": [
+     -238.72496,
+     11.74,
+     919.7146200000001
+    ],
+    "out": [
+     0.3752,
+     0,
+     -0.9269
+    ],
+    "note": "any figure 8.4j finds over the RIP SAW FALLS sign (none in EO 27:43, 4KU 3:59): 8.4j"
+   },
+   {
+    "name": "logs-slot",
+    "kind": "mount",
+    "at": [
+     -270.07050000000004,
+     5.728999999999999,
+     930.2125
+    ],
+    "out": [
+     0.6475965377537715,
+     0,
+     0.761983414707517
+    ],
+    "note": "the station's empty trough: 8.4m's red logs float in it (water at the trough's water mesh, 3 in over the floor)"
+   }
+  ],
+  "closes": [
+   [
+    -242.9997839,
+    918.1999688000001,
+    0.9269,
+    0.3752,
+    1.05,
+    1.05
+   ],
+   [
+    -234.6002161,
+    921.6000312000001,
+    0.9269,
+    0.3752,
+    1.05,
+    1.05
+   ],
+   [
+    -241.09454095,
+    918.9711924000001,
+    0.9269,
+    0.3752,
+    1.0554999999999999,
+    0.35
+   ],
+   [
+    -236.50545905,
+    920.8288076000001,
+    0.9269,
+    0.3752,
+    1.0554999999999999,
+    0.35
+   ],
+   [
+    -241.4,
+    923.4,
+    1,
+    0,
+    0.3,
+    0.3
+   ],
+   [
+    -240.6,
+    936.6,
+    1,
+    0,
+    1.8,
+    0.65
+   ],
+   [
+    -238.6,
+    933.9,
+    0.13042370873814554,
+    0.9914583481916864,
+    0.7,
+    0.7
+   ],
+   [
+    -246.4307398,
+    934.5005838999999,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -246.3890398,
+    935.9999839,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -249.60194884999999,
+    935.0993618,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -249.83654884999999,
+    936.5809118,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -252.8645523,
+    934.68386765,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -253.0741923,
+    935.86538765,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -255.99557114999996,
+    934.0354618,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -257.11889114999997,
+    937.1384518,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -258.80349115,
+    932.8064018,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -259.99489115,
+    936.0974518,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -261.7763262,
+    932.04950155,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -262.5483062,
+    934.1095815499999,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -264.64032915,
+    930.9760104,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -265.44808915,
+    933.1295004,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -266.9350475,
+    928.4060136500001,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -268.6376075,
+    932.89401365,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -270.0078675,
+    927.88201365,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -271.3202575,
+    931.34151365,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -272.8680325,
+    926.7969863499999,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -274.1804225000001,
+    930.2564863499999,
+    1,
+    0,
+    0.2,
+    0.2
+   ],
+   [
+    -229.52649110640675,
+    911.9529822128135,
+    0.31622776601684116,
+    0.9486832980505128,
+    0.25,
+    0.25
+   ],
+   [
+    -227.97298221281346,
+    916.6135088935933,
+    0.31622776601684116,
+    0.9486832980505128,
+    0.25,
+    0.25
+   ],
+   [
+    -232.69350889359328,
+    918.1870177871866,
+    0.31622776601684116,
+    0.9486832980505128,
+    0.25,
+    0.25
+   ],
+   [
+    -234.24701778718656,
+    913.5264911064068,
+    0.31622776601684116,
+    0.9486832980505128,
+    0.25,
+    0.25
+   ],
+   [
+    -228.7497366596101,
+    914.2832455532034,
+    0.31622776601684116,
+    0.9486832980505128,
+    0.25,
+    0.25
+   ],
+   [
+    -233.47026334038992,
+    915.8567544467967,
+    0.31622776601684116,
+    0.9486832980505128,
+    0.25,
+    0.25
+   ],
+   [
+    -231.74300000000002,
+    914.0210000000001,
+    0.4405865877175293,
+    0.8977101195393888,
+    0.8,
+    0.9
+   ],
+   [
+    -230.222,
+    916.0340000000001,
+    0.3778459721894483,
+    0.925868468682356,
+    0.8,
+    0.9
+   ],
+   [
+    -217.67734416493496,
+    908.8445388796284,
+    -0.8320206284496107,
+    0.5547446924796261,
+    0.25,
+    0.25
+   ],
+   [
+    -221.65953591355512,
+    911.4996410026366,
+    -0.8320206284496107,
+    0.5547446924796261,
+    0.25,
+    0.25
+   ],
+   [
+    -224.43765583506504,
+    907.3324611203717,
+    -0.8320206284496107,
+    0.5547446924796261,
+    0.25,
+    0.25
+   ],
+   [
+    -220.4554640864449,
+    904.6773589973635,
+    -0.8320206284496107,
+    0.5547446924796261,
+    0.25,
+    0.25
+   ],
+   [
+    -219.66844003924504,
+    910.1720899411325,
+    -0.8320206284496107,
+    0.5547446924796261,
+    0.25,
+    0.25
+   ],
+   [
+    -222.44655996075497,
+    906.0049100588676,
+    -0.8320206284496107,
+    0.5547446924796261,
+    0.25,
+    0.25
+   ],
+   [
+    -220.236625,
+    907.216175,
+    -0.8713562644198721,
+    0.4906508539238935,
+    0.8,
+    0.9
+   ],
+   [
+    -221.728375,
+    909.1858250000001,
+    -0.840169934867256,
+    0.5423232251574247,
+    0.8,
+    0.9
+   ],
+   [
+    -214.92487691582684,
+    922.9281716152706,
+    -0.2717459899230803,
+    -0.9623690128847276,
+    0.25,
+    0.25
+   ],
+   [
+    -216.2161785198576,
+    918.3551192204244,
+    -0.2717459899230803,
+    -0.9623690128847276,
+    0.25,
+    0.25
+   ],
+   [
+    -211.33912308417317,
+    916.9778283847294,
+    -0.2717459899230803,
+    -0.9623690128847276,
+    0.25,
+    0.25
+   ],
+   [
+    -210.0478214801424,
+    921.5508807795756,
+    -0.2717459899230803,
+    -0.9623690128847276,
+    0.25,
+    0.25
+   ],
+   [
+    -215.57052771784223,
+    920.6416454178475,
+    -0.2717459899230803,
+    -0.9623690128847276,
+    0.25,
+    0.25
+   ],
+   [
+    -210.69347228215779,
+    919.2643545821525,
+    -0.2717459899230803,
+    -0.9623690128847276,
+    0.25,
+    0.25
+   ],
+   [
+    -213.79218389977672,
+    922.3693012449487,
+    0.962361410788939,
+    -0.2717729107625021,
+    1.116950072241107,
+    0.35
+   ],
+   [
+    -211.16118389977674,
+    921.6263012449488,
+    0.962361410788939,
+    -0.2717729107625021,
+    0.666950072241107,
+    0.35
+   ],
+   [
+    -221.94799999999998,
+    903.624,
+    1,
+    0,
+    0.9,
+    0.9
+   ],
+   [
+    -218.148,
+    904.424,
+    1,
+    0,
+    0.9,
+    0.9
+   ]
+  ],
+  "walk": [
+   [
+    [
+     -238.5,
+     918.5,
+     -235.2,
+     918.8,
+     -233.4,
+     921.6,
+     -235.4,
+     926.2,
+     -235.823,
+     927.638,
+     -236.61,
+     928.592,
+     -237.557,
+     931.443,
+     -237.019,
+     935.949,
+     -239.599,
+     937.5,
+     -243.2,
+     937.5,
+     -243.2,
+     936.8,
+     -241.2,
+     936.8,
+     -241.2,
+     935.8,
+     -240.2,
+     935.8,
+     -240.2,
+     934.95,
+     -244.96,
+     935.66,
+     -245.1,
+     933.96,
+     -248.469,
+     934.318,
+     -250,
+     931,
+     -249.198,
+     929.736,
+     -248.77,
+     930.416,
+     -241.155,
+     925.618,
+     -242.588,
+     923.345,
+     -242.182,
+     923.082,
+     -242.136,
+     922.805,
+     -243.908,
+     919.685,
+     -243.4,
+     914.6,
+     -243.4,
+     906.8,
+     -243.213,
+     906.8,
+     -240.41,
+     907.92,
+     -240.3,
+     913.9
+    ]
+   ]
+  ],
+  "collisionId": "ioa-toon-station",
+  "stats": {
+   "meshes": 8,
+   "tris": 18223,
+   "nearTris": 884,
+   "colliders": 1419,
+   "logs": 10,
+   "bays": 9,
+   "walkPieces": 0,
+   "signs": 10
+  },
+  "eyes": [
+   [
+    -248.049,
+    5.408,
+    935.646
+   ],
+   [
+    -251.325,
+    5.461,
+    935.434
+   ],
+   [
+    -254.576,
+    5.536,
+    934.888
+   ],
+   [
+    -257.638,
+    5.598,
+    934.079
+   ],
+   [
+    -260.514,
+    5.667,
+    933.038
+   ],
+   [
+    -263.384,
+    5.681,
+    931.981
+   ],
+   [
+    -266.248,
+    5.653,
+    930.907
+   ],
+   [
+    -269.11,
+    5.332,
+    929.827
+   ],
+   [
+    -271.97,
+    5.098,
+    928.742
+   ],
+   [
+    -238.6,
+    4.78,
+    916
+   ],
+   [
+    -241.6,
+    4.67,
+    912
+   ],
+   [
+    -239,
+    4.84,
+    921
+   ],
+   [
+    -231.179,
+    4.996,
+    914.72
+   ],
+   [
+    -220.748,
+    4.815,
+    908.024
+   ],
+   [
+    -213.267,
+    4.882,
+    920.693
+   ],
+   [
+    -239.5,
+    4.84,
+    924
+   ],
+   [
+    -239.6,
+    5.47,
+    935
+   ]
+  ],
+  "replaced": [
+   "w184309529",
+   "w184309531"
+  ],
+  "floorC": 4.84,
+  "bake": {
+   "split": 0,
+   "canvases": 11,
+   "shared": 0
+  }
+ },
+ "bounds": {
+  "min": [
+   -279.2943420410156,
+   -0.8849999904632568,
+   902.2739868164062
+  ],
+  "max": [
+   -209.6158905029297,
+   11.609999656677246,
+   938
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

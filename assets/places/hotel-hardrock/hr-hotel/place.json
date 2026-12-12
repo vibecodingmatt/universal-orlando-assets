@@ -1,0 +1,465 @@
+{
+ "version": 2,
+ "place": "hr-hotel",
+ "land": "hotel-hardrock",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 156219,
+  "glbBytes": 601724,
+  "encoding": "gzip",
+  "gpuBytes": 1942370,
+  "kinds": {
+   "TEXCOORD_0 Float32": 394352,
+   "_AUX Float32": 209576,
+   "POSITION Int16 norm": 342828,
+   "NORMAL Int8 norm": 171414,
+   "COLOR_0 Uint8 norm": 148866,
+   "index": 201450,
+   "_RGBX Float32": 90192,
+   "_AUX Uint16 norm": 9488,
+   "TEXCOORD_0 Uint16 norm": 31376
+  },
+  "meshes": 10,
+  "primitives": 10,
+  "vertices": 57138,
+  "triangles": 33575,
+  "rawVertexBytes": 2742624
+ },
+ "textures": [
+  {
+   "id": "hr-sign-color",
+   "file": "hr-sign-color.ktx2",
+   "top": {
+    "file": "hr-sign-color.top.ktx2",
+    "bytes": 57944,
+    "width": 1024,
+    "height": 768
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.3,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 768,
+   "width": 1024,
+   "height": 768,
+   "pxPerM": 231,
+   "srcPxPerM": 230.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 75689,
+   "gpu": {
+    "desktop": 1048624,
+    "phone": 262192,
+    "astc4": 262192,
+    "etc2": 262192
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "hard-rock-hotel",
+   "bounds": {
+    "min": [
+     366.49,
+     -1.51,
+     28.56
+    ],
+    "max": [
+     555.99,
+     30.57,
+     206.6
+    ]
+   },
+   "triangles": 1782,
+   "vertices": 2267,
+   "nodes": 511,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 28167,
+   "decodedBytes": 54504,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "hard-rock-walls",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "stucco",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.93,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "hard-rock-roofs",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "tile",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "hard-rock-windows",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "glazing",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 1,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "hard-rock-domes",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "dome",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "hard-rock-sign",
+   "material": "hr-sign",
+   "branch": "archetype",
+   "archetype": "sign",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "hr-sign-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "hard-rock-awnings",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "awning",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "hard-rock-lamps",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "lamp",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "hard-rock-floors",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "paving",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.88,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "hard-rock-trim",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "stucco",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.93,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "hard-rock-rails",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "iron",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   453.704,
+   78.794
+  ],
+  "held": [
+   "hard-rock-roofs",
+   "hard-rock-windows",
+   "hard-rock-domes",
+   "hard-rock-sign",
+   "hard-rock-awnings",
+   "hard-rock-lamps"
+  ],
+  "fine": [
+   "hard-rock-trim",
+   "hard-rock-rails"
+  ],
+  "fineM": 380,
+  "walls": "hard-rock-walls",
+  "rgbx": [
+   "hard-rock-roofs",
+   "hard-rock-windows"
+  ],
+  "built": {
+   "tris": 33575,
+   "windows": 1036,
+   "draws": 10,
+   "colliderTris": 1782
+  },
+  "collisionId": "hard-rock-hotel"
+ },
+ "bounds": {
+  "min": [
+   366.5,
+   -1.5,
+   28.531641006469727
+  ],
+  "max": [
+   555.9881591796875,
+   32.127498626708984,
+   206.62933349609375
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

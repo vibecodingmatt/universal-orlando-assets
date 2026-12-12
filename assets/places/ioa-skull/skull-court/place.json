@@ -1,0 +1,258 @@
+{
+ "version": 2,
+ "place": "skull-court",
+ "land": "ioa-skull",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 394515,
+  "glbBytes": 830816,
+  "encoding": "gzip",
+  "gpuBytes": 2104716,
+  "kinds": {
+   "POSITION Int16 norm": 390072,
+   "COLOR_0 Uint16 norm": 390072,
+   "NORMAL Int8 norm": 195036,
+   "index": 739464
+  },
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 65012,
+  "triangles": 123244,
+  "rawVertexBytes": 2340432
+ },
+ "textures": [],
+ "collision": [
+  {
+   "id": "ioa-skull-court",
+   "bounds": {
+    "min": [
+     -373.47,
+     4.18,
+     910.98
+    ],
+    "max": [
+     -355.8,
+     7.85,
+     927.8
+    ]
+   },
+   "triangles": 504,
+   "vertices": 336,
+   "nodes": 147,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 6256,
+   "decodedBytes": 12000,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-skull-court-wood",
+   "material": "ioa-skull-court-bamboo",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-skull-court-cord",
+   "material": "ioa-skull-court-cord",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -367.058,
+   912.687
+  ],
+  "coverR": 12,
+  "closes": [
+   [
+    -366.198,
+    912.657,
+    0.9986,
+    -0.0523,
+    0.64,
+    0.615
+   ],
+   [
+    -368.182,
+    911.294,
+    0.9986,
+    -0.0523,
+    0.36,
+    0.28
+   ],
+   [
+    -365.727,
+    922.639,
+    -0.7023,
+    0.7119,
+    7.1,
+    0.06
+   ],
+   [
+    -366.918,
+    921.569,
+    -0.7023,
+    0.7119,
+    5.725,
+    0.06
+   ],
+   [
+    -369.586,
+    921.852,
+    -0.7022,
+    0.7119,
+    4.95,
+    0.06
+   ],
+   [
+    -370.533,
+    920.391,
+    -0.7023,
+    0.7119,
+    4.025,
+    0.06
+   ]
+  ],
+  "stats": {
+   "meshes": 2,
+   "triangles": 123244,
+   "posts": 32,
+   "poles": 197,
+   "colliders": 504,
+   "ms": 125
+  },
+  "marks": {
+   "board-attraction-entrance": {
+    "at": [
+     -366.134,
+     7.258,
+     913.119
+    ],
+    "hooks": [
+     [
+      -366.683,
+      7.259,
+      913.148
+     ],
+     [
+      -365.585,
+      7.259,
+      913.09
+     ]
+    ],
+    "facing": [
+     -0.05234,
+     0,
+     -0.99863
+    ],
+    "note": "8.5d-c for 8.5j-b: ATTRACTION ENTRANCE over the stroller pen, the mouth's left (photo 07); the frame's top pole, a 5 ft 8 in board fits between the frame's end poles; 8.5d-f: over the grown pen's middle; 8.5e-n-a: over the pen in the narrower mouth"
+   },
+   "board-express": {
+    "at": [
+     -367.782,
+     7.269,
+     913.206
+    ],
+    "hooks": [
+     [
+      -368.281,
+      7.274,
+      913.232
+     ],
+     [
+      -367.283,
+      7.265,
+      913.179
+     ]
+    ],
+    "facing": [
+     -0.05234,
+     0,
+     -0.99863
+    ],
+    "note": "8.5d-c for 8.5j-b: the Express board under the mouth's middle-right, west of the lantern (photo 07); 8.5e-n-a: the narrower mouth"
+   }
+  }
+ },
+ "bounds": {
+  "min": [
+   -373.4186706542969,
+   4.156548500061035,
+   911.0068359375
+  ],
+  "max": [
+   -355.93621826171875,
+   8.113354682922363,
+   927.8230590820312
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

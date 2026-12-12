@@ -1,0 +1,443 @@
+{
+ "version": 2,
+ "place": "jp-shops-s",
+ "land": "ioa-jurassic",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 103911,
+  "glbBytes": 272768,
+  "encoding": "gzip",
+  "gpuBytes": 1129118,
+  "kinds": {
+   "POSITION Int16 norm": 213084,
+   "NORMAL Int8 norm": 106542,
+   "COLOR_0 Uint8 norm": 106446,
+   "_INFO Int16 norm": 123906,
+   "index": 188004,
+   "_INFO Float32": 177876,
+   "_INFO Uint16 norm": 48,
+   "TEXCOORD_0 Uint16 norm": 128
+  },
+  "meshes": 7,
+  "primitives": 7,
+  "vertices": 35514,
+  "triangles": 31334,
+  "rawVertexBytes": 1704160
+ },
+ "textures": [
+  {
+   "id": "soda-color",
+   "file": "soda-color.ktx2",
+   "top": {
+    "file": "soda-color.top.ktx2",
+    "bytes": 6265,
+    "width": 320,
+    "height": 120
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 1.55,
+   "upShare": 0,
+   "srcW": 320,
+   "srcH": 120,
+   "width": 320,
+   "height": 120,
+   "pxPerM": 571,
+   "srcPxPerM": 571.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 8019,
+   "gpu": {
+    "desktop": 51472,
+    "phone": 13072,
+    "astc4": 13072,
+    "etc2": 6536
+   }
+  },
+  {
+   "id": "signs-color",
+   "file": "signs-color.ktx2",
+   "top": {
+    "file": "signs-color.top.ktx2",
+    "bytes": 677279,
+    "width": 2048,
+    "height": 2048
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 3.05,
+   "upShare": 0,
+   "srcW": 2048,
+   "srcH": 2048,
+   "width": 2048,
+   "height": 2048,
+   "pxPerM": 811,
+   "srcPxPerM": 811.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 16,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 384706,
+   "gpu": {
+    "desktop": 5592432,
+    "phone": 1398128,
+    "astc4": 1398128,
+    "etc2": 1398128
+   }
+  },
+  {
+   "id": "signs-normal",
+   "file": "signs-normal.ktx2",
+   "top": {
+    "file": "signs-normal.top.ktx2",
+    "bytes": 76379,
+    "width": 1024,
+    "height": 1024
+   },
+   "kind": "normal",
+   "mode": "uastc",
+   "rule": 512,
+   "why": "hero, normal map",
+   "hero": true,
+   "lettered": null,
+   "drawsText": false,
+   "aboveGround": 3.05,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 1024,
+   "width": 1024,
+   "height": 1024,
+   "pxPerM": 406,
+   "srcPxPerM": 405.5,
+   "srgb": false,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 75669,
+   "gpu": {
+    "desktop": 1398128,
+    "phone": 349552,
+    "astc4": 349552,
+    "etc2": 174776
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-jurassic-shops-s",
+   "bounds": {
+    "min": [
+     -444.1,
+     1.84,
+     769.52
+    ],
+    "max": [
+     -377.02,
+     17.9,
+     828.2
+    ]
+   },
+   "triangles": 31318,
+   "vertices": 17382,
+   "nodes": 9411,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 346868,
+   "decodedBytes": 697904,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-jurassic-shops-s-metal",
+   "material": "ioa-jurassic-shops-s-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0.2,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-shops-s-timber",
+   "material": "ioa-jurassic-shops-s-timber",
+   "branch": "archetype",
+   "archetype": "timber",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-shops-s-plain",
+   "material": "ioa-jurassic-shops-s-plain",
+   "branch": "archetype",
+   "archetype": "plain",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-shops-s-roofs",
+   "material": "ioa-jurassic-shops-s-roofs",
+   "branch": "archetype",
+   "archetype": "round",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-shops-s-glass",
+   "material": "ioa-jurassic-shops-s-glass",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.08,
+    "metalness": 0.25,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-shops-s-soda",
+   "material": "ioa-jurassic-shops-s-soda",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "soda-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-shops-s-signs",
+   "material": "ioa-jurassic-shops-s-signs",
+   "branch": "look",
+   "archetype": "signs",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "signs-color",
+     "normalMap": "signs-normal"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {
+  "replaced": [
+   "r17295549",
+   "r17295557",
+   "r17295553",
+   "r17295556",
+   "r17295559",
+   "w985191970",
+   "r17295550",
+   "r17295716",
+   "r17295717",
+   "r17295718",
+   "r17295719",
+   "l-397_769"
+  ],
+  "triangles": 31334,
+  "stats": {
+   "friezer17295553": 12,
+   "columns": 2,
+   "sign": 1,
+   "friezer17295556": 10,
+   "pavilion": 1,
+   "natsel": 1,
+   "artMs": 801
+  }
+ },
+ "bounds": {
+  "min": [
+   -444.0989990234375,
+   1.840999960899353,
+   769.5289916992188
+  ],
+  "max": [
+   -377.0203552246094,
+   17.895000457763672,
+   828.1959838867188
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

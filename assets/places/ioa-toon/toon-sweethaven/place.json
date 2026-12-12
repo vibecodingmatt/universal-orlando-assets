@@ -1,0 +1,1212 @@
+{
+ "version": 2,
+ "place": "toon-sweethaven",
+ "land": "ioa-toon",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 283547,
+  "glbBytes": 466284,
+  "encoding": "gzip",
+  "gpuBytes": 1593186,
+  "kinds": {
+   "TEXCOORD_0 Float32": 110272,
+   "POSITION Int16 norm": 349476,
+   "NORMAL Int8 norm": 174738,
+   "COLOR_0 Uint8 norm": 174654,
+   "index": 256722,
+   "TEXCOORD_0 Uint16 norm": 177848
+  },
+  "meshes": 15,
+  "primitives": 15,
+  "vertices": 58246,
+  "triangles": 42787,
+  "rawVertexBytes": 2562488
+ },
+ "textures": [
+  {
+   "id": "sign-wimpys-color",
+   "file": "sign-wimpys-color.ktx2",
+   "top": {
+    "file": "sign-wimpys-color.top.ktx2",
+    "bytes": 134420,
+    "width": 2048,
+    "height": 1128
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 9.05,
+   "upShare": 0,
+   "srcW": 2048,
+   "srcH": 1129,
+   "width": 2048,
+   "height": 1128,
+   "pxPerM": 235,
+   "srcPxPerM": 234.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 139531,
+   "gpu": {
+    "desktop": 3082320,
+    "phone": 772176,
+    "astc4": 772176,
+    "etc2": 772176
+   }
+  },
+  {
+   "id": "sign-wimpys-back-color",
+   "file": "sign-wimpys-back-color.ktx2",
+   "top": {
+    "file": "sign-wimpys-back-color.top.ktx2",
+    "bytes": 75932,
+    "width": 2048,
+    "height": 1128
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 9.05,
+   "upShare": 0,
+   "srcW": 2048,
+   "srcH": 1129,
+   "width": 2048,
+   "height": 1128,
+   "pxPerM": 235,
+   "srcPxPerM": 234.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 85929,
+   "gpu": {
+    "desktop": 3082320,
+    "phone": 772176,
+    "astc4": 772176,
+    "etc2": 772176
+   }
+  },
+  {
+   "id": "sweethaven-board-color",
+   "file": "sweethaven-board-color.ktx2",
+   "top": {
+    "file": "sweethaven-board-color.top.ktx2",
+    "bytes": 20155,
+    "width": 1024,
+    "height": 184
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.12,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 181,
+   "width": 1024,
+   "height": 184,
+   "pxPerM": 394,
+   "srcPxPerM": 393.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 23813,
+   "gpu": {
+    "desktop": 252048,
+    "phone": 63632,
+    "astc4": 63632,
+    "etc2": 63632
+   }
+  },
+  {
+   "id": "sweethaven-board-back-color",
+   "file": "sweethaven-board-back-color.ktx2",
+   "top": {
+    "file": "sweethaven-board-back-color.top.ktx2",
+    "bytes": 2757,
+    "width": 1024,
+    "height": 184
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.12,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 181,
+   "width": 1024,
+   "height": 184,
+   "pxPerM": 394,
+   "srcPxPerM": 393.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 1,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 6942,
+   "gpu": {
+    "desktop": 252048,
+    "phone": 63632,
+    "astc4": 63632,
+    "etc2": 63632
+   }
+  },
+  {
+   "id": "sweethaven-board-2-color",
+   "file": "sweethaven-board-2-color.ktx2",
+   "top": {
+    "file": "sweethaven-board-2-color.top.ktx2",
+    "bytes": 15215,
+    "width": 640,
+    "height": 120
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.73,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 188,
+   "width": 640,
+   "height": 120,
+   "pxPerM": 256,
+   "srcPxPerM": 409.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 13549,
+   "gpu": {
+    "desktop": 102912,
+    "phone": 26112,
+    "astc4": 26112,
+    "etc2": 26112
+   }
+  },
+  {
+   "id": "sweethaven-board-back-2-color",
+   "file": "sweethaven-board-back-2-color.ktx2",
+   "top": {
+    "file": "sweethaven-board-back-2-color.top.ktx2",
+    "bytes": 3906,
+    "width": 640,
+    "height": 120
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.73,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 188,
+   "width": 640,
+   "height": 120,
+   "pxPerM": 256,
+   "srcPxPerM": 409.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 1,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 5182,
+   "gpu": {
+    "desktop": 102912,
+    "phone": 26112,
+    "astc4": 26112,
+    "etc2": 26112
+   }
+  },
+  {
+   "id": "sweethaven-name-color",
+   "file": "sweethaven-name-color.ktx2",
+   "top": {
+    "file": "sweethaven-name-color.top.ktx2",
+    "bytes": 26005,
+    "width": 1024,
+    "height": 256
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.42,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 256,
+   "width": 1024,
+   "height": 256,
+   "pxPerM": 689,
+   "srcPxPerM": 688.9,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 26275,
+   "gpu": {
+    "desktop": 349584,
+    "phone": 87440,
+    "astc4": 87440,
+    "etc2": 87440
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-toon-sweethaven",
+   "bounds": {
+    "min": [
+     -230.07,
+     -0.91,
+     776.36
+    ],
+    "max": [
+     -182.89,
+     13.11,
+     836.54
+    ]
+   },
+   "triangles": 578,
+   "vertices": 522,
+   "nodes": 165,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 9216,
+   "decodedBytes": 15264,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-toon-sweethaven-wood-far",
+   "material": "sweethaven-wood",
+   "branch": "archetype",
+   "archetype": "wood",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-sweethaven-paint-far",
+   "material": "sweethaven-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-sweethaven-metal-far",
+   "material": "sweethaven-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0.4,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-sweethaven-glass-far",
+   "material": "sweethaven-glass",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.15,
+    "metalness": 0.1,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-sweethaven-sign-wimpys",
+   "material": "sign-wimpys",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "sign-wimpys-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-sweethaven-sign-wimpys-back",
+   "material": "sign-wimpys-back",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "sign-wimpys-back-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-sweethaven-board-hamburgers",
+   "material": "sweethaven-board",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "sweethaven-board-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-sweethaven-board-hamburgers-back",
+   "material": "sweethaven-board-back",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "sweethaven-board-back-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-sweethaven-board-cold-drinks",
+   "material": "sweethaven-board-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "sweethaven-board-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-sweethaven-board-cold-drinks-back",
+   "material": "sweethaven-board-back-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "sweethaven-board-back-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-sweethaven-name-board",
+   "material": "sweethaven-name",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "sweethaven-name-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-sweethaven-paint-near",
+   "material": "sweethaven-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-sweethaven-metal-near",
+   "material": "sweethaven-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0.4,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-sweethaven-rope-near",
+   "material": "sweethaven-rope",
+   "branch": "archetype",
+   "archetype": "rope",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-sweethaven-lamp-near",
+   "material": "sweethaven-lamp",
+   "branch": "archetype",
+   "archetype": "lamp",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -205,
+   806
+  ],
+  "nearM": 170,
+  "nearPhoneM": 95,
+  "near": [
+   "ioa-toon-sweethaven-paint-near",
+   "ioa-toon-sweethaven-metal-near",
+   "ioa-toon-sweethaven-rope-near",
+   "ioa-toon-sweethaven-lamp-near"
+  ],
+  "marks": [
+   {
+    "name": "mount-wimpys-face",
+    "kind": "mount",
+    "at": [
+     -199.69,
+     9.81,
+     809.677
+    ],
+    "out": [
+     -0.799,
+     0,
+     0.602
+    ],
+    "note": "Wimpy's drawn face in the burger's oval (photo 10, 4KU 6:36): 8.4j"
+   },
+   {
+    "name": "mount-shop-roof-figures",
+    "kind": "mount",
+    "at": [
+     -215.758,
+     8.85,
+     802.809
+    ],
+    "out": [
+     0.918,
+     0,
+     0.398
+    ],
+    "note": "the sea creatures and the crate on the yellow shop's roof (EO 12:00): 8.4j"
+   },
+   {
+    "name": "mount-mouth-crate-creature",
+    "kind": "mount",
+    "at": [
+     -227.348,
+     8.05,
+     829.259
+    ],
+    "out": [
+     -0.388,
+     0,
+     -0.922
+    ],
+    "note": "the black-and-white creature in the teal crate hung from the mouth house (EO 9:35-9:45): 8.4j"
+   }
+  ],
+  "closes": [
+   [
+    -205.35,
+    806.884,
+    1,
+    0,
+    0.3,
+    0.3
+   ],
+   [
+    -201.859,
+    811.516,
+    1,
+    0,
+    0.3,
+    0.3
+   ],
+   [
+    -199.813,
+    814.231,
+    1,
+    0,
+    0.3,
+    0.3
+   ],
+   [
+    -198.942,
+    814.639,
+    1,
+    0,
+    0.35,
+    0.35
+   ],
+   [
+    -198.112,
+    814.827,
+    1,
+    0,
+    0.35,
+    0.35
+   ],
+   [
+    -199.301,
+    815.41,
+    1,
+    0,
+    0.35,
+    0.35
+   ],
+   [
+    -200.967,
+    795.004,
+    1,
+    0,
+    0.35,
+    0.35
+   ],
+   [
+    -200.705,
+    795.683,
+    1,
+    0,
+    0.35,
+    0.35
+   ],
+   [
+    -203.24,
+    785.941,
+    1,
+    0,
+    0.3,
+    0.3
+   ],
+   [
+    -213.679,
+    777.171,
+    1,
+    0,
+    0.3,
+    0.3
+   ]
+  ],
+  "walk": [
+   [
+    [
+     -216.608,
+     780.409,
+     -216.857,
+     778.902,
+     -217.645,
+     777.924,
+     -216.595,
+     777.075,
+     -215.8,
+     776.557,
+     -214.81,
+     776.362,
+     -213.763,
+     776.433,
+     -212.423,
+     776.593,
+     -212.693,
+     777.965,
+     -213.255,
+     778.916,
+     -214.275,
+     779.721,
+     -215.354,
+     780.215
+    ]
+   ],
+   [
+    [
+     -193.687,
+     789.418,
+     -191.753,
+     787.996,
+     -189.499,
+     790.995,
+     -197.615,
+     797.111,
+     -200.203,
+     793.336,
+     -194.811,
+     789.092,
+     -194.252,
+     788.651
+    ]
+   ],
+   [
+    [
+     -216.886,
+     805.001,
+     -220.535,
+     803.441,
+     -219.328,
+     800.664,
+     -218.545,
+     798.839,
+     -217.532,
+     799.273,
+     -214.897,
+     800.41
+    ]
+   ]
+  ],
+  "collisionId": "ioa-toon-sweethaven",
+  "stats": {
+   "meshes": 15,
+   "tris": 42787,
+   "nearTris": 2396,
+   "colliders": 578,
+   "houses": 6,
+   "boards": 2426,
+   "walkPieces": 0,
+   "fillGaps": 0
+  },
+  "eyes": [
+   [
+    -194.884,
+    4.64,
+    792.166
+   ],
+   [
+    -200.903,
+    4.57,
+    809.179
+   ],
+   [
+    -202.273,
+    4.43,
+    802.862
+   ],
+   [
+    -202.174,
+    4.44,
+    802.818
+   ],
+   [
+    -200.439,
+    4.44,
+    798.307
+   ],
+   [
+    -194.449,
+    4.48,
+    812.929
+   ],
+   [
+    -195.123,
+    4.47,
+    812.549
+   ],
+   [
+    -196.474,
+    5,
+    815.625
+   ],
+   [
+    -193.607,
+    5.21,
+    824.545
+   ],
+   [
+    -196.106,
+    5.2,
+    825.149
+   ],
+   [
+    -197.813,
+    4.03,
+    787.94
+   ],
+   [
+    -198.637,
+    4.14,
+    790.805
+   ],
+   [
+    -202.882,
+    4.32,
+    793.01
+   ],
+   [
+    -206.563,
+    3.96,
+    788.863
+   ],
+   [
+    -217.77,
+    4.75,
+    802.053
+   ],
+   [
+    -215.636,
+    4.35,
+    798.653
+   ],
+   [
+    -214.68,
+    4.48,
+    803.23
+   ],
+   [
+    -219.23,
+    4.76,
+    805.435
+   ],
+   [
+    -221.166,
+    5.33,
+    801.582
+   ],
+   [
+    -220.126,
+    5.05,
+    799.176
+   ],
+   [
+    -215.102,
+    4.03,
+    778.433
+   ],
+   [
+    -223.769,
+    4.87,
+    831.033
+   ],
+   [
+    -229.189,
+    4.69,
+    836.083
+   ],
+   [
+    -229.758,
+    4.67,
+    834.422
+   ],
+   [
+    -216,
+    3.33,
+    822
+   ],
+   [
+    -216,
+    4.99,
+    818
+   ],
+   [
+    -208,
+    4.63,
+    812
+   ],
+   [
+    -203,
+    4.54,
+    814.5
+   ],
+   [
+    -196,
+    4.47,
+    813
+   ],
+   [
+    -210,
+    3.83,
+    785
+   ],
+   [
+    -222,
+    4.81,
+    834
+   ],
+   [
+    -219,
+    5.2,
+    828
+   ]
+  ],
+  "replaced": [
+   "r2455604",
+   "w184365834",
+   "w184369324",
+   "w184369317",
+   "w184371403"
+  ],
+  "bake": {
+   "split": 0,
+   "canvases": 7,
+   "shared": 0
+  }
+ },
+ "bounds": {
+  "min": [
+   -230.4468536376953,
+   -1.2374855279922485,
+   775.90869140625
+  ],
+  "max": [
+   -182.4117889404297,
+   13.893903732299805,
+   836.964599609375
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

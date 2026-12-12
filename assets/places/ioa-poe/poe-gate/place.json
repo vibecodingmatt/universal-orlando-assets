@@ -1,0 +1,916 @@
+{
+ "version": 2,
+ "place": "poe-gate",
+ "land": "ioa-poe",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 276624,
+  "glbBytes": 646816,
+  "encoding": "gzip",
+  "gpuBytes": 1963024,
+  "kinds": {
+   "POSITION Int16 norm": 533844,
+   "NORMAL Int8 norm": 266922,
+   "COLOR_0 Uint8 norm": 266922,
+   "index": 316140,
+   "TEXCOORD_0 Float32": 42624,
+   "TEXCOORD_0 Uint16 norm": 2728
+  },
+  "meshes": 18,
+  "primitives": 18,
+  "vertices": 88974,
+  "triangles": 52690,
+  "rawVertexBytes": 3251144
+ },
+ "textures": [
+  {
+   "id": "ioa-exit-frieze-color",
+   "file": "ioa-exit-frieze-color.ktx2",
+   "top": {
+    "file": "ioa-exit-frieze-color.top.ktx2",
+    "bytes": 41901,
+    "width": 2048,
+    "height": 120
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.16,
+   "upShare": 0,
+   "srcW": 2048,
+   "srcH": 122,
+   "width": 2048,
+   "height": 120,
+   "pxPerM": 263,
+   "srcPxPerM": 263,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 32196,
+   "gpu": {
+    "desktop": 329232,
+    "phone": 83472,
+    "astc4": 83472,
+    "etc2": 41736
+   }
+  },
+  {
+   "id": "ioa-exit-frieze-back-color",
+   "file": "ioa-exit-frieze-back-color.ktx2",
+   "top": {
+    "file": "ioa-exit-frieze-back-color.top.ktx2",
+    "bytes": 15722,
+    "width": 2048,
+    "height": 120
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 3.16,
+   "upShare": 0,
+   "srcW": 2048,
+   "srcH": 122,
+   "width": 2048,
+   "height": 120,
+   "pxPerM": 263,
+   "srcPxPerM": 263,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 12294,
+   "gpu": {
+    "desktop": 329232,
+    "phone": 83472,
+    "astc4": 83472,
+    "etc2": 41736
+   }
+  },
+  {
+   "id": "ioa-gate-medallion-color",
+   "file": "ioa-gate-medallion-color.ktx2",
+   "top": {
+    "file": "ioa-gate-medallion-color.top.ktx2",
+    "bytes": 56678,
+    "width": 1024,
+    "height": 128
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0.75,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 128,
+   "width": 1024,
+   "height": 128,
+   "pxPerM": 252,
+   "srcPxPerM": 251.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 26509,
+   "gpu": {
+    "desktop": 174864,
+    "phone": 43792,
+    "astc4": 43792,
+    "etc2": 43792
+   }
+  },
+  {
+   "id": "ioa-gate-sign-color",
+   "file": "ioa-gate-sign-color.ktx2",
+   "top": {
+    "file": "ioa-gate-sign-color.top.ktx2",
+    "bytes": 2361,
+    "width": 256,
+    "height": 96
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 2.72,
+   "upShare": 0,
+   "srcW": 256,
+   "srcH": 96,
+   "width": 256,
+   "height": 96,
+   "pxPerM": 368,
+   "srcPxPerM": 367.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 3761,
+   "gpu": {
+    "desktop": 32848,
+    "phone": 8272,
+    "astc4": 8272,
+    "etc2": 4136
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-gate",
+   "bounds": {
+    "min": [
+     104.39,
+     1.5,
+     585.61
+    ],
+    "max": [
+     139.71,
+     8.54,
+     661.04
+    ]
+   },
+   "triangles": 1140,
+   "vertices": 760,
+   "nodes": 341,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 14110,
+   "decodedBytes": 27104,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-gate--sailTop--sailTop-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "sailTop",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-gate--sailUnder--sailUnder-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "sailUnder",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-gate--bamboo--bamboo-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "bamboo",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-gate--timber--timber-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "timber",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-gate--stone--stone-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "stone",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-gate--darkWood--darkWood-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "darkWood",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-gate-ioa-exit-frieze-far",
+   "material": "ioa-exit-frieze",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.65,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-exit-frieze-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-gate-ioa-exit-frieze-back-far",
+   "material": "ioa-exit-frieze-back",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.65,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-exit-frieze-back-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-gate--band--band-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "band",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-gate--trunk--trunk-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "trunk",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-gate--brass--brass-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "brass",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.35,
+    "metalness": 0.8,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-gate--black--black-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "black",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-gate--ioa-gate-screen--screen-near",
+   "material": "ioa-gate-screen",
+   "branch": "archetype",
+   "archetype": "ioa-gate-screen",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.3,
+    "metalness": 0,
+    "color": "#6f8495",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-gate--iron--iron-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "iron",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-gate-medallion-near",
+   "material": "ioa-gate-medallion",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0.35,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-gate-medallion-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-gate--paint--paint-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-gate--ioa-exit-lantern--lantern-near",
+   "material": "ioa-exit-lantern",
+   "branch": "archetype",
+   "archetype": "ioa-exit-lantern",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.3,
+    "metalness": 0,
+    "color": "#b7a079",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-gate-sign-near",
+   "material": "ioa-gate-sign",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-gate-sign-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   112.38,
+   617.23
+  ],
+  "nearM": 170,
+  "nearPhoneM": null,
+  "sets": {
+   "ioa-gate-far": [
+    "ioa-gate--sailTop--sailTop-far",
+    "ioa-gate--sailUnder--sailUnder-far",
+    "ioa-gate--bamboo--bamboo-far",
+    "ioa-gate--timber--timber-far",
+    "ioa-gate--stone--stone-far",
+    "ioa-gate--darkWood--darkWood-far",
+    "ioa-gate-ioa-exit-frieze-far",
+    "ioa-gate-ioa-exit-frieze-back-far"
+   ],
+   "ioa-gate-near": [
+    "ioa-gate--band--band-near",
+    "ioa-gate--trunk--trunk-near",
+    "ioa-gate--brass--brass-near",
+    "ioa-gate--black--black-near",
+    "ioa-gate--ioa-gate-screen--screen-near",
+    "ioa-gate--iron--iron-near",
+    "ioa-gate-medallion-near",
+    "ioa-gate--paint--paint-near",
+    "ioa-gate--ioa-exit-lantern--lantern-near",
+    "ioa-gate-sign-near"
+   ]
+  },
+  "collisionId": "ioa-gate",
+  "stats": {
+   "meshes": 18,
+   "tris": 52690,
+   "colliders": 95,
+   "trunks": 19,
+   "lanes": 14,
+   "nearTris": 28152,
+   "farTris": 24538
+  },
+  "pools": {
+   "name": "ioa-gate-pools",
+   "spots": [
+    [
+     132.42909240722656,
+     1.6677595376968384,
+     654.841064453125,
+     2.200000047683716
+    ],
+    [
+     132.77012634277344,
+     1.6677595376968384,
+     657.267333984375,
+     2.200000047683716
+    ],
+    [
+     133.11117553710938,
+     1.6677595376968384,
+     659.6935424804688,
+     2.200000047683716
+    ],
+    [
+     111.07901763916016,
+     1.8113359212875366,
+     607.725341796875,
+     3
+    ],
+    [
+     110.39579772949219,
+     1.8094700574874878,
+     606.4181518554688,
+     3
+    ],
+    [
+     109.03862762451172,
+     1.8340743780136108,
+     603.8215942382812,
+     3
+    ],
+    [
+     113.2392349243164,
+     1.7533055543899536,
+     626.5062866210938,
+     3
+    ],
+    [
+     113.03813934326172,
+     1.7665374279022217,
+     628.9930419921875,
+     3
+    ],
+    [
+     112.8608169555664,
+     1.7503652572631836,
+     631.185791015625,
+     3
+    ]
+   ],
+   "tint": [
+    1,
+    0.86,
+    0.62
+   ],
+   "k": 0.85,
+   "capacity": 9,
+   "group": "ioa-gate-near"
+  },
+  "closes": [],
+  "marks": null,
+  "moving": {},
+  "walk": null,
+  "bake": {
+   "canvases": 4,
+   "shared": 0
+  },
+  "art": [
+   "ioa-exit-frieze-back"
+  ]
+ },
+ "bounds": {
+  "min": [
+   103.65923309326172,
+   1.5077595710754395,
+   585.6199951171875
+  ],
+  "max": [
+   140.00436401367188,
+   8.530964851379395,
+   661.4730224609375
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

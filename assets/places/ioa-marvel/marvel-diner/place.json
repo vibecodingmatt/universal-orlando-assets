@@ -1,0 +1,1637 @@
+{
+ "version": 2,
+ "place": "marvel-diner",
+ "land": "ioa-marvel",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 107646,
+  "glbBytes": 273056,
+  "encoding": "gzip",
+  "gpuBytes": 830204,
+  "kinds": {
+   "POSITION Int16 norm": 221112,
+   "NORMAL Int8 norm": 110556,
+   "COLOR_0 Uint8 norm": 110556,
+   "index": 164688,
+   "TEXCOORD_0 Uint16 norm": 2180
+  },
+  "meshes": 21,
+  "primitives": 21,
+  "vertices": 36852,
+  "triangles": 27448,
+  "rawVertexBytes": 1331032
+ },
+ "textures": [
+  {
+   "id": "ioa-marvel-diner-sign-blade-color",
+   "file": "ioa-marvel-diner-sign-blade-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-diner-sign-blade-color.top.ktx2",
+    "bytes": 6702,
+    "width": 128,
+    "height": 512
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 2.8,
+   "upShare": 0,
+   "srcW": 128,
+   "srcH": 512,
+   "width": 128,
+   "height": 512,
+   "pxPerM": 97,
+   "srcPxPerM": 96.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 8749,
+   "gpu": {
+    "desktop": 87440,
+    "phone": 21904,
+    "astc4": 21904,
+    "etc2": 21904
+   }
+  },
+  {
+   "id": "ioa-marvel-diner-sign-store-blade-front-color",
+   "file": "ioa-marvel-diner-sign-store-blade-front-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-diner-sign-store-blade-front-color.top.ktx2",
+    "bytes": 9314,
+    "width": 512,
+    "height": 200
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.87,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 200,
+   "width": 512,
+   "height": 200,
+   "pxPerM": 257,
+   "srcPxPerM": 257.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 14719,
+   "gpu": {
+    "desktop": 137040,
+    "phone": 34640,
+    "astc4": 34640,
+    "etc2": 17320
+   }
+  },
+  {
+   "id": "ioa-marvel-diner-sign-fruit-color",
+   "file": "ioa-marvel-diner-sign-fruit-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-diner-sign-fruit-color.top.ktx2",
+    "bytes": 5093,
+    "width": 640,
+    "height": 128
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.45,
+   "upShare": 0,
+   "srcW": 640,
+   "srcH": 128,
+   "width": 640,
+   "height": 128,
+   "pxPerM": 131,
+   "srcPxPerM": 130.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 8754,
+   "gpu": {
+    "desktop": 109312,
+    "phone": 27392,
+    "astc4": 27392,
+    "etc2": 27392
+   }
+  },
+  {
+   "id": "ioa-marvel-diner-letters-candy-color",
+   "file": "ioa-marvel-diner-letters-candy-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-diner-letters-candy-color.top.ktx2",
+    "bytes": 16251,
+    "width": 1024,
+    "height": 128
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.11,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 128,
+   "width": 1024,
+   "height": 128,
+   "pxPerM": 126,
+   "srcPxPerM": 126,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 17956,
+   "gpu": {
+    "desktop": 174864,
+    "phone": 43792,
+    "astc4": 43792,
+    "etc2": 43792
+   }
+  },
+  {
+   "id": "ioa-marvel-diner-letters-store-color",
+   "file": "ioa-marvel-diner-letters-store-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-diner-letters-store-color.top.ktx2",
+    "bytes": 12883,
+    "width": 1024,
+    "height": 160
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.77,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 160,
+   "width": 1024,
+   "height": 160,
+   "pxPerM": 165,
+   "srcPxPerM": 165.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 13948,
+   "gpu": {
+    "desktop": 218768,
+    "phone": 54928,
+    "astc4": 54928,
+    "etc2": 54928
+   }
+  },
+  {
+   "id": "ioa-marvel-diner-glass-block-color",
+   "file": "ioa-marvel-diner-glass-block-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-diner-glass-block-color.top.ktx2",
+    "bytes": 9234,
+    "width": 1024,
+    "height": 256
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 4.83,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 256,
+   "width": 1024,
+   "height": 256,
+   "pxPerM": 69,
+   "srcPxPerM": 68.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 7638,
+   "gpu": {
+    "desktop": 349584,
+    "phone": 87440,
+    "astc4": 87440,
+    "etc2": 43720
+   }
+  },
+  {
+   "id": "ioa-marvel-diner-sign-band-color",
+   "file": "ioa-marvel-diner-sign-band-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-diner-sign-band-color.top.ktx2",
+    "bytes": 15594,
+    "width": 1024,
+    "height": 128
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 6.51,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 128,
+   "width": 1024,
+   "height": 128,
+   "pxPerM": 123,
+   "srcPxPerM": 122.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 21200,
+   "gpu": {
+    "desktop": 174864,
+    "phone": 43792,
+    "astc4": 43792,
+    "etc2": 21896
+   }
+  },
+  {
+   "id": "ioa-marvel-diner-letters-color",
+   "file": "ioa-marvel-diner-letters-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-diner-letters-color.top.ktx2",
+    "bytes": 19609,
+    "width": 1024,
+    "height": 288
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.45,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 288,
+   "width": 1024,
+   "height": 288,
+   "pxPerM": 138,
+   "srcPxPerM": 138.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 23336,
+   "gpu": {
+    "desktop": 393488,
+    "phone": 98576,
+    "astc4": 98576,
+    "etc2": 98576
+   }
+  },
+  {
+   "id": "ioa-marvel-diner-flag-color",
+   "file": "ioa-marvel-diner-flag-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-diner-flag-color.top.ktx2",
+    "bytes": 6917,
+    "width": 760,
+    "height": 400
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 27.28,
+   "upShare": 0,
+   "srcW": 760,
+   "srcH": 400,
+   "width": 760,
+   "height": 400,
+   "pxPerM": 164,
+   "srcPxPerM": 163.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 7656,
+   "gpu": {
+    "desktop": 405984,
+    "phone": 101984,
+    "astc4": 101984,
+    "etc2": 101984
+   }
+  },
+  {
+   "id": "ioa-marvel-diner-interior-diner-color",
+   "file": "ioa-marvel-diner-interior-diner-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-diner-interior-diner-color.top.ktx2",
+    "bytes": 2017,
+    "width": 256,
+    "height": 160
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 3.72,
+   "upShare": 0,
+   "srcW": 256,
+   "srcH": 160,
+   "width": 256,
+   "height": 160,
+   "pxPerM": 106,
+   "srcPxPerM": 106.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 2696,
+   "gpu": {
+    "desktop": 54704,
+    "phone": 13744,
+    "astc4": 13744,
+    "etc2": 6872
+   }
+  },
+  {
+   "id": "ioa-marvel-diner-interior-shop-color",
+   "file": "ioa-marvel-diner-interior-shop-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-diner-interior-shop-color.top.ktx2",
+    "bytes": 4121,
+    "width": 256,
+    "height": 160
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.67,
+   "upShare": 0,
+   "srcW": 256,
+   "srcH": 160,
+   "width": 256,
+   "height": 160,
+   "pxPerM": 108,
+   "srcPxPerM": 108.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 4161,
+   "gpu": {
+    "desktop": 54704,
+    "phone": 13744,
+    "astc4": 13744,
+    "etc2": 6872
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-marvel-diner",
+   "bounds": {
+    "min": [
+     -135.95,
+     -1.54,
+     733.51
+    ],
+    "max": [
+     -52.28,
+     11.24,
+     803.41
+    ]
+   },
+   "triangles": 1006,
+   "vertices": 666,
+   "nodes": 317,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 11563,
+   "decodedBytes": 24424,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-marvel-diner--siding--siding-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "siding",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0.1,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--roof--roof-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "roof",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--matte--matte-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--paint--paint-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--glass--glass-far",
+   "material": "ioa-marvel-diner-glass",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.18,
+    "metalness": 0.25,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--look--sign-blade-far",
+   "material": "ioa-marvel-diner-sign-blade",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "rough": 0.55,
+     "alpha": true,
+     "double": true,
+     "glow": 0.15
+    }
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-diner-sign-blade-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--look--sign-store-front-far",
+   "material": "ioa-marvel-diner-sign-store-blade-front",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "rough": 0.55,
+     "alpha": true,
+     "double": true,
+     "glow": 0.15
+    }
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-diner-sign-store-blade-front-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--gloss--gloss-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0.15,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--look--sign-fruit-far",
+   "material": "ioa-marvel-diner-sign-fruit",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "rough": 0.55,
+     "alpha": true,
+     "double": true,
+     "glow": 0.18
+    }
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-diner-sign-fruit-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--look--letters-candy-far",
+   "material": "ioa-marvel-diner-letters-candy",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "rough": 0.55,
+     "alpha": true,
+     "double": true,
+     "glow": 0.25
+    }
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-diner-letters-candy-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--look--letters-store-far",
+   "material": "ioa-marvel-diner-letters-store",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "rough": 0.55,
+     "alpha": true,
+     "double": true,
+     "glow": 0.3
+    }
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-diner-letters-store-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--look--glass-block-far",
+   "material": "ioa-marvel-diner-glass-block",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "rough": 0.35,
+     "alpha": false,
+     "double": false,
+     "glow": 0.06
+    }
+   },
+   "mat": {
+    "roughness": 0.35,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-diner-glass-block-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--look--sign-band-far",
+   "material": "ioa-marvel-diner-sign-band",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "rough": 0.55,
+     "alpha": true,
+     "double": true,
+     "glow": 0.15
+    }
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-diner-sign-band-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--look--letters-far",
+   "material": "ioa-marvel-diner-letters",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "rough": 0.55,
+     "alpha": true,
+     "double": true,
+     "glow": 0.2
+    }
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-diner-letters-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--look--letters-ink-far",
+   "material": "ioa-marvel-diner-letters-ink",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "ink",
+     "color": "#151c3c",
+     "double": true
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#151c3c",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-diner-letters-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--look--flag-far",
+   "material": "ioa-marvel-diner-flag",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "rough": 0.7,
+     "double": true,
+     "glow": 0.1
+    }
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-diner-flag-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--matte--matte-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--glass--glass-near",
+   "material": "ioa-marvel-diner-glass",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.18,
+    "metalness": 0.25,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--look--interior-diner-near",
+   "material": "ioa-marvel-diner-interior-diner",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "rough": 0.55,
+     "alpha": false,
+     "double": false,
+     "glow": 0.35
+    }
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-diner-interior-diner-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--gloss--gloss-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0.15,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-diner--look--interior-shop-near",
+   "material": "ioa-marvel-diner-interior-shop",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "rough": 0.55,
+     "alpha": false,
+     "double": false,
+     "glow": 0.35
+    }
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-diner-interior-shop-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -94.1,
+   768.5
+  ],
+  "nearM": 240,
+  "nearPhoneM": 120,
+  "near": [
+   "ioa-marvel-diner--matte--matte-near",
+   "ioa-marvel-diner--glass--glass-near",
+   "ioa-marvel-diner--look--interior-diner-near",
+   "ioa-marvel-diner--gloss--gloss-near",
+   "ioa-marvel-diner--look--interior-shop-near"
+  ],
+  "collisionId": "ioa-marvel-diner",
+  "marks": [
+   {
+    "id": "mount-modok",
+    "kind": "mount",
+    "c": [
+     -124.08235,
+     9.23,
+     799.65097
+    ],
+    "n": [
+     0.9755,
+     0.2199
+    ],
+    "w": 6.140244294814344
+   },
+   {
+    "id": "mount-slab-figure",
+    "kind": "mount",
+    "c": [
+     -110.76841882949574,
+     7.529999999999999,
+     778.7383760685772
+    ],
+    "n": [
+     -0.1297,
+     0.9916
+    ],
+    "w": 2.5
+   },
+   {
+    "id": "sign-store-blade",
+    "kind": "sign",
+    "c": [
+     -84.14627510191788,
+     7.159999999999999,
+     753.7270323919665
+    ],
+    "n": [
+     -0.829829804083494,
+     -0.5580165734588446
+    ],
+    "w": 1.3
+   },
+   {
+    "id": "sign-store-front",
+    "kind": "sign",
+    "c": [
+     -57.506983989041714,
+     7.812214445912062,
+     752.7904014667464
+    ],
+    "n": [
+     0.9449811576670386,
+     -0.3271468621387645
+    ],
+    "w": 1.9
+   },
+   {
+    "id": "store-chair-figure",
+    "kind": "mount",
+    "c": [
+     -58.34975104494688,
+     10.73,
+     751.7153157702162
+    ],
+    "n": [
+     0.858,
+     0.5136
+    ],
+    "w": 4.6,
+    "y": [
+     8.73,
+     12.73
+    ],
+    "what": "the large figure in a yellow hover chair over the STORE blade, 3 ft out from the glass (SMT 4:07)"
+   },
+   {
+    "id": "sign-fruit",
+    "kind": "sign",
+    "c": [
+     -97.30441993445943,
+     5.29,
+     778.414552599358
+    ],
+    "n": [
+     0.6946583704589971,
+     0.7193398003386512
+    ],
+    "w": 4.9
+   },
+   {
+    "id": "mount-fruit-figure",
+    "kind": "mount",
+    "c": [
+     -101.80996003715121,
+     7.34,
+     778.8172233679205
+    ],
+    "n": [
+     -0.4636010881809197,
+     0.8860440344799276
+    ],
+    "w": 2.5
+   },
+   {
+    "id": "sign-candy",
+    "kind": "sign",
+    "c": [
+     -52.08297655156529,
+     6.140000000000001,
+     740.3927268473217
+    ],
+    "n": [
+     0.984807753012208,
+     0.1736481776669303
+    ],
+    "w": 9.18
+   },
+   {
+    "id": "mount-shop-crown",
+    "kind": "mount",
+    "c": [
+     -58.11,
+     11.33,
+     739.33
+    ],
+    "n": [
+     0,
+     -1
+    ],
+    "w": 3.12,
+    "what": "nothing known: photo 21 was another building (8.3k-c-a); the dome's top"
+   },
+   {
+    "id": "sign-store-band",
+    "kind": "sign",
+    "c": [
+     -69.22714821921086,
+     5.86,
+     767.5084341244831
+    ],
+    "n": [
+     0.3460812196093984,
+     0.9382045562848601
+    ],
+    "w": 5.89
+   },
+   {
+    "id": "store-figure",
+    "kind": "mount",
+    "c": [
+     -66.26287116564417,
+     6.96,
+     763.4654233128834
+    ],
+    "n": [
+     0.8583,
+     0.5132
+    ],
+    "w": 5,
+    "y": [
+     2.96,
+     10.96
+    ],
+    "what": "the leaping clawed figure over the promenade face beside the STORE tower, his claws to the walk (SMT 2:18-2:24, 3:40, EO 16:00)"
+   },
+   {
+    "id": "snacks-burst",
+    "kind": "mount",
+    "c": [
+     -79.68,
+     6.956624000000004,
+     775.5550000000001
+    ],
+    "n": [
+     -0.5446390350150271,
+     0.838670567945424
+    ],
+    "w": 3.6,
+    "y": [
+     5.6066240000000045,
+     8.306624000000005
+    ],
+    "what": "the painted burst over SNACKS & DRINKS on the green kiosk w184064178 (8.3l's), seen from the street (SMT 2:14-2:18)"
+   },
+   {
+    "id": "mount-shop-art",
+    "kind": "mount",
+    "c": [
+     -74.73525993883791,
+     7.16,
+     764.0256880733945
+    ],
+    "n": [
+     -0.5785,
+     0.8157
+    ],
+    "w": 5.4,
+    "y": [
+     5.359999999999999,
+     9.16
+    ],
+    "what": "the flier on the plaza face just west of the STORE tower, over the green kiosk (SMT 1:14-1:16, smtA-011)"
+   },
+   {
+    "id": "sign-diner",
+    "kind": "sign",
+    "c": [
+     -118.28662601677229,
+     7.010625000000001,
+     787.1457229964059
+    ],
+    "n": [
+     0.9778024140774092,
+     0.20952908873087517
+    ],
+    "w": 7.4
+   },
+   {
+    "id": "sign-band",
+    "kind": "sign",
+    "c": [
+     -117.84661493043745,
+     5.5200000000000005,
+     787.2400110863348
+    ],
+    "n": [
+     0.9778024140774092,
+     0.20952908873087517
+    ],
+    "w": 8.054256850621016
+   },
+   {
+    "id": "mount-diner-streamer",
+    "kind": "mount",
+    "c": [
+     -118.3717377609883,
+     9.63,
+     783.0089344660432
+    ],
+    "n": [
+     0.9778024140774092,
+     0.20952908873087517
+    ],
+    "w": 1
+   },
+   {
+    "id": "flag",
+    "kind": "sign",
+    "c": [
+     -117.92954865358281,
+     27.140000000000004,
+     778.9188139699119
+    ],
+    "n": [
+     -0.819152044288992,
+     -0.5735764363510458
+    ],
+    "w": 4.636
+   }
+  ],
+  "mounts": [],
+  "stats": {
+   "meshes": 21,
+   "tris": 27448,
+   "nearTris": 10768,
+   "farTris": 16680,
+   "colliders": 41,
+   "masses": 10,
+   "windows": 68,
+   "tables": 5
+  },
+  "closes": [
+   [
+    -62.893275,
+    756.8693499999999,
+    -0.5142003432713713,
+    0.8576701038159157,
+    2.589302111034329,
+    0.85
+   ],
+   [
+    -58.813500000000005,
+    751.0297999999999,
+    -0.5135744141339377,
+    0.8580450577603619,
+    2.494979123082293,
+    0.85
+   ],
+   [
+    -56.338125,
+    748.359125,
+    -0.5144957554275182,
+    0.8574929257125492,
+    1.2370356194948535,
+    0.85
+   ],
+   [
+    -59.973425,
+    754.42965,
+    -0.5138209363415853,
+    0.8578974562131867,
+    1.1898738459106186,
+    0.85
+   ],
+   [
+    -70.3,
+    764.6,
+    1,
+    0,
+    3.05,
+    3.05
+   ],
+   [
+    -106.5,
+    754,
+    1,
+    0,
+    1.15,
+    1.15
+   ],
+   [
+    -112,
+    750,
+    1,
+    0,
+    1.15,
+    1.15
+   ],
+   [
+    -115,
+    748.5,
+    1,
+    0,
+    1.15,
+    1.15
+   ],
+   [
+    -119,
+    747,
+    1,
+    0,
+    1.15,
+    1.15
+   ],
+   [
+    -108.5,
+    748.5,
+    1,
+    0,
+    1.15,
+    1.15
+   ]
+  ],
+  "bake": {
+   "split": 0,
+   "keys": {
+    "siding": 1,
+    "roof": 1,
+    "matte": 2,
+    "paint": 1,
+    "glass": 2,
+    "gloss": 2
+   },
+   "looks": {
+    "tex": 11,
+    "ink": 1
+   },
+   "art": [
+    "ioa-marvel-diner-glass-block",
+    "ioa-marvel-diner-flag",
+    "ioa-marvel-diner-interior-diner",
+    "ioa-marvel-diner-interior-shop"
+   ],
+   "canvases": 11,
+   "shared": 0
+  }
+ },
+ "bounds": {
+  "min": [
+   -136.1033477783203,
+   -1.5397499799728394,
+   733.0255126953125
+  ],
+  "max": [
+   -51.80552291870117,
+   29.010000228881836,
+   803.5558471679688
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

@@ -1,0 +1,573 @@
+{
+ "version": 2,
+ "place": "jp-ra-boats",
+ "land": "ioa-jurassic",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 123651,
+  "glbBytes": 415684,
+  "encoding": "gzip",
+  "gpuBytes": 1470142,
+  "kinds": {
+   "POSITION Int16 norm": 298410,
+   "NORMAL Int8 norm": 149205,
+   "COLOR_0 Uint8 norm": 149205,
+   "TEXCOORD_0 Uint16 norm": 198940,
+   "index": 375972
+  },
+  "meshes": 5,
+  "primitives": 5,
+  "vertices": 49735,
+  "triangles": 62662,
+  "rawVertexBytes": 2188340
+ },
+ "textures": [
+  {
+   "id": "decals-color",
+   "file": "decals-color.ktx2",
+   "top": {
+    "file": "decals-color.top.ktx2",
+    "bytes": 127045,
+    "width": 2048,
+    "height": 1024
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 3.23,
+   "upShare": 0.89,
+   "srcW": 2048,
+   "srcH": 1024,
+   "width": 2048,
+   "height": 1024,
+   "pxPerM": 998,
+   "srcPxPerM": 998.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 168680,
+   "gpu": {
+    "desktop": 2796240,
+    "phone": 699088,
+    "astc4": 699088,
+    "etc2": 699088
+   }
+  },
+  {
+   "id": "paint-color",
+   "file": "paint-color.ktx2",
+   "top": {
+    "file": "paint-color.top.ktx2",
+    "bytes": 87788,
+    "width": 2048,
+    "height": 512
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0,
+   "upShare": 0.52,
+   "srcW": 2048,
+   "srcH": 512,
+   "width": 2048,
+   "height": 512,
+   "pxPerM": 88,
+   "srcPxPerM": 87.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 56199,
+   "gpu": {
+    "desktop": 1398160,
+    "phone": 349584,
+    "astc4": 349584,
+    "etc2": 174792
+   }
+  }
+ ],
+ "collision": [],
+ "meshes": [
+  {
+   "name": "ioa-jurassic-ra-boat-decals",
+   "material": "ioa-jurassic-ra-boat-decals",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "decals-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-ra-boat-paint",
+   "material": "ioa-jurassic-ra-boat-paint",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.28,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "paint-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-ra-boat-rubber",
+   "material": "ioa-jurassic-ra-boat-rubber",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-ra-boat-steel",
+   "material": "ioa-jurassic-ra-boat-steel",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.3,
+    "metalness": 0.85,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-ra-boat-far",
+   "material": "ioa-jurassic-ra-boat-paint",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.28,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "paint-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "ctr": [
+   -453.1624002368906,
+   2.514,
+   774.2012310007476
+  ],
+  "far": 120,
+  "gone": 1200,
+  "decals": "ioa-jurassic-ra-boat-decals",
+  "inst": [
+   {
+    "name": "ioa-jurassic-ra-boat-paint",
+    "level": "near",
+    "m": [
+     [
+      -0.9224214553833008,
+      0,
+      0.3861847519874573,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.3861847519874573,
+      0,
+      -0.9224214553833008,
+      0,
+      -3.1795878410339355,
+      0,
+      -7.594603061676025,
+      1
+     ],
+     [
+      -0.9224214553833008,
+      0,
+      0.3861847519874573,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.3861847519874573,
+      0,
+      -0.9224214553833008,
+      0,
+      -0.09010978043079376,
+      0,
+      -0.21523167192935944,
+      1
+     ],
+     [
+      -0.9224214553833008,
+      0,
+      0.3861847519874573,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.3861847519874573,
+      0,
+      -0.9224214553833008,
+      0,
+      3.269697666168213,
+      0,
+      7.809834957122803,
+      1
+     ]
+    ]
+   },
+   {
+    "name": "ioa-jurassic-ra-boat-rubber",
+    "level": "near",
+    "m": [
+     [
+      -0.9224214553833008,
+      0,
+      0.3861847519874573,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.3861847519874573,
+      0,
+      -0.9224214553833008,
+      0,
+      -3.1795878410339355,
+      0,
+      -7.594603061676025,
+      1
+     ],
+     [
+      -0.9224214553833008,
+      0,
+      0.3861847519874573,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.3861847519874573,
+      0,
+      -0.9224214553833008,
+      0,
+      -0.09010978043079376,
+      0,
+      -0.21523167192935944,
+      1
+     ],
+     [
+      -0.9224214553833008,
+      0,
+      0.3861847519874573,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.3861847519874573,
+      0,
+      -0.9224214553833008,
+      0,
+      3.269697666168213,
+      0,
+      7.809834957122803,
+      1
+     ]
+    ]
+   },
+   {
+    "name": "ioa-jurassic-ra-boat-steel",
+    "level": "near",
+    "m": [
+     [
+      -0.9224214553833008,
+      0,
+      0.3861847519874573,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.3861847519874573,
+      0,
+      -0.9224214553833008,
+      0,
+      -3.1795878410339355,
+      0,
+      -7.594603061676025,
+      1
+     ],
+     [
+      -0.9224214553833008,
+      0,
+      0.3861847519874573,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.3861847519874573,
+      0,
+      -0.9224214553833008,
+      0,
+      -0.09010978043079376,
+      0,
+      -0.21523167192935944,
+      1
+     ],
+     [
+      -0.9224214553833008,
+      0,
+      0.3861847519874573,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.3861847519874573,
+      0,
+      -0.9224214553833008,
+      0,
+      3.269697666168213,
+      0,
+      7.809834957122803,
+      1
+     ]
+    ]
+   },
+   {
+    "name": "ioa-jurassic-ra-boat-far",
+    "level": "far",
+    "m": [
+     [
+      -0.9224214553833008,
+      0,
+      0.3861847519874573,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.3861847519874573,
+      0,
+      -0.9224214553833008,
+      0,
+      -3.1795878410339355,
+      0,
+      -7.594603061676025,
+      1
+     ],
+     [
+      -0.9224214553833008,
+      0,
+      0.3861847519874573,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.3861847519874573,
+      0,
+      -0.9224214553833008,
+      0,
+      -0.09010978043079376,
+      0,
+      -0.21523167192935944,
+      1
+     ],
+     [
+      -0.9224214553833008,
+      0,
+      0.3861847519874573,
+      0,
+      0,
+      1,
+      0,
+      0,
+      -0.3861847519874573,
+      0,
+      -0.9224214553833008,
+      0,
+      3.269697666168213,
+      0,
+      7.809834957122803,
+      1
+     ]
+    ]
+   }
+  ],
+  "stats": {
+   "boats": 3,
+   "nearTris": 178674,
+   "farTris": 5532,
+   "draws": 4,
+   "buildMs": 282,
+   "boatTris": 59558,
+   "farBoatTris": 1844
+  },
+  "park": [
+   {
+    "name": "load-1",
+    "s": 0.9,
+    "off": 1.93,
+    "num": 4
+   },
+   {
+    "name": "load-2",
+    "s": 8.9,
+    "off": 1.93,
+    "num": 9
+   },
+   {
+    "name": "unload",
+    "s": 17.6,
+    "off": 1.93,
+    "num": 12
+   }
+  ]
+ },
+ "bounds": {
+  "min": [
+   -458.2770690917969,
+   -0.44999998807907104,
+   -3.681999921798706
+  ],
+  "max": [
+   1.6699999570846558,
+   3.4990248680114746,
+   784.9020385742188
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

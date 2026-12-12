@@ -1,0 +1,374 @@
+{
+ "version": 2,
+ "place": "jp-discovery",
+ "land": "ioa-jurassic",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 145834,
+  "glbBytes": 341572,
+  "encoding": "gzip",
+  "gpuBytes": 1461307,
+  "kinds": {
+   "_INFO Float32": 267012,
+   "POSITION Int16 norm": 279306,
+   "NORMAL Int8 norm": 139653,
+   "COLOR_0 Uint8 norm": 139128,
+   "index": 211452,
+   "_INFO Int16 norm": 140910,
+   "_INFO Uint16 norm": 3840,
+   "TEXCOORD_0 Uint16 norm": 700
+  },
+  "meshes": 6,
+  "primitives": 6,
+  "vertices": 46551,
+  "triangles": 35242,
+  "rawVertexBytes": 2231648
+ },
+ "textures": [
+  {
+   "id": "signs-color",
+   "file": "signs-color.ktx2",
+   "top": {
+    "file": "signs-color.top.ktx2",
+    "bytes": 341746,
+    "width": 2048,
+    "height": 1024
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.11,
+   "upShare": 0,
+   "srcW": 2048,
+   "srcH": 1024,
+   "width": 2048,
+   "height": 1024,
+   "pxPerM": 191,
+   "srcPxPerM": 191.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 259966,
+   "gpu": {
+    "desktop": 2796240,
+    "phone": 699088,
+    "astc4": 699088,
+    "etc2": 699088
+   }
+  },
+  {
+   "id": "burger-menus-color",
+   "file": "burger-menus-color.ktx2",
+   "top": {
+    "file": "burger-menus-color.top.ktx2",
+    "bytes": 203592,
+    "width": 1024,
+    "height": 1024
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 2.21,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 1024,
+   "width": 1024,
+   "height": 1024,
+   "pxPerM": 826,
+   "srcPxPerM": 825.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 16,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 152738,
+   "gpu": {
+    "desktop": 1398128,
+    "phone": 349552,
+    "astc4": 349552,
+    "etc2": 174776
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-jurassic-discovery",
+   "bounds": {
+    "min": [
+     -368.94,
+     -0.36,
+     657.9
+    ],
+    "max": [
+     -280.72,
+     24.2,
+     712.72
+    ]
+   },
+   "triangles": 35085,
+   "vertices": 20736,
+   "nodes": 10257,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 394641,
+   "decodedBytes": 787832,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-jurassic-discovery-thatch",
+   "material": "ioa-jurassic-discovery-thatch",
+   "branch": "archetype",
+   "archetype": "thatch",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.97,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-discovery-timber",
+   "material": "ioa-jurassic-discovery-timber",
+   "branch": "archetype",
+   "archetype": "timber",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-discovery-plain",
+   "material": "ioa-jurassic-discovery-plain",
+   "branch": "archetype",
+   "archetype": "plain",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-discovery-glass",
+   "material": "ioa-jurassic-discovery-glass",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.08,
+    "metalness": 0.25,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-discovery-signs",
+   "material": "ioa-jurassic-discovery-signs",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "signs-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-discovery-burger-menus",
+   "material": "ioa-jurassic-discovery-burger-menus",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "burger-menus-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "replaced": [
+   "r17295847",
+   "w985167021",
+   "w985167022",
+   "w985167023"
+  ],
+  "triangles": 35242,
+  "stats": {
+   "columns": 10,
+   "bays": 19,
+   "slots": 30,
+   "posts": 16,
+   "rafters": 179,
+   "steps": 15,
+   "umbrellas": 5
+  },
+  "ledges": {
+   "roofY": 12.258,
+   "parapet": 0.35,
+   "loggia": {
+    "floor1": 6.85,
+    "band2": 10.65
+   }
+  }
+ },
+ "bounds": {
+  "min": [
+   -368.9367980957031,
+   -0.3569999933242798,
+   657.9083251953125
+  ],
+  "max": [
+   -280.7267761230469,
+   24.19700050354004,
+   712.7199096679688
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

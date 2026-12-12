@@ -1,0 +1,3166 @@
+{
+ "version": 2,
+ "place": "toon-figures",
+ "land": "ioa-toon",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 477173,
+  "glbBytes": 1254100,
+  "encoding": "gzip",
+  "gpuBytes": 3087576,
+  "kinds": {
+   "POSITION Int16 norm": 586044,
+   "NORMAL Int8 norm": 293022,
+   "TEXCOORD_0 Uint16 norm": 297324,
+   "COLOR_0 Uint8 norm": 293022,
+   "index": 845376,
+   "TEXCOORD_0 Float32": 186744
+  },
+  "meshes": 37,
+  "primitives": 37,
+  "vertices": 97674,
+  "triangles": 140896,
+  "rawVertexBytes": 4297656
+ },
+ "textures": [
+  {
+   "id": "ioa-toon-figures-board-a-color",
+   "file": "ioa-toon-figures-board-a-color.ktx2",
+   "top": {
+    "file": "ioa-toon-figures-board-a-color.top.ktx2",
+    "bytes": 566587,
+    "width": 2048,
+    "height": 2048
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 0.22,
+   "upShare": 0.01,
+   "srcW": 2048,
+   "srcH": 2048,
+   "width": 2048,
+   "height": 2048,
+   "pxPerM": 99,
+   "srcPxPerM": 98.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 626667,
+   "gpu": {
+    "desktop": 5592432,
+    "phone": 1398128,
+    "astc4": 1398128,
+    "etc2": 1398128
+   }
+  },
+  {
+   "id": "ioa-toon-figures-board-b-color",
+   "file": "ioa-toon-figures-board-b-color.ktx2",
+   "top": {
+    "file": "ioa-toon-figures-board-b-color.top.ktx2",
+    "bytes": 4523,
+    "width": 280,
+    "height": 128
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 1.65,
+   "upShare": 0.03,
+   "srcW": 280,
+   "srcH": 128,
+   "width": 280,
+   "height": 128,
+   "pxPerM": 108,
+   "srcPxPerM": 107.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 5547,
+   "gpu": {
+    "desktop": 47920,
+    "phone": 12080,
+    "astc4": 12080,
+    "etc2": 12080
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-toon-figures-statue",
+   "bounds": {
+    "min": [
+     -220.06,
+     4.74,
+     839.45
+    ],
+    "max": [
+     -215,
+     8.16,
+     844.5
+    ]
+   },
+   "triangles": 792,
+   "vertices": 424,
+   "nodes": 229,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 10749,
+   "decodedBytes": 17416,
+   "encoding": "gzip"
+  },
+  {
+   "id": "ioa-toon-figures-gates",
+   "bounds": {
+    "min": [
+     -292.38,
+     3.2,
+     849.2
+    ],
+    "max": [
+     -140.18,
+     6.51,
+     851.93
+    ]
+   },
+   "triangles": 128,
+   "vertices": 72,
+   "nodes": 31,
+   "kind": "scene",
+   "file": "collision-1.bvhz",
+   "bytes": 1341,
+   "decodedBytes": 2864,
+   "encoding": "gzip"
+  },
+  {
+   "id": "ioa-toon-figures-north",
+   "bounds": {
+    "min": [
+     -202.99,
+     4.56,
+     840.09
+    ],
+    "max": [
+     -188.93,
+     6.84,
+     873.45
+    ]
+   },
+   "triangles": 60,
+   "vertices": 40,
+   "nodes": 19,
+   "kind": "scene",
+   "file": "collision-2.bvhz",
+   "bytes": 1019,
+   "decodedBytes": 1688,
+   "encoding": "gzip"
+  },
+  {
+   "id": "ioa-toon-figures-south",
+   "bounds": {
+    "min": [
+     -215.45,
+     4.28,
+     868.66
+    ],
+    "max": [
+     -214.94,
+     6.4,
+     869.95
+    ]
+   },
+   "triangles": 12,
+   "vertices": 8,
+   "nodes": 3,
+   "kind": "scene",
+   "file": "collision-3.bvhz",
+   "bytes": 377,
+   "decodedBytes": 504,
+   "encoding": "gzip"
+  },
+  {
+   "id": "ioa-toon-figures-faces",
+   "bounds": {
+    "min": [
+     -227.34,
+     4.26,
+     856.83
+    ],
+    "max": [
+     -206.28,
+     6.03,
+     887.77
+    ]
+   },
+   "triangles": 24,
+   "vertices": 16,
+   "nodes": 7,
+   "kind": "scene",
+   "file": "collision-4.bvhz",
+   "bytes": 540,
+   "decodedBytes": 800,
+   "encoding": "gzip"
+  },
+  {
+   "id": "ioa-toon-figures-station",
+   "bounds": {
+    "min": [
+     -236.78,
+     4.63,
+     920.01
+    ],
+    "max": [
+     -235.39,
+     6.59,
+     920.82
+    ]
+   },
+   "triangles": 12,
+   "vertices": 8,
+   "nodes": 3,
+   "kind": "scene",
+   "file": "collision-5.bvhz",
+   "bytes": 375,
+   "decodedBytes": 504,
+   "encoding": "gzip"
+  },
+  {
+   "id": "ioa-toon-figures-meship",
+   "bounds": {
+    "min": [
+     -213.14,
+     9.64,
+     743.33
+    ],
+    "max": [
+     -202.47,
+     11.72,
+     747.58
+    ]
+   },
+   "triangles": 24,
+   "vertices": 16,
+   "nodes": 7,
+   "kind": "scene",
+   "file": "collision-6.bvhz",
+   "bytes": 533,
+   "decodedBytes": 800,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-toon-figures-statue-bronze",
+   "material": "ioa-toon-figures-bronze",
+   "branch": "archetype",
+   "archetype": "bronze",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.48,
+    "metalness": 0.45,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-statue-plain",
+   "material": "ioa-toon-figures-plain",
+   "branch": "archetype",
+   "archetype": "plain",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-north-board-a",
+   "material": "ioa-toon-figures-board-a",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-north-board-b",
+   "material": "ioa-toon-figures-board-b",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-b-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-north-ink-a",
+   "material": "ioa-toon-figures-ink-a",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-north-ink-b",
+   "material": "ioa-toon-figures-ink-b",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-b-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-north-board-back-a",
+   "material": "ioa-toon-figures-back-a",
+   "branch": "archetype",
+   "archetype": "board-back",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.65,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-north-board-back-b",
+   "material": "ioa-toon-figures-back-b",
+   "branch": "archetype",
+   "archetype": "board-back",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.65,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-b-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-south-board-a",
+   "material": "ioa-toon-figures-board-a",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-south-ink-a",
+   "material": "ioa-toon-figures-ink-a",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-south-board-back-a",
+   "material": "ioa-toon-figures-back-a",
+   "branch": "archetype",
+   "archetype": "board-back",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.65,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-south-plain",
+   "material": "ioa-toon-figures-plain",
+   "branch": "archetype",
+   "archetype": "plain",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-faces-board-a",
+   "material": "ioa-toon-figures-board-a",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-faces-ink-a",
+   "material": "ioa-toon-figures-ink-a",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-faces-board-back-a",
+   "material": "ioa-toon-figures-back-a",
+   "branch": "archetype",
+   "archetype": "board-back",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.65,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-station-board-a",
+   "material": "ioa-toon-figures-board-a",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-station-ink-a",
+   "material": "ioa-toon-figures-ink-a",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-station-board-back-a",
+   "material": "ioa-toon-figures-back-a",
+   "branch": "archetype",
+   "archetype": "board-back",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.65,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-meship-plain",
+   "material": "ioa-toon-figures-plain",
+   "branch": "archetype",
+   "archetype": "plain",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-meship-board-a",
+   "material": "ioa-toon-figures-board-a",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-meship-ink-a",
+   "material": "ioa-toon-figures-ink-a",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-meship-board-back-a",
+   "material": "ioa-toon-figures-back-a",
+   "branch": "archetype",
+   "archetype": "board-back",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.65,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-sweethaven-board-a",
+   "material": "ioa-toon-figures-board-a",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-sweethaven-ink-a",
+   "material": "ioa-toon-figures-ink-a",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-sweethaven-board-back-a",
+   "material": "ioa-toon-figures-back-a",
+   "branch": "archetype",
+   "archetype": "board-back",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.65,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-sweethaven-plain",
+   "material": "ioa-toon-figures-plain",
+   "branch": "archetype",
+   "archetype": "plain",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-wossa-board-a",
+   "material": "ioa-toon-figures-board-a",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-wossa-ink-a",
+   "material": "ioa-toon-figures-ink-a",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-wossa-board-back-a",
+   "material": "ioa-toon-figures-back-a",
+   "branch": "archetype",
+   "archetype": "board-back",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.65,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-gatesa-board-a",
+   "material": "ioa-toon-figures-board-a",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-gatesb-board-a",
+   "material": "ioa-toon-figures-board-a",
+   "branch": "archetype",
+   "archetype": "board",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-gatesa-ink-a",
+   "material": "ioa-toon-figures-ink-a",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-gatesb-ink-a",
+   "material": "ioa-toon-figures-ink-a",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-gatesa-board-back-a",
+   "material": "ioa-toon-figures-back-a",
+   "branch": "archetype",
+   "archetype": "board-back",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.65,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-gatesb-board-back-a",
+   "material": "ioa-toon-figures-back-a",
+   "branch": "archetype",
+   "archetype": "board-back",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.65,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-toon-figures-board-a-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-gatesa-plain",
+   "material": "ioa-toon-figures-plain",
+   "branch": "archetype",
+   "archetype": "plain",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-figures-gatesb-plain",
+   "material": "ioa-toon-figures-plain",
+   "branch": "archetype",
+   "archetype": "plain",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -205,
+   850
+  ],
+  "nearM": 200,
+  "nearPhoneM": 110,
+  "statue": [
+   -217.5,
+   842
+  ],
+  "gates": [
+   [
+    -140.47,
+    850.72
+   ],
+   [
+    -291.6,
+    850.2
+   ]
+  ],
+  "hosts": [
+   {
+    "key": "statue",
+    "meshes": [
+     "ioa-toon-figures-statue-bronze",
+     "ioa-toon-figures-statue-plain"
+    ],
+    "near": [],
+    "parts": [
+     "ioa-toon-figures-statue"
+    ],
+    "closes": [
+     [
+      -217.5,
+      842,
+      1,
+      0,
+      1.72,
+      1.72
+     ]
+    ],
+    "marks": [
+     {
+      "id": "popeye-statue",
+      "c": [
+       -217.5,
+       7.264000043869019,
+       842
+      ],
+      "n": [
+       0.9961946980917455,
+       -0.08715574274765814
+      ],
+      "w": 2.2,
+      "h": 1.4,
+      "what": "the Popeye statue group (photo 08, smt-2m45s)"
+     }
+    ]
+   },
+   {
+    "key": "gates",
+    "meshes": [
+     "ioa-toon-figures-gatesa-board-a",
+     "ioa-toon-figures-gatesb-board-a",
+     "ioa-toon-figures-gatesa-ink-a",
+     "ioa-toon-figures-gatesb-ink-a",
+     "ioa-toon-figures-gatesa-board-back-a",
+     "ioa-toon-figures-gatesb-board-back-a",
+     "ioa-toon-figures-gatesa-plain",
+     "ioa-toon-figures-gatesb-plain"
+    ],
+    "near": [],
+    "parts": [
+     "ioa-toon-figures-gates"
+    ],
+    "closes": [
+     [
+      -140.74085815564717,
+      850.8489800741178,
+      -0.4299335803923478,
+      -0.9028605188239304,
+      1.5,
+      0.5
+     ],
+     [
+      -291.8821128677252,
+      850.3020408244964,
+      -0.3401360816544381,
+      -0.9403762257505053,
+      1.5,
+      0.5
+     ]
+    ],
+    "marks": [
+     {
+      "id": "gate-marvel",
+      "c": [
+       -140.47,
+       5.5095538465106975,
+       850.72
+      ],
+      "n": [
+       0.9028605188239304,
+       -0.4299335803923478
+      ],
+      "w": 4.7,
+      "h": 2.08,
+      "what": "the Marvel gate (EO 0:15)"
+     },
+     {
+      "id": "gate-west",
+      "c": [
+       -291.6,
+       6.605003759331054,
+       850.2
+      ],
+      "n": [
+       0.9403762257505053,
+       -0.3401360816544381
+      ],
+      "w": 4.7,
+      "h": 2.08,
+      "what": "the west gate by the bridge (EO 25:10-25:16, photo 01)"
+     }
+    ]
+   },
+   {
+    "key": "north",
+    "meshes": [
+     "ioa-toon-figures-north-board-a",
+     "ioa-toon-figures-north-board-b",
+     "ioa-toon-figures-north-ink-a",
+     "ioa-toon-figures-north-ink-b",
+     "ioa-toon-figures-north-board-back-a",
+     "ioa-toon-figures-north-board-back-b"
+    ],
+    "near": [],
+    "parts": [
+     "ioa-toon-figures-north"
+    ],
+    "closes": [
+     [
+      -201.68313345847648,
+      843.7366835425582,
+      -0.4738017554393464,
+      0.880631532789165,
+      1.3475,
+      0.6
+     ],
+     [
+      -202.57331099709782,
+      845.074623731705,
+      -0.4738017554393464,
+      0.880631532789165,
+      0.8525,
+      0.6
+     ],
+     [
+      -196.68071914632205,
+      868.3869074710208,
+      0.9976867755210113,
+      0.06797865805153183,
+      1.055,
+      0.6
+     ],
+     [
+      -189.4636352133468,
+      873.2545936651296,
+      0.9962929531986928,
+      0.08602529515571042,
+      0.7850000000000001,
+      0.6
+     ],
+     [
+      -199.25895930996293,
+      840.5421192197992,
+      -0.9174826856068609,
+      0.3977757177249789,
+      1.0775,
+      0.6
+     ]
+    ],
+    "marks": [
+     {
+      "id": "mount-clap-sign:vulture",
+      "c": [
+       -200.71152551335416,
+       8.836,
+       843.5976969918748
+      ],
+      "n": [
+       -0.880631532789165,
+       -0.4738017554393464
+      ],
+      "w": 1.1,
+      "h": 0.65,
+      "what": "the vulture and the balloons over the TUMBLEWEEDS board (eo0650-001, eo0805-002): 8.4j"
+     },
+     {
+      "id": "mount-clap-sign:bal-tumble-1",
+      "c": [
+       -201.82161103973218,
+       9.5985,
+       845.5554278528784
+      ],
+      "n": [
+       -0.880631532789165,
+       -0.4738017554393464
+      ],
+      "w": 1.75,
+      "h": 0.7125,
+      "what": "the vulture and the balloons over the TUMBLEWEEDS board (eo0650-001, eo0805-002): 8.4j"
+     },
+     {
+      "id": "mount-clap-sign:bal-tumble-2",
+      "c": [
+       -202.53231367289118,
+       9.2735,
+       846.8763751520621
+      ],
+      "n": [
+       -0.880631532789165,
+       -0.4738017554393464
+      ],
+      "w": 1.6,
+      "h": 0.6875,
+      "what": "the vulture and the balloons over the TUMBLEWEEDS board (eo0650-001, eo0805-002): 8.4j"
+     },
+     {
+      "id": "mount-tumbleweeds-cactus:cactus",
+      "c": [
+       -201.7359713504438,
+       8.036,
+       843.7082554372319
+      ],
+      "n": [
+       -0.880631532789165,
+       -0.4738017554393464
+      ],
+      "w": 2.55,
+      "h": 3.3,
+      "what": "the tall cactus figure and the skunk before the TUMBLEWEEDS front (eo0650-001, smt0300-009; was mount-hagar-cactus): 8.4j"
+     },
+     {
+      "id": "mount-tumbleweeds-cactus:skunk",
+      "c": [
+       -202.62614888906515,
+       5.261,
+       845.0461956263787
+      ],
+      "n": [
+       -0.880631532789165,
+       -0.4738017554393464
+      ],
+      "w": 1.45,
+      "h": 0.525,
+      "what": "the tall cactus figure and the skunk before the TUMBLEWEEDS front (eo0650-001, smt0300-009; was mount-hagar-cactus): 8.4j"
+     },
+     {
+      "id": "mount-sunday-art",
+      "c": [
+       -205.4641575757924,
+       6.808249999999999,
+       849.0981243897866
+      ],
+      "n": [
+       -0.9993873278490237,
+       0.0349995562084409
+      ],
+      "w": 3.053628059289279,
+      "h": 1.62225,
+      "what": "sunday-art"
+     },
+     {
+      "id": "mount-hagar:hagar",
+      "c": [
+       -204.98660753050206,
+       14.179,
+       849.156720953903
+      ],
+      "n": [
+       -0.9993868375737011,
+       0.03501355286794749
+      ],
+      "w": 2.85,
+      "h": 1.175,
+      "what": "Hagar in his boat on the SUNDAY drum (EO 5:20, 6:50): 8.4j"
+     },
+     {
+      "id": "mount-bringing-up-art",
+      "c": [
+       -204.09854365184913,
+       5.735502828361684,
+       853.4236057372308
+      ],
+      "n": [
+       -0.9879141223333189,
+       0.1550022157725118
+      ],
+      "w": 2.3222652895335747,
+      "h": 1.2599999999999998,
+      "what": "bringing-up-art"
+     },
+     {
+      "id": "mount-crock:crock-lookout",
+      "c": [
+       -202.1292429887541,
+       12.879,
+       856.6267726974231
+      ],
+      "n": [
+       -0.9554539484638982,
+       0.2951402249181675
+      ],
+      "w": 1.2000000000000002,
+      "h": 0.875,
+      "what": "the CROCK figure on the lookout tower and the fort balloon (EO 5:17): 8.4j"
+     },
+     {
+      "id": "mount-crock:crock-tophat",
+      "c": [
+       -202.72852771663878,
+       10.929,
+       856.5502363340122
+      ],
+      "n": [
+       -0.9554539484638982,
+       0.2951402249181675
+      ],
+      "w": 1.7999999999999998,
+      "h": 0.875,
+      "what": "the CROCK figure on the lookout tower and the fort balloon (EO 5:17): 8.4j"
+     },
+     {
+      "id": "mount-crock:bal-comics-1",
+      "c": [
+       -203.98687557389582,
+       9.2665,
+       855.5259997060123
+      ],
+      "n": [
+       -0.9554539484638982,
+       0.2951402249181675
+      ],
+      "w": 1.41,
+      "h": 1.0925,
+      "what": "the CROCK figure on the lookout tower and the fort balloon (EO 5:17): 8.4j"
+     },
+     {
+      "id": "mount-crock:bal-comics-2",
+      "c": [
+       -204.1534547177903,
+       9.912500000000001,
+       854.4785020263874
+      ],
+      "n": [
+       -0.9554539484638982,
+       0.2951402249181675
+      ],
+      "w": 1.682,
+      "h": 1.3585,
+      "what": "the CROCK figure on the lookout tower and the fort balloon (EO 5:17): 8.4j"
+     },
+     {
+      "id": "mount-crock:bal-crock",
+      "c": [
+       -202.3475967314266,
+       11.454,
+       858.6304746820158
+      ],
+      "n": [
+       -0.9554539484638982,
+       0.2951402249181675
+      ],
+      "w": 1.569,
+      "h": 0.44549999999999995,
+      "what": "the CROCK figure on the lookout tower and the fort balloon (EO 5:17): 8.4j"
+     },
+     {
+      "id": "mount-flash-gordon:flash-gordon",
+      "c": [
+       -200.1874922446147,
+       14.3025,
+       865.797665281616
+      ],
+      "n": [
+       -0.8852434754382228,
+       0.46512792777262557
+      ],
+      "w": 4.784999999999999,
+      "h": 2.3924999999999996,
+      "what": "Flash Gordon (and the rocket) standing on top of the shell (EO 6:05): 8.4j"
+     },
+     {
+      "id": "mount-fin-editor:editor",
+      "c": [
+       -196.68479786580514,
+       5.446,
+       868.4467686775521
+      ],
+      "n": [
+       -0.06797865805153183,
+       0.9976867755210113
+      ],
+      "w": 1.9,
+      "h": 0.85,
+      "what": "the SHOE editor asleep at his desk and A GOOD EDITOR NEVER SLEEPS at the fin's foot (smt0455-007): 8.4j"
+     },
+     {
+      "id": "mount-fin-editor:bal-editor",
+      "c": [
+       -197.07911406994995,
+       6.383500000000001,
+       868.349739140045
+      ],
+      "n": [
+       -0.06797865805153183,
+       0.9976867755210113
+      ],
+      "w": 1.7000000000000002,
+      "h": 0.5875,
+      "what": "the SHOE editor asleep at his desk and A GOOD EDITOR NEVER SLEEPS at the fin's foot (smt0455-007): 8.4j"
+     },
+     {
+      "id": "mount-shoe-scene:shoe-scene",
+      "c": [
+       -191.2253006578791,
+       6.465999999999999,
+       872.2497513201835
+      ],
+      "n": [
+       -0.44601315758222587,
+       0.895026403668368
+      ],
+      "w": 2.6,
+      "h": 1.1,
+      "what": "the SHOE comic scene under the board: the hatched rock, NEITHER DOES HIS STAFF and the desk (smt0455-007): 8.4j"
+     },
+     {
+      "id": "mount-shoe-scene:bal-shoe-scene",
+      "c": [
+       -190.45099781560836,
+       7.166,
+       872.7138150102643
+      ],
+      "n": [
+       -0.44601315758222587,
+       0.895026403668368
+      ],
+      "w": 1.6500000000000001,
+      "h": 0.5,
+      "what": "the SHOE comic scene under the board: the hatched rock, NEITHER DOES HIS STAFF and the desk (smt0455-007): 8.4j"
+     },
+     {
+      "id": "mount-photo-panel:photo-panel",
+      "c": [
+       -184.098,
+       8.966,
+       873.023
+      ],
+      "n": [
+       -0.08602529515571042,
+       0.9962929531986928
+      ],
+      "w": 3.4,
+      "h": 0.65,
+      "what": "the strip panel over the Photo Funnies overhang (smt0455-005): 8.4j"
+     },
+     {
+      "id": "mount-shoe-birds:owl",
+      "c": [
+       -189.46879673105616,
+       5.291,
+       873.3143712423215
+      ],
+      "n": [
+       -0.08602529515571042,
+       0.9962929531986928
+      ],
+      "w": 1.3,
+      "h": 0.725,
+      "what": "the SHOE birds at the tree and the boat, the editor's balloons on the SHOE wall (SMT 5:04-5:10): 8.4j"
+     },
+     {
+      "id": "mount-shoe-birds:bal-shoe-wall",
+      "c": [
+       -191.4183699898757,
+       6.7535,
+       872.6441741754107
+      ],
+      "n": [
+       -0.08602529515571042,
+       0.9962929531986928
+      ],
+      "w": 2.5,
+      "h": 0.5375,
+      "what": "the SHOE birds at the tree and the boat, the editor's balloons on the SHOE wall (SMT 5:04-5:10): 8.4j"
+     },
+     {
+      "id": "mount-shoe-boat:turtle",
+      "c": [
+       -189.84117291195204,
+       5.533,
+       874.7131718547126
+      ],
+      "n": [
+       0.8331258114970213,
+       0.5530835219181907
+      ],
+      "w": 1.25,
+      "h": 0.575,
+      "what": "the turtle with his banjo and the owl in the plank boat (smt0455-005): 8.4j"
+     },
+     {
+      "id": "mount-phantom:phantom-jungle",
+      "c": [
+       -178.32285995007004,
+       9.34,
+       867.79090007005
+      ],
+      "n": [
+       0.999999500000375,
+       0.000999999500000375
+      ],
+      "w": 2.07,
+      "h": 1.5,
+      "what": "the Phantom with his arms folded over the jungle panel (photo 06): 8.4j"
+     },
+     {
+      "id": "mount-phantom:phantom",
+      "c": [
+       -178.10303005998497,
+       9.605,
+       867.9611199849401
+      ],
+      "n": [
+       0.999999500000375,
+       0.000999999500000375
+      ],
+      "w": 2.16,
+      "h": 1.2149999999999999,
+      "what": "the Phantom with his arms folded over the jungle panel (photo 06): 8.4j"
+     },
+     {
+      "id": "mount-phantom-panel-left:phantom-panel-left",
+      "c": [
+       -178.32516999991498,
+       9.065,
+       869.617999915
+      ],
+      "n": [
+       0.999999500000375,
+       0.000999999500000375
+      ],
+      "w": 1.17,
+      "h": 1.525,
+      "what": "the left panel (the SHOE tree mural, photo 06): 8.4j"
+     },
+     {
+      "id": "mount-bailey-panel:bailey-panel",
+      "c": [
+       -194.77,
+       8.21,
+       840.765
+      ],
+      "n": [
+       -0.3977757177249789,
+       -0.9174826856068609
+      ],
+      "w": 4.4,
+      "h": 0.75,
+      "what": "the Beetle Bailey strip panel on the white front facing the statue circle (smt0300-003): 8.4j"
+     },
+     {
+      "id": "mount-beetle-bailey:beetle",
+      "c": [
+       -199.28282585302642,
+       5.41,
+       840.4870702586628
+      ],
+      "n": [
+       -0.3977757177249789,
+       -0.9174826856068609
+      ],
+      "w": 1.95,
+      "h": 0.8,
+      "what": "Beetle Bailey asleep against his tent, the ZZZ balloon (EO 8:05-8:17): 8.4j"
+     },
+     {
+      "id": "mount-beetle-bailey:beetle-z",
+      "c": [
+       -198.91888106003762,
+       6.96,
+       840.3837784987962
+      ],
+      "n": [
+       -0.3977757177249789,
+       -0.9174826856068609
+      ],
+      "w": 1,
+      "h": 0.7,
+      "what": "Beetle Bailey asleep against his tent, the ZZZ balloon (EO 8:05-8:17): 8.4j"
+     },
+     {
+      "id": "mount-gasoline-alley-figure:gas-alley",
+      "c": [
+       -239.8584008101823,
+       10.705,
+       848.9007074566778
+      ],
+      "n": [
+       -0.10801620364591148,
+       0.9941491335558891
+      ],
+      "w": 1.7,
+      "h": 0.925,
+      "what": "the Gasoline Alley figure on top of the board (4KU 4:35; EO 22:12): 8.4j"
+     }
+    ]
+   },
+   {
+    "key": "south",
+    "meshes": [
+     "ioa-toon-figures-south-board-a",
+     "ioa-toon-figures-south-ink-a",
+     "ioa-toon-figures-south-board-back-a",
+     "ioa-toon-figures-south-plain"
+    ],
+    "near": [
+     "ioa-toon-figures-south-plain"
+    ],
+    "parts": [
+     "ioa-toon-figures-south"
+    ],
+    "closes": [
+     [
+      -215.1932273031753,
+      869.3049232585358,
+      -0.16001848320227646,
+      -0.987114018254043,
+      0.8975,
+      0.6
+     ]
+    ],
+    "marks": [
+     {
+      "id": "mount-aesop-bust-1:aesop",
+      "c": [
+       -213.25,
+       5.72,
+       895.83
+      ],
+      "n": [
+       -0.8120787825465827,
+       -0.5835478137545027
+      ],
+      "w": 0.6,
+      "h": 0.45,
+      "what": "the father's bust (eo2820-001, smt0425-005)"
+     },
+     {
+      "id": "mount-aesop-bust-2:son",
+      "c": [
+       -211.6,
+       5.72,
+       894.7
+      ],
+      "n": [
+       -0.3407416604455791,
+       -0.9401569660630025
+      ],
+      "w": 0.6,
+      "h": 0.45,
+      "what": "the son's bust (eo2820-001, smt0425-005)"
+     },
+     {
+      "id": "mount-cathy:cathy",
+      "c": [
+       -201.25301730042207,
+       11.955,
+       889.6691427288698
+      ],
+      "n": [
+       -0.4512109904685998,
+       -0.8924173026562994
+      ],
+      "w": 3.575,
+      "h": 2.3400000000000003,
+      "what": "Cathy sitting on the scoops with her spoon (photo 07, EO 1:20): 8.4j"
+     },
+     {
+      "id": "mount-tower-redhead:cafe-redhead",
+      "c": [
+       -192.79772738543633,
+       17.6,
+       888.6415123929708
+      ],
+      "n": [
+       0.04000798238880929,
+       -0.9991993601605119
+      ],
+      "w": 4.75,
+      "h": 2.5,
+      "what": "the cafe's redhead over the top of the page (photo 02): 8.4j"
+     },
+     {
+      "id": "mount-tower-panel-left:cafe-thinker",
+      "c": [
+       -188.43275853117805,
+       7.435,
+       889.7881437160518
+      ],
+      "n": [
+       0.04000798238880929,
+       -0.9991993601605119
+      ],
+      "w": 2.2,
+      "h": 1.5750000000000002,
+      "what": "the green panel figure (TASTE THE CHICKEN, EO 1:25): 8.4j"
+     },
+     {
+      "id": "mount-tower-panel-right:cafe-sailor",
+      "c": [
+       -192.96519904211334,
+       6.64,
+       889.4400960767807
+      ],
+      "n": [
+       0.04000798238880929,
+       -0.9991993601605119
+      ],
+      "w": 1.44,
+      "h": 1.25,
+      "what": "the panel figure on the right leg (EO 1:25): 8.4j"
+     },
+     {
+      "id": "mount-tower-balloons:cafe-howler",
+      "c": [
+       -194.33664370482714,
+       10.195,
+       888.7216861299752
+      ],
+      "n": [
+       0.04000798238880929,
+       -0.9991993601605119
+      ],
+      "w": 2.5,
+      "h": 1.1749999999999998,
+      "what": "the speech balloons and the pennant on the page (photo 02): 8.4j"
+     },
+     {
+      "id": "mount-dagwood-face:dagwood-face",
+      "c": [
+       -215.34257485475538,
+       6.9750000000000005,
+       863.243467738043
+      ],
+      "n": [
+       0.9392959248318261,
+       0.34310809607807924
+      ],
+      "w": 5.449999999999999,
+      "h": 2.375,
+      "what": "Dagwood's big face on the east corner (EO 6:57-7:07): 8.4j"
+     },
+     {
+      "id": "mount-blondies-standee:dagwood-standee",
+      "c": [
+       -215.13400046208005,
+       5.465,
+       869.2953221495437
+      ],
+      "n": [
+       0.987114018254043,
+       -0.16001848320227646
+      ],
+      "w": 1.55,
+      "h": 1.175,
+      "what": "the Dagwood cut-out with his sandwich by the door (EO 7:05): 8.4j"
+     }
+    ]
+   },
+   {
+    "key": "faces",
+    "meshes": [
+     "ioa-toon-figures-faces-board-a",
+     "ioa-toon-figures-faces-ink-a",
+     "ioa-toon-figures-faces-board-back-a"
+    ],
+    "near": [],
+    "parts": [
+     "ioa-toon-figures-faces"
+    ],
+    "closes": [
+     [
+      -206.7966428005617,
+      887.5831572588262,
+      0.9981976627077619,
+      -0.06001188352952476,
+      0.7625,
+      0.6
+     ],
+     [
+      -226.938,
+      857.2950000000001,
+      -0.6,
+      0.8,
+      0.7175,
+      0.6
+     ]
+    ],
+    "marks": [
+     {
+      "id": "mount-ignatz:ignatz",
+      "c": [
+       -214.69000138624017,
+       14.575,
+       870.404966448631
+      ],
+      "n": [
+       0.987114018254043,
+       -0.16001848320227646
+      ],
+      "w": 1.35,
+      "h": 0.725,
+      "what": "Ignatz the mouse with his brick on top of the tower (photo 05): 8.4j"
+     },
+     {
+      "id": "mount-krazy-kat:krazy-kat",
+      "c": [
+       -213.89488598174597,
+       8.45,
+       869.4329815167977
+      ],
+      "n": [
+       0.987114018254043,
+       -0.16001848320227646
+      ],
+      "w": 1.6,
+      "h": 0.8,
+      "what": "Krazy Kat leaning out from the tower over Blondie's umbrellas (photo 05): 8.4j"
+     },
+     {
+      "id": "mount-nemo:nemo",
+      "c": [
+       -210.81704447867182,
+       8.174999999999999,
+       879.8812236407892
+      ],
+      "n": [
+       0.8827400713178611,
+       -0.4698616461148298
+      ],
+      "w": 2.9250000000000003,
+      "h": 1.2349999999999999,
+      "what": "Little Nemo tumbling out of his bed over the canopy (photo 03; eo0508-010): 8.4j"
+     },
+     {
+      "id": "mount-nemo:bal-nemo",
+      "c": [
+       -210.26563184578714,
+       8.7525,
+       881.0235897634902
+      ],
+      "n": [
+       0.8827400713178611,
+       -0.4698616461148298
+      ],
+      "w": 1.75,
+      "h": 0.6125,
+      "what": "Little Nemo tumbling out of his bed over the canopy (photo 03; eo0508-010): 8.4j"
+     },
+     {
+      "id": "mount-moon-face:moon-face",
+      "c": [
+       -212.73507119144188,
+       13.39,
+       878.5136166024663
+      ],
+      "n": [
+       0.8827400713178611,
+       -0.4698616461148298
+      ],
+      "w": 2,
+      "h": 1,
+      "what": "the moon's drawn face on the yellow disc (photo 04; eo0508-010): 8.4j"
+     },
+     {
+      "id": "mount-lounge-panels:mark-trail",
+      "c": [
+       -212.81619169876691,
+       5.805,
+       882.6160355957209
+      ],
+      "n": [
+       -0.4698616461148298,
+       -0.8827400713178611
+      ],
+      "w": 2.4,
+      "h": 1.115,
+      "what": "the MARK TRAIL panel, the UOAP balloon and the balloons on the red walls (eo0508-023..-026): 8.4j"
+     },
+     {
+      "id": "mount-lounge-panels:bal-lounge-1",
+      "c": [
+       -210.6976105290759,
+       6.115,
+       881.8395442387629
+      ],
+      "n": [
+       -0.4698616461148298,
+       -0.8827400713178611
+      ],
+      "w": 1.27,
+      "h": 0.525,
+      "what": "the MARK TRAIL panel, the UOAP balloon and the balloons on the red walls (eo0508-023..-026): 8.4j"
+     },
+     {
+      "id": "mount-lounge-panels:bal-lounge-2",
+      "c": [
+       -211.37462057996464,
+       7.24,
+       882.1999006644908
+      ],
+      "n": [
+       -0.4698616461148298,
+       -0.8827400713178611
+      ],
+      "w": 1.4961168720299747,
+      "h": 0.6661168720299746,
+      "what": "the MARK TRAIL panel, the UOAP balloon and the balloons on the red walls (eo0508-023..-026): 8.4j"
+     },
+     {
+      "id": "mount-boop-sheet:boop-sheet",
+      "c": [
+       -206.89279916815292,
+       9.82,
+       886.3968738363895
+      ],
+      "n": [
+       0.06001188352952476,
+       0.9981976627077619
+      ],
+      "w": 1.5,
+      "h": 0.5,
+      "what": "the BOOP-OOP-A-DOOP music sheet on the piano's desk (photo 04): 8.4j"
+     },
+     {
+      "id": "mount-boop-pianist:pianist",
+      "c": [
+       -206.7930420875499,
+       5.145,
+       887.6430491185887
+      ],
+      "n": [
+       0.06001188352952476,
+       0.9981976627077619
+      ],
+      "w": 1.25,
+      "h": 0.875,
+      "what": "the pianist and his stool at the keyboard end (photo 04, smt0425-004): 8.4j"
+     },
+     {
+      "id": "mount-betty-boop:betty-boop",
+      "c": [
+       -206.83104159245238,
+       9.47,
+       882.411131610238
+      ],
+      "n": [
+       0.9981976627077619,
+       -0.06001188352952476
+      ],
+      "w": 2.15,
+      "h": 1.8,
+      "what": "Betty Boop sitting on the piano's tail (photo 04; EO 5:32-5:47): 8.4j"
+     },
+     {
+      "id": "mount-snuffy-page:snuffy-page",
+      "c": [
+       -208.389,
+       8.25,
+       889.632
+      ],
+      "n": [
+       0.9190932927040544,
+       0.39403999708965987
+      ],
+      "w": 4.5,
+      "h": 4.025,
+      "what": "the SNUFFY SMITH and FAMILY CIRCUS strip panels on the page (photo 04): 8.4j"
+     },
+     {
+      "id": "mount-tower-climber:climber-dog",
+      "c": [
+       -218.47223010411793,
+       10.004999999999999,
+       853.6002299712301
+      ],
+      "n": [
+       0.17007442384421062,
+       -0.9854312205091027
+      ],
+      "w": 1.5,
+      "h": 0.875,
+      "what": "the figure climbing the rope on the blue arch and the dog on top (eo0857-003): 8.4j"
+     },
+     {
+      "id": "mount-tower-comics:crown-mutt",
+      "c": [
+       -219.55,
+       12.98,
+       856.15
+      ],
+      "n": [
+       0.8660254037844387,
+       -0.49999999999999994
+      ],
+      "w": 1.8599999999999999,
+      "h": 0.98,
+      "what": "the comic art round the tower's crown: the white dog and its rider, the purple panel, the balloons (eo0857-002, smt0201-013): 8.4j"
+     },
+     {
+      "id": "mount-tower-comics:crown-balloon-words",
+      "c": [
+       -219.55,
+       14.330000000000002,
+       856.15
+      ],
+      "n": [
+       0.8660254037844387,
+       -0.49999999999999994
+      ],
+      "w": 1.45,
+      "h": 0.3,
+      "what": "the comic art round the tower's crown: the white dog and its rider, the purple panel, the balloons (eo0857-002, smt0201-013): 8.4j"
+     },
+     {
+      "id": "mount-tower-comics:crown-duck",
+      "c": [
+       -219.55,
+       13.13,
+       856.15
+      ],
+      "n": [
+       -0.08715574274765824,
+       -0.9961946980917455
+      ],
+      "w": 2.06,
+      "h": 1.1300000000000001,
+      "what": "the comic art round the tower's crown: the white dog and its rider, the purple panel, the balloons (eo0857-002, smt0201-013): 8.4j"
+     },
+     {
+      "id": "mount-tower-comics:crown-kite",
+      "c": [
+       -219.55,
+       12.88,
+       856.15
+      ],
+      "n": [
+       -0.9396926207859083,
+       -0.3420201433256689
+      ],
+      "w": 1.7600000000000002,
+      "h": 0.8800000000000001,
+      "what": "the comic art round the tower's crown: the white dog and its rider, the purple panel, the balloons (eo0857-002, smt0201-013): 8.4j"
+     },
+     {
+      "id": "mount-comic-wall-panels:comic-wall",
+      "c": [
+       -224.7421574389662,
+       9.379999999999999,
+       855.9692775869376
+      ],
+      "n": [
+       -0.06797865805153183,
+       -0.9976867755210113
+      ],
+      "w": 4.2,
+      "h": 2.5,
+      "what": "the comic panels up the wall (KABOOMSKY, NEXT TIME SUNNY, the dog panel over the parapet) (eo0857-003..-005): 8.4j"
+     },
+     {
+      "id": "mount-comic-wall-figures:wall-cat",
+      "c": [
+       -226.986,
+       5.205,
+       857.259
+      ],
+      "n": [
+       -0.8,
+       -0.6
+      ],
+      "w": 1.15,
+      "h": 0.725,
+      "what": "the cut-out figures before the wall by the house (eo0857-004, -005): 8.4j"
+     }
+    ]
+   },
+   {
+    "key": "station",
+    "meshes": [
+     "ioa-toon-figures-station-board-a",
+     "ioa-toon-figures-station-ink-a",
+     "ioa-toon-figures-station-board-back-a"
+    ],
+    "near": [],
+    "parts": [
+     "ioa-toon-figures-station"
+    ],
+    "closes": [
+     [
+      -236.08779728243573,
+      920.4153292997677,
+      -0.9269377039579284,
+      -0.3752152621911908,
+      0.9695,
+      0.6
+     ]
+    ],
+    "marks": [
+     {
+      "id": "mount-gate-dudley:dudley",
+      "c": [
+       -236.06528436670425,
+       5.61375,
+       920.3597130375302
+      ],
+      "n": [
+       0.3752152621911908,
+       -0.9269377039579284
+      ],
+      "w": 1.71,
+      "h": 0.9737499999999999,
+      "what": "Dudley Do-Right's cut-out pointing at the EXPRESS board on the gate's east wing (EO 27:45-27:55): 8.4j"
+     }
+    ]
+   },
+   {
+    "key": "meship",
+    "meshes": [
+     "ioa-toon-figures-meship-plain",
+     "ioa-toon-figures-meship-board-a",
+     "ioa-toon-figures-meship-ink-a",
+     "ioa-toon-figures-meship-board-back-a"
+    ],
+    "near": [],
+    "parts": [
+     "ioa-toon-figures-meship"
+    ],
+    "closes": [],
+    "marks": [
+     {
+      "id": "mount-figurehead:olive",
+      "c": [
+       -215.15346010360207,
+       5.933999999999999,
+       742.3049547357666
+      ],
+      "n": [
+       -0.8499026917123793,
+       -0.5269396688616752
+      ],
+      "w": 1.26,
+      "h": 1.1700000000000002,
+      "what": "the figurehead (photo 14)"
+     },
+     {
+      "id": "mount-wheelhouse-window:nest-bird",
+      "c": [
+       -212.67896886134795,
+       10.469999999999999,
+       743.8393793059643
+      ],
+      "n": [
+       -0.8499026917123793,
+       -0.5269396688616752
+      ],
+      "w": 0.66,
+      "h": 0.6,
+      "what": "the white bird in its crate (photo 14, photo 15)"
+     },
+     {
+      "id": "mount-funnel-face:funnel-face",
+      "c": [
+       -203.9125387933772,
+       13.8,
+       746.5329980538343
+      ],
+      "n": [
+       0.5269396688616752,
+       -0.8499026917123793
+      ],
+      "w": 1.8,
+      "h": 0.8999999999999999,
+      "what": "funnel-face"
+     },
+     {
+      "id": "mount-funnel-face:popeye-painter",
+      "c": [
+       -203.0155964414159,
+       12.175999999999998,
+       747.0398768119293
+      ],
+      "n": [
+       0.8276994904786136,
+       -0.5611715900341383
+      ],
+      "w": 1.0064,
+      "h": 0.48960000000000004,
+      "what": "the sailor painting the ship's name (photo 15, EO 14:56)"
+     }
+    ]
+   },
+   {
+    "key": "sweethaven",
+    "meshes": [
+     "ioa-toon-figures-sweethaven-board-a",
+     "ioa-toon-figures-sweethaven-ink-a",
+     "ioa-toon-figures-sweethaven-board-back-a",
+     "ioa-toon-figures-sweethaven-plain"
+    ],
+    "near": [],
+    "parts": [],
+    "closes": [],
+    "marks": [
+     {
+      "id": "mount-wimpys-face:wimpy-face",
+      "c": [
+       -199.73792071579206,
+       9.81,
+       809.7131054704716
+      ],
+      "n": [
+       -0.7986785965343303,
+       0.6017578411935754
+      ],
+      "w": 1.7,
+      "h": 1.05,
+      "what": "Wimpy's drawn face in the burger's oval (photo 10, 4KU 6:36): 8.4j"
+     },
+     {
+      "id": "mount-shop-roof-figures:roof-crate",
+      "c": [
+       -215.86803795608424,
+       8.90776743769449,
+       802.4343112648867
+      ],
+      "n": [
+       0.9174826856068609,
+       0.3977757177249789
+      ],
+      "w": 3,
+      "h": 1.4500000000000002,
+      "what": "the crate and sea creatures on the yellow shop's roof (EO 12:00)"
+     },
+     {
+      "id": "mount-mouth-crate-creature:skunks-0",
+      "c": [
+       -226.7722474073971,
+       7.75,
+       829.0117471898825
+      ],
+      "n": [
+       0.8262782737642599,
+       -0.5632621186491726
+      ],
+      "w": 0.3,
+      "h": 0.7,
+      "what": "a skunk out of the hung crate (EO 9:35-9:45)"
+     },
+     {
+      "id": "mount-mouth-crate-creature:skunks-1",
+      "c": [
+       -226.89417762144143,
+       7.65,
+       829.6939370629407
+      ],
+      "n": [
+       0.5632621186491726,
+       0.8262782737642598
+      ],
+      "w": 0.3,
+      "h": 0.7,
+      "what": "a skunk out of the hung crate (EO 9:35-9:45)"
+     }
+    ]
+   },
+   {
+    "key": "wossa",
+    "meshes": [
+     "ioa-toon-figures-wossa-board-a",
+     "ioa-toon-figures-wossa-ink-a",
+     "ioa-toon-figures-wossa-board-back-a"
+    ],
+    "near": [],
+    "parts": [],
+    "closes": [],
+    "marks": [
+     {
+      "id": "mount-wossa-window-1:plush-0",
+      "c": [
+       -235.498,
+       5.458,
+       856.302
+      ],
+      "n": [
+       -0.9796077456310889,
+       0.20091954782841723
+      ],
+      "w": 1.1,
+      "h": 0.375,
+      "what": "a display window's figures (SMT 2:01 shows characters inside): 8.4j"
+     },
+     {
+      "id": "mount-wossa-window-2:plush-1",
+      "c": [
+       -235.76,
+       5.458,
+       855.028
+      ],
+      "n": [
+       -0.9796077456310889,
+       0.20091954782841723
+      ],
+      "w": 1.1,
+      "h": 0.375,
+      "what": "a display window's figures (SMT 2:01 shows characters inside): 8.4j"
+     },
+     {
+      "id": "mount-wossa-window-3:plush-1",
+      "c": [
+       -234.461,
+       5.425,
+       855.478
+      ],
+      "n": [
+       0.4659112523588335,
+       -0.8848314556600164
+      ],
+      "w": 1.1,
+      "h": 0.375,
+      "what": "a display window's figures (SMT 2:01 shows characters inside): 8.4j"
+     },
+     {
+      "id": "mount-wossa-window-4:plush-0",
+      "c": [
+       -232.78,
+       5.425,
+       856.364
+      ],
+      "n": [
+       0.4659112523588335,
+       -0.8848314556600164
+      ],
+      "w": 1.1,
+      "h": 0.375,
+      "what": "a display window's figures (SMT 2:01 shows characters inside): 8.4j"
+     },
+     {
+      "id": "mount-wossa-window-bay:plush-0",
+      "c": [
+       -239.95,
+       5.424,
+       861.226
+      ],
+      "n": [
+       -0.6743642550731779,
+       -0.7383988430919959
+      ],
+      "w": 1.1,
+      "h": 0.375,
+      "what": "the bay's display window figures (smt0135-014 shows a character inside): 8.4j"
+     },
+     {
+      "id": "mount-wossa-window-drum:plush-1",
+      "c": [
+       -243.763,
+       5.42,
+       862.419
+      ],
+      "n": [
+       -0.7830105707140576,
+       -0.6220083971700431
+      ],
+      "w": 1.1,
+      "h": 0.375,
+      "what": "the drum's display window figures: 8.4j"
+     }
+    ]
+   }
+  ],
+  "empty": [
+   {
+    "id": "mount-gate-top",
+    "why": "nothing stands over Ripsaw's sign in the 2026 frames (8.4j)"
+   },
+   {
+    "id": "logs-slot",
+    "why": "8.4m's (the log in the trough), not a figure"
+   },
+   {
+    "id": "mount-funnel-cutout",
+    "why": "the painter stands beside SS OLIVE under the face (photo 15, EO 14:56), not on the port side: built from mount-funnel-face"
+   },
+   {
+    "id": "mount-wossa-door",
+    "why": "none beside the door in SMT 1:57-2:01 or 4KU 4:20"
+   },
+   {
+    "id": "mount-wossa-pediment",
+    "why": "none over the pediment in photo 16 or SMT 1:57 (its pennant is 8.4d-a's)"
+   },
+   {
+    "id": "mount-wossa-drum-door",
+    "why": "none beside the STADIUM door in 4KU 4:20 or smt0135-013"
+   },
+   {
+    "id": "mount-wossa-drum-rim",
+    "why": "the rim's spectators are 8.4d-a's silhouettes (photo 16); no other figure there"
+   }
+  ],
+  "stats": {
+   "meshes": 30,
+   "tris": 140896,
+   "boards": 70,
+   "colliders": 7,
+   "atlasPx": 4259840
+  },
+  "balloons": {
+   "tumble-1": [
+    "LET'S NEVER",
+    "LEAVE THIS",
+    "PLACE!"
+   ],
+   "tumble-2": [
+    "NO PROBLEM,",
+    "I LOST",
+    "MY KEYS."
+   ],
+   "comics-1": [
+    "EVERYONE'S",
+    "A",
+    "COMIC."
+   ],
+   "comics-2": [
+    "I HAD",
+    "MY CAR",
+    "TOONED,",
+    "NOW IT",
+    "JUST",
+    "LAUGHS!"
+   ],
+   "crock": [
+    "FALL IN!"
+   ],
+   "editor": [
+    "A GOOD EDITOR",
+    "NEVER SLEEPS."
+   ],
+   "shoe-scene": [
+    "STOP THE",
+    "PRESSES!"
+   ],
+   "shoe-wall": [
+    "NEITHER DOES HIS STAFF."
+   ],
+   "beetle": [
+    "Z",
+    "Z",
+    "Z"
+   ],
+   "bailey-1": [
+    "BAILEY!!"
+   ],
+   "photo-1": [
+    "SAY",
+    "CHEESE!"
+   ],
+   "nemo": [
+    "OOOOH.....",
+    "I'M FALLING",
+    "OUT OF BED!"
+   ],
+   "comic-wall": [
+    "SMILE",
+    "TRIXIE!"
+   ],
+   "comic-wall-2": [
+    "NEXT TIME SUNNY,",
+    "WISH FOR MONEY"
+   ],
+   "comic-boom": [
+    "KABOOMSKY!"
+   ],
+   "snuffy-1": [
+    "EVER'BODY",
+    "GIT A",
+    "BATH !!"
+   ],
+   "snuffy-cap": [
+    "THAR'S",
+    "CHOIR",
+    "PRACTICE",
+    "HERE",
+    "TONIGHT !!"
+   ],
+   "snuffy-2": [
+    "SHUX, I FERGOT !!",
+    "CHOIR PRACTICE IS",
+    "NEXT WEEK !!"
+   ],
+   "circus-1": [
+    "I HOPE",
+    "BILLY FINDS",
+    "HIS WAY BACK",
+    "HERE."
+   ],
+   "circus-2": [
+    "HE WILL",
+    "IF HE READ",
+    "THE NOTE I",
+    "GAVE HIM"
+   ],
+   "circus-3": [
+    "THERE",
+    "HE GOES",
+    "AGAIN!"
+   ],
+   "trail-cap": [
+    "MARK TRAIL",
+    "OUT IN THE WOODS",
+    "WITH HIS BIG PAL."
+   ],
+   "crown-mutt": [
+    "GRIMM, YOU'RE",
+    "FILTHY!!!"
+   ],
+   "crown-top": [
+    "NO, I'M",
+    "HYGIENICALLY",
+    "CHALLENGED,"
+   ],
+   "crown-duck": [
+    "NOTHING BUT",
+    "GOOD NEWS!"
+   ],
+   "crown-kite": [
+    "WHEE!"
+   ],
+   "cafe-sign": [
+    "EY TASTE",
+    "KE CHICKEN."
+   ],
+   "cafe-howl": [
+    "#@$%!!"
+   ],
+   "lounge-1": [
+    "LET'S",
+    "RELAX"
+   ],
+   "lounge-2": [
+    "SO",
+    "CHILL"
+   ]
+  },
+  "pages": [
+   {
+    "id": "figures-a",
+    "width": 2048,
+    "height": 2048,
+    "pieces": [
+     "snuffy-page",
+     "cactus",
+     "gate-sign",
+     "comic-wall",
+     "dagwood-face",
+     "phantom",
+     "cafe-redhead",
+     "betty-boop",
+     "cathy",
+     "flash-gordon",
+     "sunday-art",
+     "cafe-thinker",
+     "bal-comics-2",
+     "phantom-panel-left",
+     "phantom-jungle",
+     "gate-letters",
+     "bringing-up-art",
+     "bal-comics-1",
+     "cafe-sailor",
+     "hagar",
+     "dagwood-standee",
+     "cafe-howler",
+     "crown-duck",
+     "mark-trail",
+     "shoe-scene",
+     "wimpy-face",
+     "dudley",
+     "moon-face",
+     "crown-mutt",
+     "nemo",
+     "gas-alley",
+     "funnel-face",
+     "crown-kite",
+     "crock-lookout",
+     "crock-tophat",
+     "climber-dog",
+     "pianist",
+     "editor",
+     "bal-tumble-1",
+     "beetle",
+     "krazy-kat",
+     "bal-tumble-2",
+     "bal-lounge-2",
+     "bailey-panel",
+     "owl",
+     "wall-cat",
+     "ignatz",
+     "popeye-painter",
+     "bal-nemo",
+     "beetle-z",
+     "bal-editor",
+     "vulture",
+     "photo-panel",
+     "plush-0",
+     "plush-1",
+     "crown-balloon-words",
+     "bal-shoe-scene",
+     "bal-crock",
+     "bal-lounge-1",
+     "roof-crate-face",
+     "skunk",
+     "boop-sheet",
+     "turtle"
+    ]
+   },
+   {
+    "id": "figures-b",
+    "width": 280,
+    "height": 128,
+    "pieces": [
+     "bal-shoe-wall"
+    ]
+   }
+  ],
+  "bake": {
+   "atlas": [
+    2048,
+    2080
+   ],
+   "tiles": 39,
+   "parts": [
+    "ioa-toon-figures-statue",
+    "ioa-toon-figures-gates",
+    "ioa-toon-figures-north",
+    "ioa-toon-figures-south",
+    "ioa-toon-figures-faces",
+    "ioa-toon-figures-station",
+    "ioa-toon-figures-meship"
+   ],
+   "ringDiff": 0
+  }
+ },
+ "bounds": {
+  "min": [
+   -292.58740234375,
+   2.9095540046691895,
+   741.775146484375
+  ],
+  "max": [
+   -139.45965576171875,
+   20.100000381469727,
+   920.791748046875
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

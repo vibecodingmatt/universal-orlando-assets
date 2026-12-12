@@ -1,0 +1,1405 @@
+{
+ "version": 2,
+ "place": "toon-meship",
+ "land": "ioa-toon",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 274376,
+  "glbBytes": 611776,
+  "encoding": "gzip",
+  "gpuBytes": 1655670,
+  "kinds": {
+   "POSITION Int16 norm": 350604,
+   "NORMAL Int8 norm": 175302,
+   "TEXCOORD_0 Uint16 norm": 203148,
+   "COLOR_0 Uint8 norm": 175086,
+   "index": 339750,
+   "TEXCOORD_0 Float32": 61176
+  },
+  "meshes": 20,
+  "primitives": 20,
+  "vertices": 58434,
+  "triangles": 56625,
+  "rawVertexBytes": 2570232
+ },
+ "textures": [
+  {
+   "id": "meship-letters-funnel-color",
+   "file": "meship-letters-funnel-color.ktx2",
+   "top": {
+    "file": "meship-letters-funnel-color.top.ktx2",
+    "bytes": 21147,
+    "width": 1024,
+    "height": 256
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 13.45,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 256,
+   "width": 1024,
+   "height": 256,
+   "pxPerM": 280,
+   "srcPxPerM": 279.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 23667,
+   "gpu": {
+    "desktop": 349584,
+    "phone": 87440,
+    "astc4": 87440,
+    "etc2": 87440
+   }
+  },
+  {
+   "id": "meship-letters-sign-color",
+   "file": "meship-letters-sign-color.ktx2",
+   "top": {
+    "file": "meship-letters-sign-color.top.ktx2",
+    "bytes": 29326,
+    "width": 1024,
+    "height": 512
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 2.31,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 512,
+   "width": 1024,
+   "height": 512,
+   "pxPerM": 523,
+   "srcPxPerM": 522.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 35195,
+   "gpu": {
+    "desktop": 699088,
+    "phone": 174800,
+    "astc4": 174800,
+    "etc2": 174800
+   }
+  },
+  {
+   "id": "meship-net-color",
+   "file": "meship-net-color.ktx2",
+   "top": {
+    "file": "meship-net-color.top.ktx2",
+    "bytes": 484,
+    "width": 64,
+    "height": 64
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 5.97,
+   "upShare": 0,
+   "srcW": 64,
+   "srcH": 64,
+   "width": 64,
+   "height": 64,
+   "pxPerM": 576,
+   "srcPxPerM": 576,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 866,
+   "gpu": {
+    "desktop": 5488,
+    "phone": 1392,
+    "astc4": 1392,
+    "etc2": 1392
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-toon-meship",
+   "bounds": {
+    "min": [
+     -256.44,
+     -1.61,
+     740.38
+    ],
+    "max": [
+     -198.12,
+     11.96,
+     764.03
+    ]
+   },
+   "triangles": 12254,
+   "vertices": 5822,
+   "nodes": 3099,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 144557,
+   "decodedBytes": 242816,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-toon-meship-paint-far",
+   "material": "meship-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-glass-far",
+   "material": "meship-glass",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.12,
+    "metalness": 0.1,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-metal-far",
+   "material": "meship-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.35,
+    "metalness": 0.55,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-wood-far",
+   "material": "meship-wood",
+   "branch": "archetype",
+   "archetype": "wood",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-hull-far",
+   "material": "meship-hull",
+   "branch": "archetype",
+   "archetype": "hull",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-letters-funnel",
+   "material": "meship-letters-funnel",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "meship-letters-funnel-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-letters-funnel-back",
+   "material": "meship-letters-funnel-back",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#2a2224",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "meship-letters-funnel-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-wood-far-d2",
+   "material": "meship-wood",
+   "branch": "archetype",
+   "archetype": "wood",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-metal-far-d2",
+   "material": "meship-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.35,
+    "metalness": 0.55,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-lamp-far",
+   "material": "meship-lamp",
+   "branch": "archetype",
+   "archetype": "lamp",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-rock-far",
+   "material": "meship-rock",
+   "branch": "archetype",
+   "archetype": "rock",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-water-far",
+   "material": "meship-spout",
+   "branch": "archetype",
+   "archetype": "water",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "waterId": "north-loop"
+   },
+   "mat": {
+    "roughness": 0.08,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-letters-sign",
+   "material": "meship-letters-sign",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "world": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "meship-letters-sign-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-metal-near",
+   "material": "meship-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.35,
+    "metalness": 0.55,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-lamp-near",
+   "material": "meship-lamp",
+   "branch": "archetype",
+   "archetype": "lamp",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-paint-near",
+   "material": "meship-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-wood-near",
+   "material": "meship-wood",
+   "branch": "archetype",
+   "archetype": "wood",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-net-near",
+   "material": "meship-net",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "meship-net-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-metal-near-d2",
+   "material": "meship-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.35,
+    "metalness": 0.55,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-meship-lamp-near-d2",
+   "material": "meship-lamp",
+   "branch": "archetype",
+   "archetype": "lamp",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -206.5,
+   747.67
+  ],
+  "nearM": 170,
+  "nearPhoneM": 95,
+  "near": [
+   "ioa-toon-meship-metal-near",
+   "ioa-toon-meship-lamp-near",
+   "ioa-toon-meship-paint-near",
+   "ioa-toon-meship-wood-near",
+   "ioa-toon-meship-net-near",
+   "ioa-toon-meship-metal-near-d2",
+   "ioa-toon-meship-lamp-near-d2"
+  ],
+  "marks": [
+   {
+    "name": "mount-figurehead",
+    "kind": "mount",
+    "at": [
+     -214.805,
+     6.036,
+     742.521
+    ],
+    "out": [
+     -0.85,
+     0,
+     -0.527
+    ],
+    "note": "Olive Oyl on the stem (photo 14): 8.4j"
+   },
+   {
+    "name": "mount-wheelhouse-window",
+    "kind": "mount",
+    "at": [
+     -212.407,
+     10.95,
+     744.008
+    ],
+    "out": [
+     -0.85,
+     0,
+     -0.527
+    ],
+    "note": "the figure in the wheelhouse's front window (photo 14): 8.4j"
+   },
+   {
+    "name": "mount-funnel-face",
+    "kind": "mount",
+    "at": [
+     -203.902,
+     13.9,
+     746.516
+    ],
+    "out": [
+     0.527,
+     0,
+     -0.85
+    ],
+    "note": "the drawn face on the funnel's starboard side over SS OLIVE (EO 19:24): 8.4j"
+   },
+   {
+    "name": "mount-funnel-cutout",
+    "kind": "mount",
+    "at": [
+     -204.792,
+     11.7,
+     745.951
+    ],
+    "out": [
+     0.135,
+     0,
+     -0.991
+    ],
+    "note": "the painter on his plank beside SS OLIVE on the funnel's starboard side (photo 15, EO 14:56): drawn by 8.4j-b from mount-funnel-face"
+   }
+  ],
+  "closes": [
+   [
+    -198.25,
+    763.9,
+    1,
+    0,
+    0.35,
+    0.35
+   ],
+   [
+    -251,
+    743.745,
+    1,
+    0,
+    5.439999999999998,
+    3.465000000000032
+   ],
+   [
+    -250.76,
+    752.48,
+    1,
+    0,
+    4.269999999999996,
+    1.920000000000016
+   ]
+  ],
+  "walk": [
+   [
+    [
+     -199.545,
+     750.292,
+     -199.805,
+     750.751,
+     -200.279,
+     751.527,
+     -200.764,
+     752.297,
+     -201.058,
+     752.734,
+     -201.316,
+     753.087,
+     -201.557,
+     753.389,
+     -201.789,
+     753.652,
+     -202.016,
+     753.885,
+     -202.241,
+     754.09,
+     -202.465,
+     754.272,
+     -202.69,
+     754.432,
+     -202.915,
+     754.571,
+     -203.02,
+     754.627,
+     -202.05,
+     755,
+     -202.016,
+     755.281,
+     -205.051,
+     755.6,
+     -205.052,
+     755.6,
+     -205.053,
+     755.6,
+     -205.054,
+     755.601,
+     -205.055,
+     755.601,
+     -205.056,
+     755.602,
+     -205.056,
+     755.602,
+     -205.057,
+     755.603,
+     -205.058,
+     755.604,
+     -205.058,
+     755.604,
+     -205.059,
+     755.605,
+     -205.059,
+     755.606,
+     -205.06,
+     755.607,
+     -205.06,
+     755.608,
+     -205.06,
+     755.609,
+     -205.06,
+     755.61,
+     -205.06,
+     755.611,
+     -205.06,
+     755.612,
+     -204.874,
+     756.65,
+     -205.913,
+     756.022,
+     -205.531,
+     755.406,
+     -205.531,
+     755.406,
+     -205.305,
+     755.042,
+     -205.559,
+     755.007,
+     -205.818,
+     754.958,
+     -206.079,
+     754.896,
+     -206.343,
+     754.821,
+     -206.61,
+     754.733,
+     -206.879,
+     754.633,
+     -207.15,
+     754.522,
+     -207.424,
+     754.4,
+     -207.699,
+     754.268,
+     -207.976,
+     754.126,
+     -208.255,
+     753.976,
+     -208.536,
+     753.819,
+     -208.819,
+     753.654,
+     -209.103,
+     753.484,
+     -209.39,
+     753.309,
+     -209.677,
+     753.132,
+     -209.955,
+     752.954,
+     -210.218,
+     752.758,
+     -210.476,
+     752.545,
+     -210.728,
+     752.318,
+     -210.973,
+     752.077,
+     -211.211,
+     751.825,
+     -211.442,
+     751.563,
+     -211.667,
+     751.291,
+     -211.884,
+     751.011,
+     -212.094,
+     750.724,
+     -212.297,
+     750.429,
+     -212.492,
+     750.129,
+     -212.679,
+     749.823,
+     -212.858,
+     749.513,
+     -213.029,
+     749.2,
+     -213.193,
+     748.883,
+     -213.348,
+     748.565,
+     -213.494,
+     748.246,
+     -213.633,
+     747.927,
+     -213.763,
+     747.608,
+     -213.886,
+     747.291,
+     -213.999,
+     746.976,
+     -214.105,
+     746.665,
+     -214.202,
+     746.357,
+     -214.292,
+     746.054,
+     -214.373,
+     745.757,
+     -214.446,
+     745.467,
+     -214.512,
+     745.184,
+     -214.569,
+     744.91,
+     -214.62,
+     744.645,
+     -214.663,
+     744.39,
+     -214.699,
+     744.146,
+     -214.728,
+     743.914,
+     -214.75,
+     743.695,
+     -214.767,
+     743.49,
+     -214.777,
+     743.3,
+     -214.782,
+     743.126,
+     -214.782,
+     742.968,
+     -214.778,
+     742.83,
+     -214.77,
+     742.711,
+     -214.759,
+     742.615,
+     -214.75,
+     742.555,
+     -214.7,
+     742.52,
+     -214.619,
+     742.468,
+     -214.516,
+     742.408,
+     -214.394,
+     742.342,
+     -214.253,
+     742.272,
+     -214.095,
+     742.199,
+     -213.92,
+     742.124,
+     -213.729,
+     742.048,
+     -213.523,
+     741.97,
+     -213.302,
+     741.893,
+     -213.068,
+     741.817,
+     -212.82,
+     741.742,
+     -212.56,
+     741.67,
+     -212.289,
+     741.599,
+     -212.007,
+     741.532,
+     -211.714,
+     741.469,
+     -211.412,
+     741.41,
+     -211.101,
+     741.355,
+     -210.782,
+     741.305,
+     -210.456,
+     741.261,
+     -210.123,
+     741.223,
+     -209.785,
+     741.192,
+     -209.442,
+     741.167,
+     -209.094,
+     741.149,
+     -208.743,
+     741.138,
+     -208.389,
+     741.136,
+     -208.033,
+     741.142,
+     -207.676,
+     741.156,
+     -207.319,
+     741.178,
+     -206.962,
+     741.21,
+     -206.606,
+     741.251,
+     -206.252,
+     741.302,
+     -205.901,
+     741.362,
+     -205.554,
+     741.432,
+     -205.211,
+     741.512,
+     -204.873,
+     741.603,
+     -204.541,
+     741.704,
+     -204.217,
+     741.817,
+     -203.901,
+     741.941,
+     -203.596,
+     742.077,
+     -203.304,
+     742.226,
+     -203.02,
+     742.396,
+     -202.734,
+     742.574,
+     -202.45,
+     742.753,
+     -202.171,
+     742.932,
+     -201.898,
+     743.112,
+     -201.632,
+     743.294,
+     -201.373,
+     743.477,
+     -201.123,
+     743.662,
+     -200.883,
+     743.85,
+     -200.652,
+     744.04,
+     -200.432,
+     744.234,
+     -200.223,
+     744.431,
+     -200.025,
+     744.631,
+     -199.841,
+     744.834,
+     -199.668,
+     745.04,
+     -199.51,
+     745.25,
+     -199.364,
+     745.464,
+     -199.233,
+     745.68,
+     -199.116,
+     745.901,
+     -199.013,
+     746.125,
+     -198.925,
+     746.352,
+     -198.852,
+     746.584,
+     -198.795,
+     746.819,
+     -198.753,
+     747.059,
+     -198.727,
+     747.304,
+     -198.717,
+     747.555,
+     -198.724,
+     747.812,
+     -198.749,
+     748.076,
+     -198.793,
+     748.348,
+     -198.856,
+     748.63,
+     -198.94,
+     748.922,
+     -199.047,
+     749.229,
+     -199.18,
+     749.554,
+     -199.343,
+     749.904
+    ]
+   ]
+  ],
+  "collisionId": "ioa-toon-meship",
+  "stats": {
+   "meshes": 17,
+   "tris": 56559,
+   "nearTris": 15894,
+   "colliders": 12254,
+   "cannons": 15,
+   "walkPieces": 0
+  },
+  "eyes": [
+   [
+    -203.45,
+    4.3,
+    753.56
+   ],
+   [
+    -203.61,
+    4.3,
+    752.87
+   ],
+   [
+    -206.58,
+    6.4,
+    753.5
+   ],
+   [
+    -209.67,
+    6.4,
+    751.83
+   ],
+   [
+    -211.9,
+    6.4,
+    749.74
+   ],
+   [
+    -200.89,
+    6.4,
+    751.15
+   ],
+   [
+    -212.96,
+    6.4,
+    743.67
+   ],
+   [
+    -205.14,
+    6.4,
+    741.69
+   ],
+   [
+    -201.69,
+    6.4,
+    743.71
+   ],
+   [
+    -199.72,
+    6.4,
+    747.17
+   ],
+   [
+    -202.15,
+    9.45,
+    748.25
+   ],
+   [
+    -208.21,
+    9.45,
+    749.67
+   ],
+   [
+    -205.73,
+    9.45,
+    744.15
+   ],
+   [
+    -202.1,
+    9.45,
+    751.58
+   ],
+   [
+    -208.47,
+    9.45,
+    742.68
+   ],
+   [
+    -202.8,
+    3.58,
+    756.2
+   ],
+   [
+    -200.6,
+    3.4,
+    760
+   ],
+   [
+    -215,
+    1.88,
+    736
+   ],
+   [
+    -221.5,
+    1.09,
+    742
+   ],
+   [
+    -193,
+    0.76,
+    743.5
+   ],
+   [
+    -211.5,
+    3.21,
+    758.5
+   ]
+  ],
+  "replaced": [
+   "w45792529",
+   "w184372665",
+   "w184377901",
+   "w184504628"
+  ],
+  "bake": {
+   "split": 0,
+   "canvases": 3,
+   "shared": 0
+  }
+ },
+ "bounds": {
+  "min": [
+   -256.4356689453125,
+   -2.0199999809265137,
+   735.0106201171875
+  ],
+  "max": [
+   -194.39772033691406,
+   21.00345230102539,
+   766.1239013671875
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

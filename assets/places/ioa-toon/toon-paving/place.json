@@ -1,0 +1,136 @@
+{
+ "version": 2,
+ "place": "toon-paving",
+ "land": "ioa-toon",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 20805,
+  "glbBytes": 47380,
+  "encoding": "gzip",
+  "gpuBytes": 107450,
+  "kinds": {
+   "POSITION Int16 norm": 28956,
+   "TEXCOORD_0 Uint16 norm": 19304,
+   "NORMAL Int8 norm": 14478,
+   "index": 15756
+  },
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 4826,
+  "triangles": 2626,
+  "rawVertexBytes": 154432
+ },
+ "textures": [
+  {
+   "id": "ioa-toon-paving-lane-e-color",
+   "file": "ioa-toon-paving-lane-e-color.ktx2",
+   "top": {
+    "file": "ioa-toon-paving-lane-e-color.top.ktx2",
+    "bytes": 139615,
+    "width": 2048,
+    "height": 1288
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0,
+   "upShare": 1,
+   "srcW": 2048,
+   "srcH": 1287,
+   "width": 2048,
+   "height": 1288,
+   "pxPerM": 13,
+   "srcPxPerM": 13.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 102150,
+   "gpu": {
+    "desktop": 3518896,
+    "phone": 881072,
+    "astc4": 881072,
+    "etc2": 881072
+   }
+  }
+ ],
+ "collision": [],
+ "meshes": [
+  {
+   "name": "ioa-toon-paving-lane-e",
+   "material": "ioa-toon-paving-lane-e",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 1,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": true,
+    "maps": {
+     "map": "ioa-toon-paving-lane-e-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "stats": {
+   "decals": 1,
+   "triangles": 2626,
+   "texturePx": 2635776,
+   "ids": [
+    "lane-e"
+   ]
+  }
+ },
+ "bounds": {
+  "min": [
+   -227.5,
+   2.309999942779541,
+   830.5
+  ],
+  "max": [
+   -71.5,
+   6.7729997634887695,
+   928.5
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

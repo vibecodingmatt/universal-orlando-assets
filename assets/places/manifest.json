@@ -1,0 +1,5700 @@
+{
+ "version": 1,
+ "places": {
+  "hogwarts": {
+   "land": "ioa-jurassic",
+   "label": "Hogwarts castle",
+   "dir": "ioa-jurassic/hogwarts/",
+   "bounds": {
+    "min": [
+     -518,
+     4.050000190734863,
+     600.5134887695312
+    ],
+    "max": [
+     -399.4961853027344,
+     53.04999923706055,
+     697
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 418531,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz"
+    ]
+   },
+   "bytes": {
+    "desktop": 3173523,
+    "phone": 3173523,
+    "textures": 0,
+    "geometry": 3161817,
+    "collision": 0
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 0,
+     "geometry": 13936847
+    },
+    "phone": {
+     "textures": 0,
+     "geometry": 13936847,
+     "astc4": 0,
+     "etc2": 0
+    }
+   },
+   "codeMs": {
+    "load": 1708,
+    "settle": 111
+   },
+   "draws": 18,
+   "hash": "a7f8c25766464f9c",
+   "sources": [
+    "src/data/ioa-hogwarts-hall.json",
+    "src/data/ioa-hogwarts-main.json",
+    "src/data/ioa-hogwarts-plan.json",
+    "src/data/ioa-hogwarts-west.json",
+    "src/world/ioa-hogwarts-far.ts",
+    "src/world/ioa-hogwarts-foot.ts",
+    "src/world/ioa-hogwarts-hall.ts",
+    "src/world/ioa-hogwarts-kit.ts",
+    "src/world/ioa-hogwarts-main.ts",
+    "src/world/ioa-hogwarts-mats.ts",
+    "src/world/ioa-hogwarts-rock-blocks.ts",
+    "src/world/ioa-hogwarts-rock.ts",
+    "src/world/ioa-hogwarts-show.ts",
+    "src/world/ioa-hogwarts-west.ts",
+    "src/world/ioa-hogwarts.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-12T19:36:16.883Z",
+   "bakeS": {
+    "load": 5.8,
+    "write": 3.6
+   }
+  },
+  "hr-hotel": {
+   "land": "hotel-hardrock",
+   "label": "The Hard Rock Hotel (7.6a): the wings, roofs, towers, domes, gables and sign, the porte-cochere, the walks under the arches, the fine trim and rails (9.10g-a)",
+   "dir": "hotel-hardrock/hr-hotel/",
+   "bounds": {
+    "min": [
+     366.5,
+     -1.5,
+     28.531641006469727
+    ],
+    "max": [
+     555.9881591796875,
+     32.127498626708984,
+     206.62933349609375
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 33575,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "hr-sign-color.ktx2",
+     "collision.bvhz",
+     "hr-sign-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "hr-sign-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 326709,
+    "phone": 268765,
+    "textures": 133633,
+    "geometry": 156219,
+    "collision": 28167
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 1048624,
+     "geometry": 1942370
+    },
+    "phone": {
+     "textures": 262192,
+     "geometry": 1942370,
+     "astc4": 262192,
+     "etc2": 262192
+    }
+   },
+   "codeMs": {
+    "load": 302,
+    "settle": 136
+   },
+   "hash": "c92f6ad68bf2b8f0",
+   "sources": [
+    "src/data/hard-rock-plan.json",
+    "src/world/hard-rock-hotel-mats.ts",
+    "src/world/hard-rock-hotel.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-10T07:17:22.315Z",
+   "bakeS": {
+    "load": 1.6,
+    "write": 2.6
+   }
+  },
+  "hr-walk": {
+   "land": "hotel-hardrock",
+   "label": "The Hard Rock garden walkway (7.6b): the footbridges' rails, the lamps and bollards, the signs, the guest gate and fence, the overlook, benches and planting (9.10g-a; per-mesh grids: the instanced templates sit at the origin)",
+   "dir": "hotel-hardrock/hr-walk/",
+   "bounds": {
+    "min": [
+     -1.08444082736969,
+     -0.7712341547012329,
+     -1
+    ],
+    "max": [
+     512.1807861328125,
+     3.5380001068115234,
+     300.1403503417969
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 15832,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "hrw-sign-lawn-color.ktx2",
+     "hrw-sign-arm-color.ktx2",
+     "hrw-sign-fork-front-color.ktx2",
+     "hrw-sign-fork-back-color.ktx2",
+     "hrw-sign-fork-plate-color.ktx2",
+     "hrw-wire-color.ktx2",
+     "collision.bvhz",
+     "collision-1.bvhz",
+     "collision-2.bvhz",
+     "collision-3.bvhz",
+     "collision-4.bvhz",
+     "collision-5.bvhz",
+     "collision-6.bvhz",
+     "collision-7.bvhz",
+     "collision-8.bvhz",
+     "hrw-sign-lawn-color.top.ktx2",
+     "hrw-sign-arm-color.top.ktx2",
+     "hrw-sign-fork-front-color.top.ktx2",
+     "hrw-sign-fork-back-color.top.ktx2",
+     "hrw-sign-fork-plate-color.top.ktx2",
+     "hrw-wire-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "hrw-sign-lawn-color.ktx2",
+     "hrw-sign-arm-color.ktx2",
+     "hrw-sign-fork-front-color.ktx2",
+     "hrw-sign-fork-back-color.ktx2",
+     "hrw-sign-fork-plate-color.ktx2",
+     "hrw-wire-color.ktx2",
+     "collision.bvhz",
+     "collision-1.bvhz",
+     "collision-2.bvhz",
+     "collision-3.bvhz",
+     "collision-4.bvhz",
+     "collision-5.bvhz",
+     "collision-6.bvhz",
+     "collision-7.bvhz",
+     "collision-8.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 466249,
+    "phone": 391364,
+    "textures": 149227,
+    "geometry": 44877,
+    "collision": 8691
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 848752,
+     "geometry": 576028
+    },
+    "phone": {
+     "textures": 213936,
+     "geometry": 576028,
+     "astc4": 213936,
+     "etc2": 107288
+    }
+   },
+   "codeMs": {
+    "load": 319,
+    "settle": 66
+   },
+   "hash": "5666988eb87b122d",
+   "sources": [
+    "src/data/hardrock-dock.json",
+    "src/data/hardrock-walk.json",
+    "src/data/portofino-walk.json",
+    "src/data/royal-pacific-dock.json",
+    "src/data/royal-pacific-walk.json",
+    "src/world/golf-course.ts",
+    "src/world/golf-floor.ts",
+    "src/world/golf-kit.ts",
+    "src/world/hardrock-kit.ts",
+    "src/world/hardrock-walk-mats.ts",
+    "src/world/hardrock-walk.ts",
+    "src/world/walk-keepout.ts"
+   ],
+   "offenders": [
+    "hrw-sign-lawn-color: RGBA with unused alpha: shipped RGB",
+    "hrw-sign-arm-color: RGBA with unused alpha: shipped RGB",
+    "hrw-sign-fork-front-color: RGBA with unused alpha: shipped RGB",
+    "hrw-sign-fork-back-color: RGBA with unused alpha: shipped RGB",
+    "hrw-sign-fork-plate-color: RGBA with unused alpha: shipped RGB",
+    "hrw-wire-color: over the standard: 768 px/m against 512 (within reach); shipped at 512"
+   ],
+   "bakedAt": "2026-12-10T07:58:25.620Z",
+   "bakeS": {
+    "load": 1.1,
+    "write": 1
+   }
+  },
+  "jp-backstage": {
+   "land": "ioa-jurassic",
+   "label": "Jurassic Park backstage blocks and walls (9.10a-d)",
+   "dir": "ioa-jurassic/jp-backstage/",
+   "bounds": {
+    "min": [
+     -518.5701904296875,
+     2.444000005722046,
+     697.0640258789062
+    ],
+    "max": [
+     -403.21856689453125,
+     16.531999588012695,
+     872.958984375
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 1821,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 56360,
+    "phone": 56360,
+    "textures": 0,
+    "geometry": 31490,
+    "collision": 22634
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 0,
+     "geometry": 84321
+    },
+    "phone": {
+     "textures": 0,
+     "geometry": 84321,
+     "astc4": 0,
+     "etc2": 0
+    }
+   },
+   "codeMs": {
+    "load": 257,
+    "settle": 3
+   },
+   "draws": 1,
+   "hash": "a0cde95baf5e05df",
+   "sources": [
+    "src/data/ioa-jurassic-backstage-plan.json",
+    "src/world/ioa-jurassic-backstage.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-10T13:47:36.183Z",
+   "bakeS": {
+    "load": 0.5,
+    "write": 0
+   }
+  },
+  "jp-camp": {
+   "land": "ioa-jurassic",
+   "label": "Camp Jurassic",
+   "dir": "ioa-jurassic/jp-camp/",
+   "bounds": {
+    "min": [
+     -395.4792175292969,
+     1.319265365600586,
+     794.0763549804688
+    ],
+    "max": [
+     -332.6767272949219,
+     18.579999923706055,
+     885.38818359375
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 444990,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz",
+     "collision-1.bvhz"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz",
+     "collision-1.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 2807017,
+    "phone": 2807017,
+    "textures": 0,
+    "geometry": 2777535,
+    "collision": 13013
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 0,
+     "geometry": 12061561
+    },
+    "phone": {
+     "textures": 0,
+     "geometry": 12061561,
+     "astc4": 0,
+     "etc2": 0
+    }
+   },
+   "codeMs": {
+    "load": 5714,
+    "settle": 850
+   },
+   "hash": "b32ceb937668366a",
+   "sources": [
+    "src/data/ioa-jurassic-camp-plan.json",
+    "src/world/ioa-jurassic-camp-mats.ts",
+    "src/world/ioa-jurassic-camp.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-08T19:53:09.755Z",
+   "bakeS": {
+    "load": 20.2,
+    "write": 5.2
+   }
+  },
+  "jp-discovery": {
+   "land": "ioa-jurassic",
+   "label": "Jurassic Park Discovery Center and The Burger Digs",
+   "dir": "ioa-jurassic/jp-discovery/",
+   "bounds": {
+    "min": [
+     -368.9367980957031,
+     -0.3569999933242798,
+     657.9083251953125
+    ],
+    "max": [
+     -280.7267761230469,
+     24.19700050354004,
+     712.7199096679688
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 35242,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "signs-color.ktx2",
+     "burger-menus-color.ktx2",
+     "collision.bvhz",
+     "signs-color.top.ktx2",
+     "burger-menus-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "signs-color.ktx2",
+     "burger-menus-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 1505640,
+    "phone": 960302,
+    "textures": 958042,
+    "geometry": 145834,
+    "collision": 394641
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 4194368,
+     "geometry": 1461307
+    },
+    "phone": {
+     "textures": 1048640,
+     "geometry": 1461307,
+     "astc4": 1048640,
+     "etc2": 873864
+    }
+   },
+   "codeMs": {
+    "load": 417,
+    "settle": 927
+   },
+   "hash": "ed1a4e9ebde08622",
+   "sources": [
+    "src/data/ioa-jurassic-discovery-plan.json",
+    "src/world/ioa-jurassic-discovery-mats.ts",
+    "src/world/ioa-jurassic-discovery.ts",
+    "src/world/ioa-menus-art.ts"
+   ],
+   "offenders": [
+    "burger-menus-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T00:39:07.571Z",
+   "bakeS": {
+    "load": 2.5,
+    "write": 9.6
+   }
+  },
+  "jp-flyers": {
+   "land": "ioa-jurassic",
+   "label": "Pteranodon Flyers",
+   "dir": "ioa-jurassic/jp-flyers/",
+   "bounds": {
+    "min": [
+     -391.14599609375,
+     2.5269999504089355,
+     801.3591918945312
+    ],
+    "max": [
+     -324.0449523925781,
+     23.3439998626709,
+     896.2733764648438
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 138468,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "cutout-color.ktx2",
+     "warning-color.ktx2",
+     "cutout-color.top.ktx2",
+     "warning-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "cutout-color.ktx2",
+     "warning-color.ktx2"
+    ]
+   },
+   "bytes": {
+    "desktop": 2839593,
+    "phone": 1519273,
+    "textures": 1992735,
+    "geometry": 836363,
+    "collision": 0
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 7692736,
+     "geometry": 5936324
+    },
+    "phone": {
+     "textures": 1925568,
+     "geometry": 5936324,
+     "astc4": 1925568,
+     "etc2": 962784
+    }
+   },
+   "codeMs": {
+    "load": 849,
+    "settle": 445
+   },
+   "hash": "21bd7f2f97d1ad79",
+   "sources": [
+    "src/data/ioa-jurassic-flyers-plan.json",
+    "src/world/ioa-jurassic-flyers-art.ts",
+    "src/world/ioa-jurassic-flyers-mats.ts",
+    "src/world/ioa-jurassic-flyers.ts"
+   ],
+   "offenders": [
+    "cutout-color: RGBA with unused alpha: shipped RGB",
+    "warning-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-08T19:53:35.448Z",
+   "bakeS": {
+    "load": 3.1,
+    "write": 22.5
+   }
+  },
+  "jp-gate": {
+   "land": "ioa-jurassic",
+   "label": "Jurassic Park gate: the pillars, beam and letters, the fire niches and the crack map (9.10a-d)",
+   "dir": "ioa-jurassic/jp-gate/",
+   "bounds": {
+    "min": [
+     -396.00701904296875,
+     4.532546043395996,
+     614.2034912109375
+    ],
+    "max": [
+     -384.77325439453125,
+     16.200000762939453,
+     623.0748901367188
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 8524,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-jurassic-gate-stone-color.ktx2",
+     "collision.bvhz",
+     "ioa-jurassic-gate-stone-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-jurassic-gate-stone-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 176501,
+    "phone": 165645,
+    "textures": 24594,
+    "geometry": 145217,
+    "collision": 1295
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 1398128,
+     "geometry": 530528
+    },
+    "phone": {
+     "textures": 349552,
+     "geometry": 530528,
+     "astc4": 349552,
+     "etc2": 174776
+    }
+   },
+   "codeMs": {
+    "load": 380,
+    "settle": 71
+   },
+   "hash": "1291eeb13921cf53",
+   "sources": [
+    "src/data/ioa-jurassic-gate-plan.json",
+    "src/world/ioa-jurassic-gate-mats.ts",
+    "src/world/ioa-jurassic-gate.ts"
+   ],
+   "offenders": [
+    "ioa-jurassic-gate-stone-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-10T07:58:37.329Z",
+   "bakeS": {
+    "load": 0.9,
+    "write": 0.9
+   }
+  },
+  "jp-ground": {
+   "land": "ioa-jurassic",
+   "label": "Jurassic Park ground: curbs, planter walls, the lagoon edge, the bridges' sides and abutments, the log rails and the walk's two marks canvases under the stamped stone (9.10a-d)",
+   "dir": "ioa-jurassic/jp-ground/",
+   "bounds": {
+    "min": [
+     -455.4405822753906,
+     -1.4980000257492065,
+     589.66943359375
+    ],
+    "max": [
+     -265.34332275390625,
+     8.053999900817871,
+     862.0800170898438
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 118383,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-jurassic-walk-marks-color.ktx2",
+     "ioa-jurassic-walk-marks-south-color.ktx2",
+     "ioa-jurassic-walk-marks-color.top.ktx2",
+     "ioa-jurassic-walk-marks-south-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-jurassic-walk-marks-color.ktx2",
+     "ioa-jurassic-walk-marks-south-color.ktx2"
+    ]
+   },
+   "bytes": {
+    "desktop": 1753789,
+    "phone": 1139240,
+    "textures": 977471,
+    "geometry": 770121,
+    "collision": 0
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 7979792,
+     "geometry": 2641465
+    },
+    "phone": {
+     "textures": 1995536,
+     "geometry": 2641465,
+     "astc4": 1995536,
+     "etc2": 1995536
+    }
+   },
+   "codeMs": {
+    "load": 539,
+    "settle": 495
+   },
+   "draws": 5,
+   "hash": "5df988deab356454",
+   "sources": [
+    "public/assets/patches/ioa-jurassic/jp-ground.json",
+    "src/world/ioa-jurassic-ground-mats.ts",
+    "src/world/ioa-jurassic-ground.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-10T13:47:55.216Z",
+   "bakeS": {
+    "load": 3.2,
+    "write": 18.2
+   }
+  },
+  "jp-north-shops": {
+   "land": "ioa-jurassic",
+   "label": "Jurassic Park north shops",
+   "dir": "ioa-jurassic/jp-north-shops/",
+   "bounds": {
+    "min": [
+     -440.82598876953125,
+     5.248000144958496,
+     622.2443237304688
+    ],
+    "max": [
+     -365.4723205566406,
+     14.355561256408691,
+     750.2717895507812
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 59452,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "signs-color.ktx2",
+     "bar-color.ktx2",
+     "wh-sign-color.ktx2",
+     "wh-sign-normal.ktx2",
+     "pz-sign-color.ktx2",
+     "pz-sign-normal.ktx2",
+     "pz-menus-color.ktx2",
+     "booth-boards-color.ktx2",
+     "booth-boards-normal.ktx2",
+     "rb-color.ktx2",
+     "rb-normal.ktx2",
+     "lattice-color.ktx2",
+     "collision.bvhz",
+     "signs-color.top.ktx2",
+     "bar-color.top.ktx2",
+     "wh-sign-color.top.ktx2",
+     "wh-sign-normal.top.ktx2",
+     "pz-sign-color.top.ktx2",
+     "pz-sign-normal.top.ktx2",
+     "pz-menus-color.top.ktx2",
+     "booth-boards-color.top.ktx2",
+     "booth-boards-normal.top.ktx2",
+     "rb-color.top.ktx2",
+     "rb-normal.top.ktx2",
+     "lattice-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "signs-color.ktx2",
+     "bar-color.ktx2",
+     "wh-sign-color.ktx2",
+     "wh-sign-normal.ktx2",
+     "pz-sign-color.ktx2",
+     "pz-sign-normal.ktx2",
+     "pz-menus-color.ktx2",
+     "booth-boards-color.ktx2",
+     "booth-boards-normal.ktx2",
+     "rb-color.ktx2",
+     "rb-normal.ktx2",
+     "lattice-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 7446400,
+    "phone": 3128343,
+    "textures": 6992679,
+    "geometry": 135488,
+    "collision": 299241
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 34332896,
+     "geometry": 1917722
+    },
+    "phone": {
+     "textures": 8585440,
+     "geometry": 1917722,
+     "astc4": 8585440,
+     "etc2": 7928168
+    }
+   },
+   "codeMs": {
+    "load": 6601,
+    "settle": 840
+   },
+   "hash": "76f5c7c38fed2420",
+   "sources": [
+    "src/data/ioa-jurassic-shops-n-plan.json",
+    "src/world/ioa-jurassic-shops-n-art.ts",
+    "src/world/ioa-jurassic-shops-n-booths.ts",
+    "src/world/ioa-jurassic-shops-n-mats.ts",
+    "src/world/ioa-jurassic-shops-n-prizes.ts",
+    "src/world/ioa-jurassic-shops-n-rb.ts",
+    "src/world/ioa-jurassic-shops-n.ts"
+   ],
+   "offenders": [
+    "wh-sign-normal: RGBA with unused alpha: shipped RGB",
+    "pz-sign-normal: RGBA with unused alpha: shipped RGB",
+    "booth-boards-normal: RGBA with unused alpha: shipped RGB",
+    "rb-normal: RGBA with unused alpha: shipped RGB",
+    "lattice-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-10T07:59:26.472Z",
+   "bakeS": {
+    "load": 9.4,
+    "write": 39.8
+   }
+  },
+  "jp-photo-ops": {
+   "land": "ioa-jurassic",
+   "label": "Jurassic Park photo ops and boards",
+   "dir": "ioa-jurassic/jp-photo-ops/",
+   "bounds": {
+    "min": [
+     -415.2398681640625,
+     3.2806191444396973,
+     657.0328369140625
+    ],
+    "max": [
+     -377.8576965332031,
+     11.664825439453125,
+     878.4310302734375
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 122078,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "paint-0-color.ktx2",
+     "decals-color.ktx2",
+     "paint-1-color.ktx2",
+     "rex-leaves-color.ktx2",
+     "boards-color.ktx2",
+     "boards-normal.ktx2",
+     "collision.bvhz",
+     "paint-0-color.top.ktx2",
+     "decals-color.top.ktx2",
+     "paint-1-color.top.ktx2",
+     "rex-leaves-color.top.ktx2",
+     "boards-color.top.ktx2",
+     "boards-normal.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "paint-0-color.ktx2",
+     "decals-color.ktx2",
+     "paint-1-color.ktx2",
+     "rex-leaves-color.ktx2",
+     "boards-color.ktx2",
+     "boards-normal.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 3273274,
+    "phone": 1676158,
+    "textures": 2674197,
+    "geometry": 569610,
+    "collision": 12608
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 22571744,
+     "geometry": 3025946
+    },
+    "phone": {
+     "textures": 5647456,
+     "geometry": 3025946,
+     "astc4": 5647456,
+     "etc2": 3127616
+    }
+   },
+   "codeMs": {
+    "load": 1079,
+    "settle": 731
+   },
+   "hash": "dc0d6219e9cf5c86",
+   "sources": [
+    "src/data/ioa-jurassic-signs-plan.json",
+    "src/world/ioa-jurassic-signs-art.ts",
+    "src/world/ioa-jurassic-signs-boards.ts",
+    "src/world/ioa-jurassic-signs-cars.ts",
+    "src/world/ioa-jurassic-signs-geo.ts",
+    "src/world/ioa-jurassic-signs-rex.ts",
+    "src/world/ioa-jurassic-signs.ts"
+   ],
+   "offenders": [
+    "paint-0-color: RGBA with unused alpha: shipped RGB",
+    "decals-color: over the standard: 1878 px/m against 1024 (text up close); shipped at 1024",
+    "paint-1-color: RGBA with unused alpha: shipped RGB",
+    "rex-leaves-color: over the standard: 725 px/m against 512 (within reach); shipped at 512",
+    "boards-color: RGBA with unused alpha: shipped RGB",
+    "boards-normal: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-10T07:59:37.106Z",
+   "bakeS": {
+    "load": 3.9,
+    "write": 43.9
+   }
+  },
+  "jp-ra-boats": {
+   "land": "ioa-jurassic",
+   "label": "Jurassic Park River Adventure boats (parked)",
+   "dir": "ioa-jurassic/jp-ra-boats/",
+   "bounds": {
+    "min": [
+     -458.2770690917969,
+     -0.44999998807907104,
+     -3.681999921798706
+    ],
+    "max": [
+     1.6699999570846558,
+     3.4990248680114746,
+     784.9020385742188
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 62662,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "decals-color.ktx2",
+     "paint-color.ktx2",
+     "decals-color.top.ktx2",
+     "paint-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "decals-color.ktx2",
+     "paint-color.ktx2"
+    ]
+   },
+   "bytes": {
+    "desktop": 573072,
+    "phone": 358239,
+    "textures": 439712,
+    "geometry": 123651,
+    "collision": 0
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 4194400,
+     "geometry": 1470142
+    },
+    "phone": {
+     "textures": 1048672,
+     "geometry": 1470142,
+     "astc4": 1048672,
+     "etc2": 873880
+    }
+   },
+   "codeMs": {
+    "load": 306,
+    "settle": 696
+   },
+   "hash": "4e2275ff46b2e116",
+   "sources": [
+    "src/world/ioa-jurassic-ra-boats.ts"
+   ],
+   "offenders": [
+    "paint-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T00:52:17.841Z",
+   "bakeS": {
+    "load": 2.4,
+    "write": 5.4
+   }
+  },
+  "jp-ra-front": {
+   "land": "ioa-jurassic",
+   "label": "Jurassic Park River Adventure front",
+   "dir": "ioa-jurassic/jp-ra-front/",
+   "bounds": {
+    "min": [
+     -498.1998291015625,
+     1.8140000104904175,
+     726.6095581054688
+    ],
+    "max": [
+     -388.4104919433594,
+     12.989999771118164,
+     895.60498046875
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 204257,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "backer-color.ktx2",
+     "letter-color.ktx2",
+     "gate-stone-color.ktx2",
+     "gate-emblem-color.ktx2",
+     "gate-door-color.ktx2",
+     "bank-rocks-color.ktx2",
+     "wreck-hull-color.ktx2",
+     "wreck-net-color.ktx2",
+     "skiff-hull-color.ktx2",
+     "timber-color.ktx2",
+     "stone-color.ktx2",
+     "booth-glass-color.ktx2",
+     "slab-color.ktx2",
+     "roof-color.ktx2",
+     "ceiling-color.ktx2",
+     "concrete-color.ktx2",
+     "louver-color.ktx2",
+     "stripe-color.ktx2",
+     "poles-color.ktx2",
+     "sign-color.ktx2",
+     "collision.bvhz",
+     "backer-color.top.ktx2",
+     "letter-color.top.ktx2",
+     "gate-stone-color.top.ktx2",
+     "gate-emblem-color.top.ktx2",
+     "gate-door-color.top.ktx2",
+     "bank-rocks-color.top.ktx2",
+     "wreck-hull-color.top.ktx2",
+     "wreck-net-color.top.ktx2",
+     "skiff-hull-color.top.ktx2",
+     "timber-color.top.ktx2",
+     "stone-color.top.ktx2",
+     "booth-glass-color.top.ktx2",
+     "slab-color.top.ktx2",
+     "roof-color.top.ktx2",
+     "ceiling-color.top.ktx2",
+     "concrete-color.top.ktx2",
+     "louver-color.top.ktx2",
+     "stripe-color.top.ktx2",
+     "poles-color.top.ktx2",
+     "sign-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "backer-color.ktx2",
+     "letter-color.ktx2",
+     "gate-stone-color.ktx2",
+     "gate-emblem-color.ktx2",
+     "gate-door-color.ktx2",
+     "bank-rocks-color.ktx2",
+     "wreck-hull-color.ktx2",
+     "wreck-net-color.ktx2",
+     "skiff-hull-color.ktx2",
+     "timber-color.ktx2",
+     "stone-color.ktx2",
+     "booth-glass-color.ktx2",
+     "slab-color.ktx2",
+     "roof-color.ktx2",
+     "ceiling-color.ktx2",
+     "concrete-color.ktx2",
+     "louver-color.ktx2",
+     "stripe-color.ktx2",
+     "poles-color.ktx2",
+     "sign-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 3055257,
+    "phone": 1706606,
+    "textures": 2094803,
+    "geometry": 893392,
+    "collision": 7429
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 8169360,
+     "geometry": 6306192
+    },
+    "phone": {
+     "textures": 2044304,
+     "geometry": 6306192,
+     "astc4": 2044304,
+     "etc2": 1065856
+    }
+   },
+   "codeMs": {
+    "load": 8491,
+    "settle": 1070
+   },
+   "hash": "d95fdd7156c01826",
+   "sources": [
+    "src/data/ioa-jurassic-ra-front-plan.json",
+    "src/data/ioa-jurassic-vc-line.json",
+    "src/data/ioa-jurassic-vc-track-plan.json",
+    "src/world/ioa-jurassic-ra-front-mats.ts",
+    "src/world/ioa-jurassic-ra-front.ts",
+    "src/world/ioa-jurassic-ra-hand.ts",
+    "src/world/ioa-jurassic-ra-rock.ts",
+    "src/world/ioa-jurassic-ra-station.ts",
+    "src/world/ioa-jurassic-raptors.ts",
+    "src/world/ioa-jurassic-vc-rock.ts",
+    "src/world/terrain.ts"
+   ],
+   "offenders": [
+    "backer-color: RGBA with unused alpha: shipped RGB",
+    "backer-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "letter-color: RGBA with unused alpha: shipped RGB",
+    "letter-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "gate-stone-color: RGBA with unused alpha: shipped RGB",
+    "gate-emblem-color: RGBA with unused alpha: shipped RGB",
+    "gate-emblem-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "gate-door-color: RGBA with unused alpha: shipped RGB",
+    "gate-door-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "bank-rocks-color: RGBA with unused alpha: shipped RGB",
+    "bank-rocks-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "wreck-hull-color: RGBA with unused alpha: shipped RGB",
+    "wreck-hull-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "wreck-net-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "skiff-hull-color: RGBA with unused alpha: shipped RGB",
+    "skiff-hull-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "timber-color: RGBA with unused alpha: shipped RGB",
+    "timber-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "stone-color: RGBA with unused alpha: shipped RGB",
+    "stone-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "booth-glass-color: RGBA with unused alpha: shipped RGB",
+    "booth-glass-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "slab-color: RGBA with unused alpha: shipped RGB",
+    "roof-color: RGBA with unused alpha: shipped RGB",
+    "roof-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "ceiling-color: over the standard: 512 px/m against 256 (above 15 ft); shipped at 256",
+    "ceiling-color: RGBA with unused alpha: shipped RGB",
+    "ceiling-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "concrete-color: RGBA with unused alpha: shipped RGB",
+    "concrete-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "louver-color: RGBA with unused alpha: shipped RGB",
+    "louver-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "stripe-color: RGBA with unused alpha: shipped RGB",
+    "stripe-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "poles-color: RGBA with unused alpha: shipped RGB",
+    "poles-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "sign-color: over the standard: 1333 px/m against 1024 (text up close); shipped at 1024",
+    "sign-color: RGBA with unused alpha: shipped RGB",
+    "sign-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)"
+   ],
+   "bakedAt": "2026-12-10T11:43:25.399Z",
+   "bakeS": {
+    "load": 22.6,
+    "write": 32.8
+   }
+  },
+  "jp-ra-show": {
+   "land": "ioa-jurassic",
+   "label": "Jurassic Park River Adventure show building",
+   "dir": "ioa-jurassic/jp-ra-show/",
+   "bounds": {
+    "min": [
+     -513.8629760742188,
+     1.2139999866485596,
+     848.0390014648438
+    ],
+    "max": [
+     -440.5314636230469,
+     45.768001556396484,
+     950.9240112304688
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 17197,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 288135,
+    "phone": 288135,
+    "textures": 0,
+    "geometry": 128543,
+    "collision": 148815
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 0,
+     "geometry": 860448
+    },
+    "phone": {
+     "textures": 0,
+     "geometry": 860448,
+     "astc4": 0,
+     "etc2": 0
+    }
+   },
+   "codeMs": {
+    "load": 225,
+    "settle": 17
+   },
+   "hash": "2944c8f027f04d53",
+   "sources": [
+    "src/data/ioa-jurassic-ra-show-plan.json",
+    "src/world/ioa-jurassic-ra-show-mats.ts",
+    "src/world/ioa-jurassic-ra-show.ts",
+    "src/world/terrain.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-09T00:49:22.897Z",
+   "bakeS": {
+    "load": 1,
+    "write": 0.4
+   }
+  },
+  "jp-ra-water": {
+   "land": "ioa-jurassic",
+   "label": "River Adventure water: the river planes, the stone banks and boulders, the earth strips and logs (9.10a-d)",
+   "dir": "ioa-jurassic/jp-ra-water/",
+   "bounds": {
+    "min": [
+     -512.7052001953125,
+     1.8547207117080688,
+     711.7265625
+    ],
+    "max": [
+     -445.7237854003906,
+     8.175000190734863,
+     854.5228271484375
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 40842,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz"
+    ]
+   },
+   "bytes": {
+    "desktop": 1051679,
+    "phone": 1051679,
+    "textures": 0,
+    "geometry": 1024086,
+    "collision": 0
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 0,
+     "geometry": 2356518
+    },
+    "phone": {
+     "textures": 0,
+     "geometry": 2356518,
+     "astc4": 0,
+     "etc2": 0
+    }
+   },
+   "codeMs": {
+    "load": 173,
+    "settle": 20
+   },
+   "draws": 5,
+   "hash": "4a98a7f737c6f35c",
+   "sources": [
+    "src/data/ioa-jurassic-water-plan.json",
+    "src/world/ioa-jurassic-water-mats.ts",
+    "src/world/ioa-jurassic-water.ts",
+    "src/world/ioa-skull-craggy.ts",
+    "src/world/terrain.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-10T13:47:35.653Z",
+   "bakeS": {
+    "load": 1.3,
+    "write": 0.5
+   }
+  },
+  "jp-raptor": {
+   "land": "ioa-jurassic",
+   "label": "Jurassic Park Raptor Encounter",
+   "dir": "ioa-jurassic/jp-raptor/",
+   "bounds": {
+    "min": [
+     -427.14080810546875,
+     3.3440001010894775,
+     751.716552734375
+    ],
+    "max": [
+     -405.3045349121094,
+     12.967399597167969,
+     762.9373779296875
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 11404,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "emblem-face-color.ktx2",
+     "emblem-raptor-color.ktx2",
+     "letters-color.ktx2",
+     "panels-color.ktx2",
+     "perf-under-color.ktx2",
+     "perf-top-color.ktx2",
+     "corrugated-color.ktx2",
+     "hazard-color.ktx2",
+     "board-color.ktx2",
+     "plate-color.ktx2",
+     "danger-color.ktx2",
+     "collision.bvhz",
+     "emblem-face-color.top.ktx2",
+     "emblem-raptor-color.top.ktx2",
+     "letters-color.top.ktx2",
+     "panels-color.top.ktx2",
+     "perf-under-color.top.ktx2",
+     "perf-top-color.top.ktx2",
+     "corrugated-color.top.ktx2",
+     "hazard-color.top.ktx2",
+     "board-color.top.ktx2",
+     "plate-color.top.ktx2",
+     "danger-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "emblem-face-color.ktx2",
+     "emblem-raptor-color.ktx2",
+     "letters-color.ktx2",
+     "panels-color.ktx2",
+     "perf-under-color.ktx2",
+     "perf-top-color.ktx2",
+     "corrugated-color.ktx2",
+     "hazard-color.ktx2",
+     "board-color.ktx2",
+     "plate-color.ktx2",
+     "danger-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 1173253,
+    "phone": 616990,
+    "textures": 1014262,
+    "geometry": 112263,
+    "collision": 3259
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 8065152,
+     "geometry": 526854
+    },
+    "phone": {
+     "textures": 2020480,
+     "geometry": 526854,
+     "astc4": 2020480,
+     "etc2": 1010240
+    }
+   },
+   "codeMs": {
+    "load": 224,
+    "settle": 657
+   },
+   "hash": "95575aeda0a2a714",
+   "sources": [
+    "src/data/ioa-jurassic-raptor-plan.json",
+    "src/world/ioa-jurassic-blue.ts",
+    "src/world/ioa-jurassic-raptor-art.ts",
+    "src/world/ioa-jurassic-raptor.ts",
+    "src/world/ioa-jurassic-raptors.ts"
+   ],
+   "offenders": [
+    "emblem-face-color: RGBA with unused alpha: shipped RGB",
+    "emblem-raptor-color: RGBA with unused alpha: shipped RGB",
+    "letters-color: over the standard: 1401 px/m against 1024 (hero); shipped at 575",
+    "letters-color: RGBA with unused alpha: shipped RGB",
+    "panels-color: RGBA with unused alpha: shipped RGB",
+    "panels-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "perf-under-color: over the standard: 885 px/m against 256 (above 15 ft); shipped at 256",
+    "perf-under-color: RGBA with unused alpha: shipped RGB",
+    "perf-under-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "perf-top-color: over the standard: 829 px/m against 256 (above 15 ft); shipped at 256",
+    "perf-top-color: RGBA with unused alpha: shipped RGB",
+    "perf-top-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "corrugated-color: RGBA with unused alpha: shipped RGB",
+    "corrugated-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "hazard-color: over the standard: 701 px/m against 256 (roof); shipped at 256",
+    "hazard-color: RGBA with unused alpha: shipped RGB",
+    "hazard-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "board-color: RGBA with unused alpha: shipped RGB",
+    "board-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "plate-color: over the standard: 504 px/m against 256 (above 15 ft); shipped at 256",
+    "plate-color: RGBA with unused alpha: shipped RGB",
+    "plate-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "danger-color: over the standard: 779 px/m against 256 (above 15 ft); shipped at 256",
+    "danger-color: RGBA with unused alpha: shipped RGB",
+    "danger-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)"
+   ],
+   "bakedAt": "2026-12-08T21:37:08.982Z",
+   "bakeS": {
+    "load": 1.7,
+    "write": 9.5
+   }
+  },
+  "jp-shops-s": {
+   "land": "ioa-jurassic",
+   "label": "Jurassic Park south shops",
+   "dir": "ioa-jurassic/jp-shops-s/",
+   "bounds": {
+    "min": [
+     -444.0989990234375,
+     1.840999960899353,
+     769.5289916992188
+    ],
+    "max": [
+     -377.0203552246094,
+     17.895000457763672,
+     828.1959838867188
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 31334,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "soda-color.ktx2",
+     "signs-color.ktx2",
+     "signs-normal.ktx2",
+     "collision.bvhz",
+     "soda-color.top.ktx2",
+     "signs-color.top.ktx2",
+     "signs-normal.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "soda-color.ktx2",
+     "signs-color.ktx2",
+     "signs-normal.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 1687514,
+    "phone": 927591,
+    "textures": 1228317,
+    "geometry": 103911,
+    "collision": 346868
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 7042032,
+     "geometry": 1129118
+    },
+    "phone": {
+     "textures": 1760752,
+     "geometry": 1129118,
+     "astc4": 1760752,
+     "etc2": 1579440
+    }
+   },
+   "codeMs": {
+    "load": 1426,
+    "settle": 128
+   },
+   "hash": "393366b9945e8e8e",
+   "sources": [
+    "src/data/ioa-jurassic-shops-s-plan.json",
+    "src/world/ioa-jurassic-shops-s-art.ts",
+    "src/world/ioa-jurassic-shops-s-mats.ts",
+    "src/world/ioa-jurassic-shops-s.ts",
+    "src/world/ioa-menus-art.ts"
+   ],
+   "offenders": [
+    "soda-color: RGBA with unused alpha: shipped RGB",
+    "signs-normal: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T00:39:12.661Z",
+   "bakeS": {
+    "load": 3,
+    "write": 14.2
+   }
+  },
+  "jp-terrace": {
+   "land": "ioa-jurassic",
+   "label": "Thunder Falls Terrace",
+   "dir": "ioa-jurassic/jp-terrace/",
+   "bounds": {
+    "min": [
+     -440.4309997558594,
+     3.0209999084472656,
+     864.4922485351562
+    ],
+    "max": [
+     -389.5087890625,
+     16.395000457763672,
+     931.135986328125
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 73938,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "boards-color.ktx2",
+     "collision.bvhz",
+     "boards-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "boards-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 1426939,
+    "phone": 1207216,
+    "textures": 462658,
+    "geometry": 305971,
+    "collision": 651922
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 5592432,
+     "geometry": 3096286
+    },
+    "phone": {
+     "textures": 1398128,
+     "geometry": 3096286,
+     "astc4": 1398128,
+     "etc2": 1398128
+    }
+   },
+   "codeMs": {
+    "load": 758,
+    "settle": 486
+   },
+   "hash": "312bd32999e3e215",
+   "sources": [
+    "src/data/ioa-jurassic-terrace-plan.json",
+    "src/world/ioa-jurassic-terrace-mats.ts",
+    "src/world/ioa-jurassic-terrace.ts",
+    "src/world/ioa-menus-art.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-09T00:39:20.188Z",
+   "bakeS": {
+    "load": 2.5,
+    "write": 10.1
+   }
+  },
+  "jp-vc-station": {
+   "land": "ioa-jurassic",
+   "label": "Jurassic World VelociCoaster station",
+   "dir": "ioa-jurassic/jp-vc-station/",
+   "bounds": {
+    "min": [
+     -394.6497497558594,
+     0.18000000715255737,
+     642.7877197265625
+    ],
+    "max": [
+     -278.7030029296875,
+     19.142499923706055,
+     800.2451782226562
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 33794,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "concrete-color.ktx2",
+     "skin-color.ktx2",
+     "screen-color.ktx2",
+     "holes-color.ktx2",
+     "numbers-color.ktx2",
+     "hazard-color.ktx2",
+     "roundel-color.ktx2",
+     "portal-color.ktx2",
+     "liner-color.ktx2",
+     "queue-signs-color.ktx2",
+     "net-color.ktx2",
+     "sign-roundel-color.ktx2",
+     "sign-face-color.ktx2",
+     "collision.bvhz",
+     "concrete-color.top.ktx2",
+     "skin-color.top.ktx2",
+     "screen-color.top.ktx2",
+     "holes-color.top.ktx2",
+     "numbers-color.top.ktx2",
+     "hazard-color.top.ktx2",
+     "roundel-color.top.ktx2",
+     "portal-color.top.ktx2",
+     "liner-color.top.ktx2",
+     "queue-signs-color.top.ktx2",
+     "net-color.top.ktx2",
+     "sign-roundel-color.top.ktx2",
+     "sign-face-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "concrete-color.ktx2",
+     "skin-color.ktx2",
+     "screen-color.ktx2",
+     "holes-color.ktx2",
+     "numbers-color.ktx2",
+     "hazard-color.ktx2",
+     "roundel-color.ktx2",
+     "portal-color.ktx2",
+     "liner-color.ktx2",
+     "queue-signs-color.ktx2",
+     "net-color.ktx2",
+     "sign-roundel-color.ktx2",
+     "sign-face-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 1406893,
+    "phone": 878720,
+    "textures": 949026,
+    "geometry": 365320,
+    "collision": 31759
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 7806240,
+     "geometry": 1777791
+    },
+    "phone": {
+     "textures": 1953056,
+     "geometry": 1777791,
+     "astc4": 1953056,
+     "etc2": 1217656
+    }
+   },
+   "codeMs": {
+    "load": 341,
+    "settle": 589
+   },
+   "hash": "ae50690e0e2a748e",
+   "sources": [
+    "src/data/ioa-jurassic-vc-line.json",
+    "src/data/ioa-jurassic-vc-station-plan.json",
+    "src/data/ioa-jurassic-vc-track-plan.json",
+    "src/world/ioa-jurassic-raptors.ts",
+    "src/world/ioa-jurassic-vc-lettering.ts",
+    "src/world/ioa-jurassic-vc-rock.ts",
+    "src/world/ioa-jurassic-vc-station.ts"
+   ],
+   "offenders": [
+    "concrete-color: RGBA with unused alpha: shipped RGB",
+    "skin-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "screen-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "holes-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "numbers-color: RGBA with unused alpha: shipped RGB",
+    "numbers-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "hazard-color: RGBA with unused alpha: shipped RGB",
+    "hazard-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "roundel-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "portal-color: RGBA with unused alpha: shipped RGB",
+    "portal-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "liner-color: RGBA with unused alpha: shipped RGB",
+    "liner-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "queue-signs-color: RGBA with unused alpha: shipped RGB",
+    "queue-signs-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "net-color: no lettered flag: UASTC assumed (flag art lettered:false for ETC1S)",
+    "sign-roundel-color: over the standard: 1829 px/m against 1024 (hero); shipped at 1024",
+    "sign-face-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-10T10:53:18.673Z",
+   "bakeS": {
+    "load": 1.4,
+    "write": 8.1
+   }
+  },
+  "jp-vc-track": {
+   "land": "ioa-jurassic",
+   "label": "Jurassic World VelociCoaster track, supports and footings",
+   "dir": "ioa-jurassic/jp-vc-track/",
+   "bounds": {
+    "min": [
+     -389.43701171875,
+     -2.9609999656677246,
+     581.833984375
+    ],
+    "max": [
+     -259.4599914550781,
+     46.373016357421875,
+     798.1229858398438
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 182612,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 1124473,
+    "phone": 1124473,
+    "textures": 0,
+    "geometry": 1017946,
+    "collision": 95728
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 0,
+     "geometry": 5863332
+    },
+    "phone": {
+     "textures": 0,
+     "geometry": 5863332,
+     "astc4": 0,
+     "etc2": 0
+    }
+   },
+   "codeMs": {
+    "load": 937,
+    "settle": 178
+   },
+   "hash": "2886f4a963336afd",
+   "sources": [
+    "src/data/ioa-jurassic-vc-line.json",
+    "src/data/ioa-jurassic-vc-track-plan.json",
+    "src/world/ioa-jurassic-vc-track.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-09T00:51:59.755Z",
+   "bakeS": {
+    "load": 3.4,
+    "write": 1.7
+   }
+  },
+  "jp-vc-trains": {
+   "land": "ioa-jurassic",
+   "label": "Jurassic World VelociCoaster trains (parked) (9.10a-d)",
+   "dir": "ioa-jurassic/jp-vc-trains/",
+   "bounds": {
+    "min": [
+     -0.996999979019165,
+     -0.26499998569488525,
+     -0.7612550854682922
+    ],
+    "max": [
+     0.996999979019165,
+     2.011958122253418,
+     3
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 13970,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz"
+    ]
+   },
+   "bytes": {
+    "desktop": 98895,
+    "phone": 98895,
+    "textures": 0,
+    "geometry": 68997,
+    "collision": 0
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 0,
+     "geometry": 406233
+    },
+    "phone": {
+     "textures": 0,
+     "geometry": 406233,
+     "astc4": 0,
+     "etc2": 0
+    }
+   },
+   "codeMs": {
+    "load": 165,
+    "settle": 19
+   },
+   "hash": "8ecd818961df4780",
+   "sources": [
+    "src/data/ioa-jurassic-vc-line.json",
+    "src/world/ioa-jurassic-vc-trains.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-10T07:58:35.647Z",
+   "bakeS": {
+    "load": 1.3,
+    "write": 0.2
+   }
+  },
+  "marvel-cafe4": {
+   "land": "ioa-marvel",
+   "label": "Marvel Super Hero Island: the Cafe 4 block (Cafe 4 and its terrace, the ARCADE, SNACKS & DRINKS, the towers, the 4 fin, LOCKERS, the alley's north fronts)",
+   "dir": "ioa-marvel/marvel-cafe4/",
+   "bounds": {
+    "min": [
+     -50.086788177490234,
+     1.5964996814727783,
+     731.6416015625
+    ],
+    "max": [
+     19.650344848632812,
+     21.15999984741211,
+     788.6561279296875
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 27626,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-cafe4-sign-arcade-color.ktx2",
+     "ioa-marvel-cafe4-sign-arcade-edge-color.ktx2",
+     "ioa-marvel-cafe4-sign-cafe-color.ktx2",
+     "ioa-marvel-cafe4-disc-4-color.ktx2",
+     "ioa-marvel-cafe4-interior-arcade-color.ktx2",
+     "ioa-marvel-cafe4-sign-costumes-color.ktx2",
+     "ioa-marvel-cafe4-sign-restrooms-color.ktx2",
+     "ioa-marvel-cafe4-sign-lockers-color.ktx2",
+     "ioa-marvel-cafe4-interior-cafe-color.ktx2",
+     "ioa-marvel-cafe4-carved-4-color.ktx2",
+     "ioa-marvel-cafe4-sign-lockers-post-color.ktx2",
+     "collision.bvhz",
+     "ioa-marvel-cafe4-sign-arcade-color.top.ktx2",
+     "ioa-marvel-cafe4-sign-arcade-edge-color.top.ktx2",
+     "ioa-marvel-cafe4-sign-cafe-color.top.ktx2",
+     "ioa-marvel-cafe4-disc-4-color.top.ktx2",
+     "ioa-marvel-cafe4-interior-arcade-color.top.ktx2",
+     "ioa-marvel-cafe4-sign-costumes-color.top.ktx2",
+     "ioa-marvel-cafe4-sign-restrooms-color.top.ktx2",
+     "ioa-marvel-cafe4-sign-lockers-color.top.ktx2",
+     "ioa-marvel-cafe4-interior-cafe-color.top.ktx2",
+     "ioa-marvel-cafe4-carved-4-color.top.ktx2",
+     "ioa-marvel-cafe4-sign-lockers-post-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-cafe4-sign-arcade-color.ktx2",
+     "ioa-marvel-cafe4-sign-arcade-edge-color.ktx2",
+     "ioa-marvel-cafe4-sign-cafe-color.ktx2",
+     "ioa-marvel-cafe4-disc-4-color.ktx2",
+     "ioa-marvel-cafe4-interior-arcade-color.ktx2",
+     "ioa-marvel-cafe4-sign-costumes-color.ktx2",
+     "ioa-marvel-cafe4-sign-restrooms-color.ktx2",
+     "ioa-marvel-cafe4-sign-lockers-color.ktx2",
+     "ioa-marvel-cafe4-interior-cafe-color.ktx2",
+     "ioa-marvel-cafe4-carved-4-color.ktx2",
+     "ioa-marvel-cafe4-sign-lockers-post-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 375603,
+    "phone": 267036,
+    "textures": 237657,
+    "geometry": 91188,
+    "collision": 17756
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 1856640,
+     "geometry": 952696
+    },
+    "phone": {
+     "textures": 465024,
+     "geometry": 952696,
+     "astc4": 465024,
+     "etc2": 352464
+    }
+   },
+   "codeMs": {
+    "load": 473,
+    "settle": 69
+   },
+   "hash": "f17a33fee33d978b",
+   "sources": [
+    "src/data/ioa-marvel-cafe4-plan.json",
+    "src/world/ioa-marvel-cafe4-art.ts",
+    "src/world/ioa-marvel-cafe4-mats.ts",
+    "src/world/ioa-marvel-cafe4.ts",
+    "src/world/ioa-marvel-mats.ts",
+    "src/world/ioa-marvel-surface.ts",
+    "src/world/ioa-poe-surface.ts"
+   ],
+   "offenders": [
+    "ioa-marvel-cafe4-sign-arcade-color: RGBA with unused alpha: shipped RGB",
+    "ioa-marvel-cafe4-sign-cafe-color: RGBA with unused alpha: shipped RGB",
+    "ioa-marvel-cafe4-interior-arcade-color: RGBA with unused alpha: shipped RGB",
+    "ioa-marvel-cafe4-sign-costumes-color: RGBA with unused alpha: shipped RGB",
+    "ioa-marvel-cafe4-interior-cafe-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T17:27:27.323Z",
+   "bakeS": {
+    "load": 1.5,
+    "write": 3.2
+   }
+  },
+  "marvel-diner": {
+   "land": "ioa-marvel",
+   "label": "Marvel Super Hero Island: Captain America Diner (the silos, the star ring, the glass block, the STORE and candy fronts, the terrace, the flag)",
+   "dir": "ioa-marvel/marvel-diner/",
+   "bounds": {
+    "min": [
+     -136.1033477783203,
+     -1.5397499799728394,
+     733.0255126953125
+    ],
+    "max": [
+     -51.80552291870117,
+     29.010000228881836,
+     803.5558471679688
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 27448,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-diner-sign-blade-color.ktx2",
+     "ioa-marvel-diner-sign-store-blade-front-color.ktx2",
+     "ioa-marvel-diner-sign-fruit-color.ktx2",
+     "ioa-marvel-diner-letters-candy-color.ktx2",
+     "ioa-marvel-diner-letters-store-color.ktx2",
+     "ioa-marvel-diner-glass-block-color.ktx2",
+     "ioa-marvel-diner-sign-band-color.ktx2",
+     "ioa-marvel-diner-letters-color.ktx2",
+     "ioa-marvel-diner-flag-color.ktx2",
+     "ioa-marvel-diner-interior-diner-color.ktx2",
+     "ioa-marvel-diner-interior-shop-color.ktx2",
+     "collision.bvhz",
+     "ioa-marvel-diner-sign-blade-color.top.ktx2",
+     "ioa-marvel-diner-sign-store-blade-front-color.top.ktx2",
+     "ioa-marvel-diner-sign-fruit-color.top.ktx2",
+     "ioa-marvel-diner-letters-candy-color.top.ktx2",
+     "ioa-marvel-diner-letters-store-color.top.ktx2",
+     "ioa-marvel-diner-glass-block-color.top.ktx2",
+     "ioa-marvel-diner-sign-band-color.top.ktx2",
+     "ioa-marvel-diner-letters-color.top.ktx2",
+     "ioa-marvel-diner-flag-color.top.ktx2",
+     "ioa-marvel-diner-interior-diner-color.top.ktx2",
+     "ioa-marvel-diner-interior-shop-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-diner-sign-blade-color.ktx2",
+     "ioa-marvel-diner-sign-store-blade-front-color.ktx2",
+     "ioa-marvel-diner-sign-fruit-color.ktx2",
+     "ioa-marvel-diner-letters-candy-color.ktx2",
+     "ioa-marvel-diner-letters-store-color.ktx2",
+     "ioa-marvel-diner-glass-block-color.ktx2",
+     "ioa-marvel-diner-sign-band-color.ktx2",
+     "ioa-marvel-diner-letters-color.ktx2",
+     "ioa-marvel-diner-flag-color.ktx2",
+     "ioa-marvel-diner-interior-diner-color.ktx2",
+     "ioa-marvel-diner-interior-shop-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 389111,
+    "phone": 281376,
+    "textures": 238548,
+    "geometry": 107646,
+    "collision": 11563
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 2160752,
+     "geometry": 830204
+    },
+    "phone": {
+     "textures": 541936,
+     "geometry": 830204,
+     "astc4": 541936,
+     "etc2": 445256
+    }
+   },
+   "codeMs": {
+    "load": 930,
+    "settle": 60
+   },
+   "hash": "975ff5d223747b47",
+   "sources": [
+    "src/data/ioa-marvel-diner-plan.json",
+    "src/world/golf-course.ts",
+    "src/world/golf-floor.ts",
+    "src/world/golf-kit.ts",
+    "src/world/ioa-marvel-diner-mats.ts",
+    "src/world/ioa-marvel-diner.ts",
+    "src/world/ioa-marvel-mats.ts",
+    "src/world/ioa-marvel-surface.ts",
+    "src/world/ioa-poe-surface.ts"
+   ],
+   "offenders": [
+    "ioa-marvel-diner-sign-store-blade-front-color: RGBA with unused alpha: shipped RGB",
+    "ioa-marvel-diner-glass-block-color: RGBA with unused alpha: shipped RGB",
+    "ioa-marvel-diner-sign-band-color: RGBA with unused alpha: shipped RGB",
+    "ioa-marvel-diner-interior-diner-color: RGBA with unused alpha: shipped RGB",
+    "ioa-marvel-diner-interior-shop-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T17:26:57.476Z",
+   "bakeS": {
+    "load": 2.1,
+    "write": 3
+   }
+  },
+  "marvel-figures": {
+   "land": "ioa-marvel",
+   "label": "Marvel Super Hero Island: the figures, cut-outs, ribbons, Doom's test seat and the meet plaza's pylons on their cloud",
+   "dir": "ioa-marvel/marvel-figures/",
+   "bounds": {
+    "min": [
+     -124.77352905273438,
+     1.95635986328125,
+     734.6566162109375
+    ],
+    "max": [
+     28.459293365478516,
+     14.338041305541992,
+     816.3262939453125
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 2404,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-figures-board-a-color.ktx2",
+     "ioa-marvel-figures-board-b-color.ktx2",
+     "ioa-marvel-figures-pylon-color.ktx2",
+     "collision.bvhz",
+     "collision-1.bvhz",
+     "collision-2.bvhz",
+     "collision-3.bvhz",
+     "ioa-marvel-figures-board-a-color.top.ktx2",
+     "ioa-marvel-figures-board-b-color.top.ktx2",
+     "ioa-marvel-figures-pylon-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-figures-board-a-color.ktx2",
+     "ioa-marvel-figures-board-b-color.ktx2",
+     "ioa-marvel-figures-pylon-color.ktx2",
+     "collision.bvhz",
+     "collision-1.bvhz",
+     "collision-2.bvhz",
+     "collision-3.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 1610097,
+    "phone": 871347,
+    "textures": 1528483,
+    "geometry": 43218,
+    "collision": 3059
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 9022864,
+     "geometry": 136982
+    },
+    "phone": {
+     "textures": 2257424,
+     "geometry": 136982,
+     "astc4": 2257424,
+     "etc2": 2257424
+    }
+   },
+   "codeMs": {
+    "load": 1910,
+    "settle": 450
+   },
+   "hash": "69f11db505fb4295",
+   "sources": [
+    "src/data/ioa-marvel-cafe4-plan.json",
+    "src/data/ioa-marvel-diner-plan.json",
+    "src/data/ioa-marvel-storm-plan.json",
+    "src/data/ioa-marvel-street-plan.json",
+    "src/world/doom-fearfall.ts",
+    "src/world/golf-course.ts",
+    "src/world/golf-floor.ts",
+    "src/world/golf-kit.ts",
+    "src/world/ioa-marvel-cafe4-art.ts",
+    "src/world/ioa-marvel-cafe4-mats.ts",
+    "src/world/ioa-marvel-cafe4.ts",
+    "src/world/ioa-marvel-cast.ts",
+    "src/world/ioa-marvel-diner-mats.ts",
+    "src/world/ioa-marvel-diner.ts",
+    "src/world/ioa-marvel-figures-art.ts",
+    "src/world/ioa-marvel-figures-mats.ts",
+    "src/world/ioa-marvel-figures.ts",
+    "src/world/ioa-marvel-heroes.ts",
+    "src/world/ioa-marvel-mats.ts",
+    "src/world/ioa-marvel-storm-art.ts",
+    "src/world/ioa-marvel-storm-mats.ts",
+    "src/world/ioa-marvel-storm.ts",
+    "src/world/ioa-marvel-street-art.ts",
+    "src/world/ioa-marvel-street-mats.ts",
+    "src/world/ioa-marvel-street.ts",
+    "src/world/ioa-marvel-surface.ts",
+    "src/world/ioa-marvel-villains.ts",
+    "src/world/ioa-poe-surface.ts",
+    "src/world/kit-collide.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-10T04:12:02.032Z",
+   "bakeS": {
+    "load": 2.6,
+    "write": 9.7
+   }
+  },
+  "marvel-paving": {
+   "land": "ioa-marvel",
+   "label": "Marvel Super Hero Island: the paving patterns (the bands round the entry medallion, the crosswalk bands, Doom's alley, the meet plaza's terrazzo)",
+   "dir": "ioa-marvel/marvel-paving/",
+   "bounds": {
+    "min": [
+     -123.5,
+     1.930999994277954,
+     716.5
+    ],
+    "max": [
+     -17.5,
+     2.75600004196167,
+     816.5
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 790,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-paving-bridge-color.ktx2",
+     "ioa-marvel-paving-alley-band-color.ktx2",
+     "ioa-marvel-paving-alley-color.ktx2",
+     "ioa-marvel-paving-toon-band-color.ktx2",
+     "ioa-marvel-paving-meet-color.ktx2",
+     "ioa-marvel-paving-bridge-color.top.ktx2",
+     "ioa-marvel-paving-alley-band-color.top.ktx2",
+     "ioa-marvel-paving-alley-color.top.ktx2",
+     "ioa-marvel-paving-toon-band-color.top.ktx2",
+     "ioa-marvel-paving-meet-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-paving-bridge-color.ktx2",
+     "ioa-marvel-paving-alley-band-color.ktx2",
+     "ioa-marvel-paving-alley-color.ktx2",
+     "ioa-marvel-paving-toon-band-color.ktx2",
+     "ioa-marvel-paving-meet-color.ktx2"
+    ]
+   },
+   "bytes": {
+    "desktop": 350179,
+    "phone": 156804,
+    "textures": 333174,
+    "geometry": 8672,
+    "collision": 0
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 1747856,
+     "geometry": 31188
+    },
+    "phone": {
+     "textures": 437904,
+     "geometry": 31188,
+     "astc4": 437904,
+     "etc2": 437904
+    }
+   },
+   "codeMs": {
+    "load": 596,
+    "settle": 266
+   },
+   "hash": "4b1a7f0abc946b6e",
+   "sources": [
+    "public/assets/patches/ioa-marvel/marvel-paving.json",
+    "src/world/ioa-marvel-paving.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-10T06:14:26.900Z",
+   "bakeS": {
+    "load": 1.6,
+    "write": 5.6
+   }
+  },
+  "marvel-signs": {
+   "land": "ioa-marvel",
+   "label": "Marvel Super Hero Island: the two entry medallions and the entry bridge's sails, masts, end walls and bins",
+   "dir": "ioa-marvel/marvel-signs/",
+   "bounds": {
+    "min": [
+     -125.5,
+     -2.8610000610351562,
+     707.6799926757812
+    ],
+    "max": [
+     -11.050000190734863,
+     24.110248565673828,
+     833.2000122070312
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 18840,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-signs-ring-color.ktx2",
+     "ioa-marvel-signs-medallion-color.ktx2",
+     "ioa-marvel-signs-ring-2-color.ktx2",
+     "collision.bvhz",
+     "ioa-marvel-signs-ring-color.top.ktx2",
+     "ioa-marvel-signs-medallion-color.top.ktx2",
+     "ioa-marvel-signs-ring-2-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-signs-ring-color.ktx2",
+     "ioa-marvel-signs-medallion-color.ktx2",
+     "ioa-marvel-signs-ring-2-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 448019,
+    "phone": 269892,
+    "textures": 354649,
+    "geometry": 64653,
+    "collision": 13091
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 2097232,
+     "geometry": 416486
+    },
+    "phone": {
+     "textures": 524368,
+     "geometry": 416486,
+     "astc4": 524368,
+     "etc2": 524368
+    }
+   },
+   "codeMs": {
+    "load": 834,
+    "settle": 122
+   },
+   "hash": "63facbe3a77177d4",
+   "sources": [
+    "src/data/ioa-marvel-sails-plan.json",
+    "src/world/ioa-marvel-sails.ts",
+    "src/world/ioa-marvel-signs.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-10T06:14:27.819Z",
+   "bakeS": {
+    "load": 2.6,
+    "write": 5.5
+   }
+  },
+  "marvel-spidey": {
+   "land": "ioa-marvel",
+   "label": "Marvel Super Hero Island: The Amazing Adventures of Spider-Man's entrance (the Daily Bugle tower, the web wall, the marquee, the figure, the canopy)",
+   "dir": "ioa-marvel/marvel-spidey/",
+   "bounds": {
+    "min": [
+     -73.91998291015625,
+     1.7738275527954102,
+     793.4083251953125
+    ],
+    "max": [
+     -59.36000061035156,
+     31.58099937438965,
+     809.3400268554688
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 2038,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-spidey-web-color.ktx2",
+     "ioa-marvel-spidey-marquee-face-color.ktx2",
+     "ioa-marvel-spidey-figure-color.ktx2",
+     "ioa-marvel-spidey-bugle-color.ktx2",
+     "ioa-marvel-spidey-express-color.ktx2",
+     "ioa-marvel-spidey-express-back-color.ktx2",
+     "collision.bvhz",
+     "ioa-marvel-spidey-web-color.top.ktx2",
+     "ioa-marvel-spidey-marquee-face-color.top.ktx2",
+     "ioa-marvel-spidey-figure-color.top.ktx2",
+     "ioa-marvel-spidey-bugle-color.top.ktx2",
+     "ioa-marvel-spidey-express-color.top.ktx2",
+     "ioa-marvel-spidey-express-back-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-spidey-web-color.ktx2",
+     "ioa-marvel-spidey-marquee-face-color.ktx2",
+     "ioa-marvel-spidey-figure-color.ktx2",
+     "ioa-marvel-spidey-bugle-color.ktx2",
+     "ioa-marvel-spidey-express-color.ktx2",
+     "ioa-marvel-spidey-express-back-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 529496,
+    "phone": 286712,
+    "textures": 493683,
+    "geometry": 17110,
+    "collision": 1807
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 4678768,
+     "geometry": 73358
+    },
+    "phone": {
+     "textures": 1170800,
+     "geometry": 73358,
+     "astc4": 1170800,
+     "etc2": 936560
+    }
+   },
+   "codeMs": {
+    "load": 550,
+    "settle": 43
+   },
+   "hash": "4eded69808d8b367",
+   "sources": [
+    "src/data/ioa-marvel-spidey-plan.json",
+    "src/world/golf-course.ts",
+    "src/world/golf-floor.ts",
+    "src/world/golf-kit.ts",
+    "src/world/ioa-marvel-mats.ts",
+    "src/world/ioa-marvel-spidey-art.ts",
+    "src/world/ioa-marvel-spidey-mats.ts",
+    "src/world/ioa-marvel-spidey.ts",
+    "src/world/ioa-marvel-surface.ts",
+    "src/world/ioa-poe-surface.ts"
+   ],
+   "offenders": [
+    "ioa-marvel-spidey-web-color: RGBA with unused alpha: shipped RGB",
+    "ioa-marvel-spidey-marquee-face-color: RGBA with unused alpha: shipped RGB",
+    "ioa-marvel-spidey-bugle-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T18:00:26.371Z",
+   "bakeS": {
+    "load": 1.3,
+    "write": 3.6
+   }
+  },
+  "marvel-storm": {
+   "land": "ioa-marvel",
+   "label": "Marvel Super Hero Island: Storm Force Accelatron (the dome, the ring canopy, the pillars, the board, the deck and fence, the ride; its turn stays code)",
+   "dir": "ioa-marvel/marvel-storm/",
+   "bounds": {
+    "min": [
+     27.57383918762207,
+     1.5557756423950195,
+     741.0800170898438
+    ],
+    "max": [
+     53.88999938964844,
+     17.46000099182129,
+     777.287109375
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 22137,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-storm-sign-color.ktx2",
+     "ioa-marvel-storm-small-color.ktx2",
+     "ioa-marvel-storm-ceiling-color.ktx2",
+     "ioa-marvel-storm-fence-color.ktx2",
+     "collision.bvhz",
+     "ioa-marvel-storm-sign-color.top.ktx2",
+     "ioa-marvel-storm-small-color.top.ktx2",
+     "ioa-marvel-storm-ceiling-color.top.ktx2",
+     "ioa-marvel-storm-fence-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-storm-sign-color.ktx2",
+     "ioa-marvel-storm-small-color.ktx2",
+     "ioa-marvel-storm-ceiling-color.ktx2",
+     "ioa-marvel-storm-fence-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 398706,
+    "phone": 244967,
+    "textures": 294093,
+    "geometry": 79192,
+    "collision": 2987
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 2538272,
+     "geometry": 692370
+    },
+    "phone": {
+     "textures": 635680,
+     "geometry": 692370,
+     "astc4": 635680,
+     "etc2": 460904
+    }
+   },
+   "codeMs": {
+    "load": 675,
+    "settle": 73
+   },
+   "hash": "5acacc3934733602",
+   "sources": [
+    "src/data/ioa-marvel-storm-plan.json",
+    "src/world/ioa-marvel-mats.ts",
+    "src/world/ioa-marvel-storm-art.ts",
+    "src/world/ioa-marvel-storm-mats.ts",
+    "src/world/ioa-marvel-storm.ts",
+    "src/world/ioa-marvel-surface.ts",
+    "src/world/ioa-poe-surface.ts"
+   ],
+   "offenders": [
+    "ioa-marvel-storm-ceiling-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T17:26:57.314Z",
+   "bakeS": {
+    "load": 1.5,
+    "write": 3.4
+   }
+  },
+  "marvel-street": {
+   "land": "ioa-marvel",
+   "label": "Marvel Super Hero Island: the Spider-Man street block (the yellow web-window shop, the silo and 5 & DIME, the striped STARK building, Pretzels and its towers, Comics, the skyline flats, the show box)",
+   "dir": "ioa-marvel/marvel-street/",
+   "bounds": {
+    "min": [
+     -112.03816223144531,
+     1.4474374055862427,
+     773.9569091796875
+    ],
+    "max": [
+     49.26599884033203,
+     20.969200134277344,
+     914
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 16063,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-street-silo-color.ktx2",
+     "ioa-marvel-street-flag-color.ktx2",
+     "ioa-marvel-street-round-color.ktx2",
+     "ioa-marvel-street-skyline-left-color.ktx2",
+     "ioa-marvel-street-skyline-right-color.ktx2",
+     "ioa-marvel-street-goods-color.ktx2",
+     "ioa-marvel-street-web-color.ktx2",
+     "ioa-marvel-street-letters-shop-color.ktx2",
+     "ioa-marvel-street-plaque-color.ktx2",
+     "ioa-marvel-street-letters-dime-color.ktx2",
+     "ioa-marvel-street-letters-shop-drum-color.ktx2",
+     "ioa-marvel-street-letters-pretzels-color.ktx2",
+     "ioa-marvel-street-letters-comics-color.ktx2",
+     "collision.bvhz",
+     "ioa-marvel-street-silo-color.top.ktx2",
+     "ioa-marvel-street-flag-color.top.ktx2",
+     "ioa-marvel-street-round-color.top.ktx2",
+     "ioa-marvel-street-skyline-left-color.top.ktx2",
+     "ioa-marvel-street-skyline-right-color.top.ktx2",
+     "ioa-marvel-street-goods-color.top.ktx2",
+     "ioa-marvel-street-web-color.top.ktx2",
+     "ioa-marvel-street-letters-shop-color.top.ktx2",
+     "ioa-marvel-street-plaque-color.top.ktx2",
+     "ioa-marvel-street-letters-dime-color.top.ktx2",
+     "ioa-marvel-street-letters-shop-drum-color.top.ktx2",
+     "ioa-marvel-street-letters-pretzels-color.top.ktx2",
+     "ioa-marvel-street-letters-comics-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-marvel-street-silo-color.ktx2",
+     "ioa-marvel-street-flag-color.ktx2",
+     "ioa-marvel-street-round-color.ktx2",
+     "ioa-marvel-street-skyline-left-color.ktx2",
+     "ioa-marvel-street-skyline-right-color.ktx2",
+     "ioa-marvel-street-goods-color.ktx2",
+     "ioa-marvel-street-web-color.ktx2",
+     "ioa-marvel-street-letters-shop-color.ktx2",
+     "ioa-marvel-street-plaque-color.ktx2",
+     "ioa-marvel-street-letters-dime-color.ktx2",
+     "ioa-marvel-street-letters-shop-drum-color.ktx2",
+     "ioa-marvel-street-letters-pretzels-color.ktx2",
+     "ioa-marvel-street-letters-comics-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 445435,
+    "phone": 296379,
+    "textures": 323082,
+    "geometry": 79017,
+    "collision": 12290
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 2329424,
+     "geometry": 501934
+    },
+    "phone": {
+     "textures": 584528,
+     "geometry": 501934,
+     "astc4": 584528,
+     "etc2": 536480
+    }
+   },
+   "codeMs": {
+    "load": 443,
+    "settle": 49
+   },
+   "hash": "ea16314afb520f32",
+   "sources": [
+    "src/data/ioa-marvel-street-plan.json",
+    "src/world/ioa-marvel-mats.ts",
+    "src/world/ioa-marvel-street-art.ts",
+    "src/world/ioa-marvel-street-mats.ts",
+    "src/world/ioa-marvel-street.ts",
+    "src/world/ioa-marvel-surface.ts",
+    "src/world/ioa-poe-surface.ts"
+   ],
+   "offenders": [
+    "ioa-marvel-street-silo-color: RGBA with unused alpha: shipped RGB",
+    "ioa-marvel-street-flag-color: RGBA with unused alpha: shipped RGB",
+    "ioa-marvel-street-round-color: RGBA with unused alpha: shipped RGB",
+    "ioa-marvel-street-goods-color: RGBA with unused alpha: shipped RGB",
+    "ioa-marvel-street-plaque-color: RGBA with unused alpha: shipped RGB",
+    "ioa-marvel-street-letters-comics-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T17:27:27.205Z",
+   "bakeS": {
+    "load": 1.2,
+    "write": 3.4
+   }
+  },
+  "poe-confisco": {
+   "land": "ioa-poe",
+   "label": "Port of Entry, Confisco Grille, Backwater Bar and Croissant Moon",
+   "dir": "ioa-poe/poe-confisco/",
+   "bounds": {
+    "min": [
+     -31.43342399597168,
+     1.2699999809265137,
+     597.4171142578125
+    ],
+    "max": [
+     17.716999053955078,
+     19.030000686645508,
+     642.2483520507812
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 27902,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-poe-confisco-stripes-color.ktx2",
+     "ioa-poe-confisco-tile-color.ktx2",
+     "ioa-poe-confisco-lattice-color.ktx2",
+     "ioa-poe-cm-disc-color.ktx2",
+     "ioa-poe-cm-blade-color.ktx2",
+     "ioa-poe-confisco-zigzag-color.ktx2",
+     "ioa-poe-bw-sign-color.ktx2",
+     "ioa-poe-confisco-sign-color.ktx2",
+     "ioa-poe-confisco-menu-color.ktx2",
+     "collision.bvhz",
+     "ioa-poe-confisco-stripes-color.top.ktx2",
+     "ioa-poe-confisco-tile-color.top.ktx2",
+     "ioa-poe-confisco-lattice-color.top.ktx2",
+     "ioa-poe-cm-disc-color.top.ktx2",
+     "ioa-poe-cm-blade-color.top.ktx2",
+     "ioa-poe-confisco-zigzag-color.top.ktx2",
+     "ioa-poe-bw-sign-color.top.ktx2",
+     "ioa-poe-confisco-sign-color.top.ktx2",
+     "ioa-poe-confisco-menu-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-poe-confisco-stripes-color.ktx2",
+     "ioa-poe-confisco-tile-color.ktx2",
+     "ioa-poe-confisco-lattice-color.ktx2",
+     "ioa-poe-cm-disc-color.ktx2",
+     "ioa-poe-cm-blade-color.ktx2",
+     "ioa-poe-confisco-zigzag-color.ktx2",
+     "ioa-poe-bw-sign-color.ktx2",
+     "ioa-poe-confisco-sign-color.ktx2",
+     "ioa-poe-confisco-menu-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 300003,
+    "phone": 241221,
+    "textures": 130999,
+    "geometry": 103084,
+    "collision": 9512
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 874416,
+     "geometry": 743496
+    },
+    "phone": {
+     "textures": 219056,
+     "geometry": 743496,
+     "astc4": 219056,
+     "etc2": 147816
+    }
+   },
+   "codeMs": {
+    "load": 544,
+    "settle": 37
+   },
+   "hash": "9da963ca45cb9429",
+   "sources": [
+    "src/data/ioa-poe-confisco-plan.json",
+    "src/world/golf-course.ts",
+    "src/world/golf-floor.ts",
+    "src/world/golf-kit.ts",
+    "src/world/ioa-poe-confisco-mats.ts",
+    "src/world/ioa-poe-confisco.ts",
+    "src/world/ioa-poe-surface.ts"
+   ],
+   "offenders": [
+    "ioa-poe-confisco-stripes-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-confisco-tile-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-confisco-lattice-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-cm-blade-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-confisco-zigzag-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-bw-sign-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-confisco-menu-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T13:36:17.349Z",
+   "bakeS": {
+    "load": 0.9,
+    "write": 1.1
+   }
+  },
+  "poe-defotos": {
+   "land": "ioa-poe",
+   "label": "Port of Entry, De Fotos block (tower, porch, brick arch, the photo shop)",
+   "dir": "ioa-poe/poe-defotos/",
+   "bounds": {
+    "min": [
+     73.93000030517578,
+     1.409999966621399,
+     593.3367309570312
+    ],
+    "max": [
+     88.78547668457031,
+     16.378000259399414,
+     616.0672607421875
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 35489,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-poe-defotos-banner-color.ktx2",
+     "ioa-poe-defotos-shop-color.ktx2",
+     "ioa-poe-defotos-frame-color.ktx2",
+     "ioa-poe-defotos-leaf-color.ktx2",
+     "ioa-poe-defotos-board-color.ktx2",
+     "ioa-poe-defotos-disc-color.ktx2",
+     "ioa-poe-defotos-medallion-color.ktx2",
+     "collision.bvhz",
+     "ioa-poe-defotos-banner-color.top.ktx2",
+     "ioa-poe-defotos-shop-color.top.ktx2",
+     "ioa-poe-defotos-frame-color.top.ktx2",
+     "ioa-poe-defotos-leaf-color.top.ktx2",
+     "ioa-poe-defotos-board-color.top.ktx2",
+     "ioa-poe-defotos-disc-color.top.ktx2",
+     "ioa-poe-defotos-medallion-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-poe-defotos-banner-color.ktx2",
+     "ioa-poe-defotos-shop-color.ktx2",
+     "ioa-poe-defotos-frame-color.ktx2",
+     "ioa-poe-defotos-leaf-color.ktx2",
+     "ioa-poe-defotos-board-color.ktx2",
+     "ioa-poe-defotos-disc-color.ktx2",
+     "ioa-poe-defotos-medallion-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 898001,
+    "phone": 791481,
+    "textures": 204210,
+    "geometry": 655880,
+    "collision": 4918
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 1917280,
+     "geometry": 1927048
+    },
+    "phone": {
+     "textures": 480864,
+     "geometry": 1927048,
+     "astc4": 480864,
+     "etc2": 412520
+    }
+   },
+   "codeMs": {
+    "load": 758,
+    "settle": 57
+   },
+   "hash": "aca75381c3c8c83b",
+   "sources": [
+    "src/data/ioa-poe-defotos-plan.json",
+    "src/world/golf-course.ts",
+    "src/world/golf-floor.ts",
+    "src/world/golf-kit.ts",
+    "src/world/ioa-poe-defotos-mats.ts",
+    "src/world/ioa-poe-defotos.ts",
+    "src/world/ioa-poe-surface.ts"
+   ],
+   "offenders": [
+    "ioa-poe-defotos-banner-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-defotos-shop-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-defotos-leaf-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-defotos-disc-color: over the standard: 731 px/m against 256 (above 15 ft); shipped at 256"
+   ],
+   "bakedAt": "2026-12-09T13:49:29.129Z",
+   "bakeS": {
+    "load": 1.3,
+    "write": 2.8
+   }
+  },
+  "poe-dock": {
+   "land": "ioa-poe",
+   "label": "Port of Entry lagoon dock, mast and the moored boat",
+   "dir": "ioa-poe/poe-dock/",
+   "bounds": {
+    "min": [
+     -76.5999984741211,
+     -2.6610000133514404,
+     620.2211303710938
+    ],
+    "max": [
+     -53.9630012512207,
+     12.5,
+     645.4860229492188
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 11528,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 50901,
+    "phone": 50901,
+    "textures": 0,
+    "geometry": 43467,
+    "collision": 1422
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 0,
+     "geometry": 300756
+    },
+    "phone": {
+     "textures": 0,
+     "geometry": 300756,
+     "astc4": 0,
+     "etc2": 0
+    }
+   },
+   "codeMs": {
+    "load": 222,
+    "settle": 15
+   },
+   "hash": "51a349c32216af51",
+   "sources": [
+    "src/data/ioa-poe-dock-plan.json",
+    "src/world/ioa-poe-dock-mats.ts",
+    "src/world/ioa-poe-dock.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-09T13:36:19.955Z",
+   "bakeS": {
+    "load": 0.5,
+    "write": 0.1
+   }
+  },
+  "poe-entrance": {
+   "land": "ioa-poe",
+   "label": "IOA entrance buildings (ticket windows, Guest Services, Trading Company and clock tower, Rentals, kiosks, signs)",
+   "dir": "ioa-poe/poe-entrance/",
+   "bounds": {
+    "min": [
+     30.93000030517578,
+     1.1799033880233765,
+     562.0643920898438
+    ],
+    "max": [
+     148.61572265625,
+     22.35248374938965,
+     669.8200073242188
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 28546,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-entrance-sign-01-color.ktx2",
+     "ioa-entrance-sign-05-color.ktx2",
+     "ioa-entrance-sign-09-color.ktx2",
+     "ioa-entrance-sign-10-color.ktx2",
+     "ioa-entrance-sign-11-color.ktx2",
+     "ioa-entrance-sign-12-color.ktx2",
+     "ioa-entrance-sign-17-color.ktx2",
+     "ioa-entrance-sign-18-color.ktx2",
+     "ioa-entrance-sign-19-color.ktx2",
+     "ioa-entrance-sign-20-color.ktx2",
+     "ioa-entrance-sign-25-color.ktx2",
+     "ioa-entrance-sign-26-color.ktx2",
+     "ioa-entrance-sign-27-color.ktx2",
+     "ioa-entrance-sign-28-color.ktx2",
+     "ioa-entrance-sign-29-color.ktx2",
+     "ioa-entrance-sign-30-color.ktx2",
+     "ioa-entrance-sign-32-color.ktx2",
+     "ioa-entrance-sign-33-color.ktx2",
+     "ioa-entrance-sign-34-color.ktx2",
+     "ioa-entrance-sign-35-color.ktx2",
+     "collision.bvhz",
+     "ioa-entrance-sign-01-color.top.ktx2",
+     "ioa-entrance-sign-05-color.top.ktx2",
+     "ioa-entrance-sign-09-color.top.ktx2",
+     "ioa-entrance-sign-10-color.top.ktx2",
+     "ioa-entrance-sign-11-color.top.ktx2",
+     "ioa-entrance-sign-12-color.top.ktx2",
+     "ioa-entrance-sign-17-color.top.ktx2",
+     "ioa-entrance-sign-18-color.top.ktx2",
+     "ioa-entrance-sign-19-color.top.ktx2",
+     "ioa-entrance-sign-20-color.top.ktx2",
+     "ioa-entrance-sign-25-color.top.ktx2",
+     "ioa-entrance-sign-26-color.top.ktx2",
+     "ioa-entrance-sign-27-color.top.ktx2",
+     "ioa-entrance-sign-28-color.top.ktx2",
+     "ioa-entrance-sign-29-color.top.ktx2",
+     "ioa-entrance-sign-30-color.top.ktx2",
+     "ioa-entrance-sign-32-color.top.ktx2",
+     "ioa-entrance-sign-33-color.top.ktx2",
+     "ioa-entrance-sign-34-color.top.ktx2",
+     "ioa-entrance-sign-35-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-entrance-sign-01-color.ktx2",
+     "ioa-entrance-sign-05-color.ktx2",
+     "ioa-entrance-sign-09-color.ktx2",
+     "ioa-entrance-sign-10-color.ktx2",
+     "ioa-entrance-sign-11-color.ktx2",
+     "ioa-entrance-sign-12-color.ktx2",
+     "ioa-entrance-sign-17-color.ktx2",
+     "ioa-entrance-sign-18-color.ktx2",
+     "ioa-entrance-sign-19-color.ktx2",
+     "ioa-entrance-sign-20-color.ktx2",
+     "ioa-entrance-sign-25-color.ktx2",
+     "ioa-entrance-sign-26-color.ktx2",
+     "ioa-entrance-sign-27-color.ktx2",
+     "ioa-entrance-sign-28-color.ktx2",
+     "ioa-entrance-sign-29-color.ktx2",
+     "ioa-entrance-sign-30-color.ktx2",
+     "ioa-entrance-sign-32-color.ktx2",
+     "ioa-entrance-sign-33-color.ktx2",
+     "ioa-entrance-sign-34-color.ktx2",
+     "ioa-entrance-sign-35-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 870074,
+    "phone": 612270,
+    "textures": 552555,
+    "geometry": 192311,
+    "collision": 12134
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 3005952,
+     "geometry": 1839142
+    },
+    "phone": {
+     "textures": 754176,
+     "geometry": 1839142,
+     "astc4": 754176,
+     "etc2": 630496
+    }
+   },
+   "codeMs": {
+    "load": 733,
+    "settle": 67
+   },
+   "hash": "07cc231b96e21a3c",
+   "sources": [
+    "src/data/ioa-entrance-plan.json",
+    "src/world/golf-course.ts",
+    "src/world/golf-floor.ts",
+    "src/world/golf-kit.ts",
+    "src/world/ioa-entrance-bldg-mats.ts",
+    "src/world/ioa-entrance-bldg.ts",
+    "src/world/ioa-poe-surface.ts"
+   ],
+   "offenders": [
+    "ioa-entrance-sign-09-color: RGBA with unused alpha: shipped RGB",
+    "ioa-entrance-sign-10-color: RGBA with unused alpha: shipped RGB",
+    "ioa-entrance-sign-11-color: RGBA with unused alpha: shipped RGB",
+    "ioa-entrance-sign-12-color: RGBA with unused alpha: shipped RGB",
+    "ioa-entrance-sign-17-color: RGBA with unused alpha: shipped RGB",
+    "ioa-entrance-sign-18-color: RGBA with unused alpha: shipped RGB",
+    "ioa-entrance-sign-19-color: RGBA with unused alpha: shipped RGB",
+    "ioa-entrance-sign-20-color: RGBA with unused alpha: shipped RGB",
+    "ioa-entrance-sign-26-color: RGBA with unused alpha: shipped RGB",
+    "ioa-entrance-sign-27-color: RGBA with unused alpha: shipped RGB",
+    "ioa-entrance-sign-28-color: RGBA with unused alpha: shipped RGB",
+    "ioa-entrance-sign-29-color: RGBA with unused alpha: shipped RGB",
+    "ioa-entrance-sign-34-color: RGBA with unused alpha: shipped RGB",
+    "ioa-entrance-sign-35-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T05:02:17.928Z",
+   "bakeS": {
+    "load": 1.7,
+    "write": 3.1
+   }
+  },
+  "poe-exit": {
+   "land": "ioa-poe",
+   "label": "IOA exit passage flanks (Water Works, Port Provisions, the green kiosk)",
+   "dir": "ioa-poe/poe-exit/",
+   "bounds": {
+    "min": [
+     93.21109008789062,
+     0.8789464235305786,
+     659.6537475585938
+    ],
+    "max": [
+     156.75999450683594,
+     15,
+     685.722412109375
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 43108,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-exit-ww-sign-color.ktx2",
+     "ioa-exit-pp-disc-color.ktx2",
+     "ioa-exit-green-sign-color.ktx2",
+     "ioa-exit-pp-sign-color.ktx2",
+     "collision.bvhz",
+     "ioa-exit-ww-sign-color.top.ktx2",
+     "ioa-exit-pp-disc-color.top.ktx2",
+     "ioa-exit-green-sign-color.top.ktx2",
+     "ioa-exit-pp-sign-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-exit-ww-sign-color.ktx2",
+     "ioa-exit-pp-disc-color.ktx2",
+     "ioa-exit-green-sign-color.ktx2",
+     "ioa-exit-pp-sign-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 656388,
+    "phone": 630597,
+    "textures": 63136,
+    "geometry": 570974,
+    "collision": 4424
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 371648,
+     "geometry": 1616090
+    },
+    "phone": {
+     "textures": 93120,
+     "geometry": 1616090,
+     "astc4": 93120,
+     "etc2": 68432
+    }
+   },
+   "codeMs": {
+    "load": 630,
+    "settle": 42
+   },
+   "hash": "85d3dc53865c8f4c",
+   "sources": [
+    "src/data/ioa-exit-flanks-plan.json",
+    "src/world/golf-course.ts",
+    "src/world/golf-floor.ts",
+    "src/world/golf-kit.ts",
+    "src/world/ioa-exit-flanks-mats.ts",
+    "src/world/ioa-exit-flanks.ts",
+    "src/world/ioa-poe-pools.ts"
+   ],
+   "offenders": [
+    "ioa-exit-ww-sign-color: RGBA with unused alpha: shipped RGB",
+    "ioa-exit-pp-sign-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T13:49:25.041Z",
+   "bakeS": {
+    "load": 1.9,
+    "write": 1.1
+   }
+  },
+  "poe-gate": {
+   "land": "ioa-poe",
+   "label": "IOA turnstiles, sails, iron gate and exit gate",
+   "dir": "ioa-poe/poe-gate/",
+   "bounds": {
+    "min": [
+     103.65923309326172,
+     1.5077595710754395,
+     585.6199951171875
+    ],
+    "max": [
+     140.00436401367188,
+     8.530964851379395,
+     661.4730224609375
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 52690,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-exit-frieze-color.ktx2",
+     "ioa-exit-frieze-back-color.ktx2",
+     "ioa-gate-medallion-color.ktx2",
+     "ioa-gate-sign-color.ktx2",
+     "collision.bvhz",
+     "ioa-exit-frieze-color.top.ktx2",
+     "ioa-exit-frieze-back-color.top.ktx2",
+     "ioa-gate-medallion-color.top.ktx2",
+     "ioa-gate-sign-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-exit-frieze-color.ktx2",
+     "ioa-exit-frieze-back-color.ktx2",
+     "ioa-gate-medallion-color.ktx2",
+     "ioa-gate-sign-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 499933,
+    "phone": 383271,
+    "textures": 191422,
+    "geometry": 276624,
+    "collision": 14110
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 866176,
+     "geometry": 1963024
+    },
+    "phone": {
+     "textures": 219008,
+     "geometry": 1963024,
+     "astc4": 219008,
+     "etc2": 131400
+    }
+   },
+   "codeMs": {
+    "load": 920,
+    "settle": 42
+   },
+   "hash": "161595672952af4f",
+   "sources": [
+    "src/data/ioa-gate-plan.json",
+    "src/world/golf-course.ts",
+    "src/world/golf-floor.ts",
+    "src/world/golf-kit.ts",
+    "src/world/ioa-gate-mats.ts",
+    "src/world/ioa-gate.ts",
+    "src/world/ioa-poe-pools.ts"
+   ],
+   "offenders": [
+    "ioa-exit-frieze-color: RGBA with unused alpha: shipped RGB",
+    "ioa-exit-frieze-back-color: RGBA with unused alpha: shipped RGB",
+    "ioa-gate-sign-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T14:53:58.910Z",
+   "bakeS": {
+    "load": 2.1,
+    "write": 2.2
+   }
+  },
+  "poe-north": {
+   "land": "ioa-poe",
+   "label": "Port of Entry, north side (Christmas shop, fudge, fabrics, music shop, turret, windmill, crowns)",
+   "dir": "ioa-poe/poe-north/",
+   "bounds": {
+    "min": [
+     17.264888763427734,
+     1.4500000476837158,
+     593.7366943359375
+    ],
+    "max": [
+     74.11000061035156,
+     18.549999237060547,
+     628.2753295898438
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 29762,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-poe-north-interior-xmas-color.ktx2",
+     "ioa-poe-north-xmas-sign-color.ktx2",
+     "ioa-poe-north-plaque-color.ktx2",
+     "ioa-poe-north-blade-lucky-monkey-color.ktx2",
+     "ioa-poe-north-blade-jewelry-color.ktx2",
+     "ioa-poe-north-interior-shop-color.ktx2",
+     "ioa-poe-north-island-sign-color.ktx2",
+     "ioa-poe-north-interior-fabric-color.ktx2",
+     "ioa-poe-north-fabrics-color.ktx2",
+     "ioa-poe-north-music-color.ktx2",
+     "ioa-poe-north-brick-color.ktx2",
+     "ioa-poe-north-poster-color.ktx2",
+     "ioa-poe-north-fudge-color.ktx2",
+     "ioa-poe-north-pier2-color.ktx2",
+     "collision.bvhz",
+     "ioa-poe-north-interior-xmas-color.top.ktx2",
+     "ioa-poe-north-xmas-sign-color.top.ktx2",
+     "ioa-poe-north-plaque-color.top.ktx2",
+     "ioa-poe-north-blade-lucky-monkey-color.top.ktx2",
+     "ioa-poe-north-blade-jewelry-color.top.ktx2",
+     "ioa-poe-north-interior-shop-color.top.ktx2",
+     "ioa-poe-north-island-sign-color.top.ktx2",
+     "ioa-poe-north-interior-fabric-color.top.ktx2",
+     "ioa-poe-north-fabrics-color.top.ktx2",
+     "ioa-poe-north-music-color.top.ktx2",
+     "ioa-poe-north-brick-color.top.ktx2",
+     "ioa-poe-north-poster-color.top.ktx2",
+     "ioa-poe-north-fudge-color.top.ktx2",
+     "ioa-poe-north-pier2-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-poe-north-interior-xmas-color.ktx2",
+     "ioa-poe-north-xmas-sign-color.ktx2",
+     "ioa-poe-north-plaque-color.ktx2",
+     "ioa-poe-north-blade-lucky-monkey-color.ktx2",
+     "ioa-poe-north-blade-jewelry-color.ktx2",
+     "ioa-poe-north-interior-shop-color.ktx2",
+     "ioa-poe-north-island-sign-color.ktx2",
+     "ioa-poe-north-interior-fabric-color.ktx2",
+     "ioa-poe-north-fabrics-color.ktx2",
+     "ioa-poe-north-music-color.ktx2",
+     "ioa-poe-north-brick-color.ktx2",
+     "ioa-poe-north-poster-color.ktx2",
+     "ioa-poe-north-fudge-color.ktx2",
+     "ioa-poe-north-pier2-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 615261,
+    "phone": 464835,
+    "textures": 317327,
+    "geometry": 234488,
+    "collision": 7767
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 1727056,
+     "geometry": 1160044
+    },
+    "phone": {
+     "textures": 432720,
+     "geometry": 1160044,
+     "astc4": 432720,
+     "etc2": 250648
+    }
+   },
+   "codeMs": {
+    "load": 829,
+    "settle": 69
+   },
+   "hash": "bf8b970a17ceb6f5",
+   "sources": [
+    "src/data/ioa-poe-north-plan.json",
+    "src/world/golf-course.ts",
+    "src/world/golf-floor.ts",
+    "src/world/golf-kit.ts",
+    "src/world/ioa-poe-north.ts",
+    "src/world/ioa-poe-street-mats.ts",
+    "src/world/ioa-poe-surface.ts"
+   ],
+   "offenders": [
+    "ioa-poe-north-interior-xmas-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-north-xmas-sign-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-north-plaque-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-north-blade-lucky-monkey-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-north-blade-jewelry-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-north-interior-shop-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-north-interior-fabric-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-north-fabrics-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-north-music-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-north-poster-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-north-fudge-color: RGBA with unused alpha: shipped RGB",
+    "ioa-poe-north-pier2-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T05:36:58.049Z",
+   "bakeS": {
+    "load": 1.9,
+    "write": 2.7
+   }
+  },
+  "poe-south": {
+   "land": "ioa-poe",
+   "label": "Port of Entry, south side (Trading Company store, arcades, medallion, banners, disc)",
+   "dir": "ioa-poe/poe-south/",
+   "bounds": {
+    "min": [
+     17.748767852783203,
+     1.340000033378601,
+     627.7050170898438
+    ],
+    "max": [
+     68.87000274658203,
+     18.139999389648438,
+     660.07958984375
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 36682,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-poe-south-store-board-color.ktx2",
+     "ioa-poe-south-banner-color.ktx2",
+     "ioa-poe-south-disc-color.ktx2",
+     "ioa-poe-south-medallion-color.ktx2",
+     "collision.bvhz",
+     "ioa-poe-south-store-board-color.top.ktx2",
+     "ioa-poe-south-banner-color.top.ktx2",
+     "ioa-poe-south-disc-color.top.ktx2",
+     "ioa-poe-south-medallion-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-poe-south-store-board-color.ktx2",
+     "ioa-poe-south-banner-color.ktx2",
+     "ioa-poe-south-disc-color.ktx2",
+     "ioa-poe-south-medallion-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 375558,
+    "phone": 296531,
+    "textures": 186927,
+    "geometry": 145434,
+    "collision": 8113
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 1223616,
+     "geometry": 1017522
+    },
+    "phone": {
+     "textures": 306112,
+     "geometry": 1017522,
+     "astc4": 306112,
+     "etc2": 284216
+    }
+   },
+   "codeMs": {
+    "load": 657,
+    "settle": 51
+   },
+   "hash": "dda3587ed259a378",
+   "sources": [
+    "src/data/ioa-poe-south-plan.json",
+    "src/world/golf-course.ts",
+    "src/world/golf-floor.ts",
+    "src/world/golf-kit.ts",
+    "src/world/ioa-poe-south.ts",
+    "src/world/ioa-poe-street-mats.ts",
+    "src/world/ioa-poe-surface.ts"
+   ],
+   "offenders": [
+    "ioa-poe-south-store-board-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T05:37:01.431Z",
+   "bakeS": {
+    "load": 1.2,
+    "write": 2.2
+   }
+  },
+  "poe-starbucks": {
+   "land": "ioa-poe",
+   "label": "Port of Entry, west plaza street face and Starbucks",
+   "dir": "ioa-poe/poe-starbucks/",
+   "bounds": {
+    "min": [
+     -19.334171295166016,
+     1.5299999713897705,
+     653.0552368164062
+    ],
+    "max": [
+     33.3754997253418,
+     14.699999809265137,
+     677.7724609375
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 13196,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-poe-starbucks-sign-color.ktx2",
+     "collision.bvhz",
+     "ioa-poe-starbucks-sign-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-poe-starbucks-sign-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 123359,
+    "phone": 112714,
+    "textures": 22408,
+    "geometry": 64598,
+    "collision": 4479
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 87408,
+     "geometry": 462650
+    },
+    "phone": {
+     "textures": 21872,
+     "geometry": 462650,
+     "astc4": 21872,
+     "etc2": 21872
+    }
+   },
+   "codeMs": {
+    "load": 411,
+    "settle": 22
+   },
+   "hash": "97faabaadcc5c2df",
+   "sources": [
+    "src/data/ioa-poe-starbucks-plan.json",
+    "src/world/golf-course.ts",
+    "src/world/golf-floor.ts",
+    "src/world/golf-kit.ts",
+    "src/world/ioa-poe-starbucks-mats.ts",
+    "src/world/ioa-poe-starbucks.ts",
+    "src/world/ioa-poe-surface.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-09T13:36:18.583Z",
+   "bakeS": {
+    "load": 0.7,
+    "write": 0.5
+   }
+  },
+  "poe-windmill": {
+   "land": "ioa-poe",
+   "label": "Port of Entry windmill rig (shells, poles, rigging, basin; the sails and water stay code)",
+   "dir": "ioa-poe/poe-windmill/",
+   "bounds": {
+    "min": [
+     41.9739990234375,
+     1.6319999694824219,
+     607.7060546875
+    ],
+    "max": [
+     50.18299865722656,
+     16.212963104248047,
+     623.2960205078125
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 20682,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 110512,
+    "phone": 110512,
+    "textures": 0,
+    "geometry": 97856,
+    "collision": 6090
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 0,
+     "geometry": 394596
+    },
+    "phone": {
+     "textures": 0,
+     "geometry": 394596,
+     "astc4": 0,
+     "etc2": 0
+    }
+   },
+   "codeMs": {
+    "load": 526,
+    "settle": 25
+   },
+   "hash": "f85f7891f3d72ff2",
+   "sources": [
+    "src/data/citywalk-cascade.json",
+    "src/data/ioa-poe-windmill-plan.json",
+    "src/world/fountain-water.ts",
+    "src/world/globe-motion.ts",
+    "src/world/ioa-poe-windmill-mats.ts",
+    "src/world/ioa-poe-windmill.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-09T13:49:34.157Z",
+   "bakeS": {
+    "load": 1,
+    "write": 0.2
+   }
+  },
+  "skull-court": {
+   "land": "ioa-skull",
+   "label": "Skull Island queue court",
+   "dir": "ioa-skull/skull-court/",
+   "bounds": {
+    "min": [
+     -373.4186706542969,
+     4.156548500061035,
+     911.0068359375
+    ],
+    "max": [
+     -355.93621826171875,
+     8.113354682922363,
+     927.8230590820312
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 123244,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 404981,
+    "phone": 404981,
+    "textures": 0,
+    "geometry": 394515,
+    "collision": 6256
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 0,
+     "geometry": 2104716
+    },
+    "phone": {
+     "textures": 0,
+     "geometry": 2104716,
+     "astc4": 0,
+     "etc2": 0
+    }
+   },
+   "codeMs": {
+    "load": 263,
+    "settle": 141
+   },
+   "hash": "641b181139a89607",
+   "sources": [
+    "src/data/ioa-skull-court-plan.json",
+    "src/data/ioa-skull-rock-plan.json",
+    "src/world/ioa-skull-court.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-09T03:42:21.426Z",
+   "bakeS": {
+    "load": 2.2,
+    "write": 1
+   }
+  },
+  "skull-ground": {
+   "land": "ioa-skull",
+   "label": "Skull Island walk ground: the dry-stone walls along the walk and the walk's marks decal (joints, cracks, stains, covers) (9.10e-c)",
+   "dir": "ioa-skull/skull-ground/",
+   "bounds": {
+    "min": [
+     -441.5,
+     1.7340326309204102,
+     850.5
+    ],
+    "max": [
+     -325.5,
+     5.618374824523926,
+     936.5
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 193512,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-skull-walk-marks-color.ktx2",
+     "ioa-skull-walk-marks-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-skull-walk-marks-color.ktx2"
+    ]
+   },
+   "bytes": {
+    "desktop": 2618576,
+    "phone": 2289584,
+    "textures": 512455,
+    "geometry": 2102964,
+    "collision": 0
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 3405744,
+     "geometry": 6425389
+    },
+    "phone": {
+     "textures": 851888,
+     "geometry": 6425389,
+     "astc4": 851888,
+     "etc2": 851888
+    }
+   },
+   "codeMs": {
+    "load": 646,
+    "settle": 615
+   },
+   "draws": 5,
+   "hash": "decd0fcb621067be",
+   "sources": [
+    "public/assets/patches/ioa-skull/skull-ground.json",
+    "src/world/ioa-skull-ground.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-10T20:02:42.043Z",
+   "bakeS": {
+    "load": 4.8,
+    "write": 8.3
+   }
+  },
+  "skull-queue": {
+   "land": "ioa-skull",
+   "label": "Skull Island queue to the station door",
+   "dir": "ioa-skull/skull-queue/",
+   "bounds": {
+    "min": [
+     -389.316650390625,
+     4.3090009689331055,
+     913.6348876953125
+    ],
+    "max": [
+     -355.9679870605469,
+     9.433077812194824,
+     936.3980102539062
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 380690,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 1506265,
+    "phone": 1506265,
+    "textures": 0,
+    "geometry": 1468515,
+    "collision": 19693
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 0,
+     "geometry": 7912458
+    },
+    "phone": {
+     "textures": 0,
+     "geometry": 7912458,
+     "astc4": 0,
+     "etc2": 0
+    }
+   },
+   "codeMs": {
+    "load": 1127,
+    "settle": 181
+   },
+   "hash": "9a68f29633a376d6",
+   "sources": [
+    "src/data/ioa-skull-queue-plan.json",
+    "src/world/ioa-skull-craggy.ts",
+    "src/world/ioa-skull-ground.ts",
+    "src/world/ioa-skull-queue-art.ts",
+    "src/world/ioa-skull-queue-mats.ts",
+    "src/world/ioa-skull-queue.ts",
+    "src/world/ioa-skull-signs-skull.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-09T05:04:43.990Z",
+   "bakeS": {
+    "load": 5.8,
+    "write": 3.8
+   }
+  },
+  "skull-ridepath": {
+   "land": "ioa-skull",
+   "label": "Skull Island trucks' loop: road, beds, spires, walls, poles and nets, fire bowls, the tunnel mouth (9.10e-b)",
+   "dir": "ioa-skull/skull-ridepath/",
+   "bounds": {
+    "min": [
+     -373.6300048828125,
+     -0.5,
+     -1
+    ],
+    "max": [
+     1,
+     13.800010681152344,
+     951.0700073242188
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 300529,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 3144147,
+    "phone": 3144147,
+    "textures": 0,
+    "geometry": 2494447,
+    "collision": 442848
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 0,
+     "geometry": 6049627
+    },
+    "phone": {
+     "textures": 0,
+     "geometry": 6049627,
+     "astc4": 0,
+     "etc2": 0
+    }
+   },
+   "codeMs": {
+    "load": 997,
+    "settle": 135
+   },
+   "draws": 18,
+   "hash": "a59b1155bd71ec6d",
+   "sources": [
+    "src/data/ioa-skull-ridepath-plan.json",
+    "src/world/ioa-skull-craggy.ts",
+    "src/world/ioa-skull-ground.ts",
+    "src/world/ioa-skull-ridepath-mats.ts",
+    "src/world/ioa-skull-ridepath.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-10T20:10:43.198Z",
+   "bakeS": {
+    "load": 4.5,
+    "write": 2.5
+   }
+  },
+  "skull-rock": {
+   "land": "ioa-skull",
+   "label": "Skull Island rockwork and the sculpted skull face",
+   "dir": "ioa-skull/skull-rock/",
+   "bounds": {
+    "min": [
+     -394.66619873046875,
+     3.0719549655914307,
+     901.503173828125
+    ],
+    "max": [
+     -322.0235290527344,
+     13.557291984558105,
+     929.93798828125
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 415564,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 2539321,
+    "phone": 2539321,
+    "textures": 0,
+    "geometry": 2333758,
+    "collision": 182812
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 0,
+     "geometry": 8750194
+    },
+    "phone": {
+     "textures": 0,
+     "geometry": 8750194,
+     "astc4": 0,
+     "etc2": 0
+    }
+   },
+   "codeMs": {
+    "load": 20065,
+    "settle": 274
+   },
+   "hash": "9e3818c3bacd4d30",
+   "sources": [
+    "src/data/ioa-skull-rock-plan.json",
+    "src/world/far-shadow.ts",
+    "src/world/ioa-skull-craggy.ts",
+    "src/world/ioa-skull-face-geom.ts",
+    "src/world/ioa-skull-face-mats.ts",
+    "src/world/ioa-skull-face.ts",
+    "src/world/ioa-skull-rock-mats.ts",
+    "src/world/ioa-skull-rock.ts",
+    "src/world/shared-csm.ts",
+    "src/world/sky.ts",
+    "src/world/sun.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-10T10:07:47.170Z",
+   "bakeS": {
+    "load": 24.3,
+    "write": 3.2
+   }
+  },
+  "skull-show": {
+   "land": "ioa-skull",
+   "label": "Skull Island show building r17295434 (halls, parapets, rooftop units, the painted mountain wall) (9.10e-c)",
+   "dir": "ioa-skull/skull-show/",
+   "bounds": {
+    "min": [
+     -438.08099365234375,
+     3.2139999866485596,
+     923.0989990234375
+    ],
+    "max": [
+     -324.4219970703125,
+     26.236000061035156,
+     1001.1010131835938
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 1366,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 33026,
+    "phone": 33026,
+    "textures": 0,
+    "geometry": 11982,
+    "collision": 17614
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 0,
+     "geometry": 104892
+    },
+    "phone": {
+     "textures": 0,
+     "geometry": 104892,
+     "astc4": 0,
+     "etc2": 0
+    }
+   },
+   "codeMs": {
+    "load": 155,
+    "settle": 6
+   },
+   "hash": "c1681bb23231a067",
+   "sources": [
+    "src/data/ioa-skull-show-plan.json",
+    "src/world/ioa-skull-show-mats.ts",
+    "src/world/ioa-skull-show.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-09T23:38:59.798Z",
+   "bakeS": {
+    "load": 1.3,
+    "write": 0.2
+   }
+  },
+  "skull-signs": {
+   "land": "ioa-skull",
+   "label": "Skull Island signs: the sign rock's name, the queue's boards, the temple's carvings",
+   "dir": "ioa-skull/skull-signs/",
+   "bounds": {
+    "min": [
+     -379.666748046875,
+     4.004729270935059,
+     904.2879028320312
+    ],
+    "max": [
+     -335.09771728515625,
+     25.059999465942383,
+     944.3295288085938
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 25340,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-skull-signs-board-wait-color.ktx2",
+     "ioa-skull-signs-board-wait-bump.ktx2",
+     "ioa-skull-signs-board-warning-color.ktx2",
+     "ioa-skull-signs-board-warning2-color.ktx2",
+     "ioa-skull-signs-board-entrance-color.ktx2",
+     "ioa-skull-signs-board-entrance-bump.ktx2",
+     "ioa-skull-signs-board-express-color.ktx2",
+     "ioa-skull-signs-board-express-bump.ktx2",
+     "collision.bvhz",
+     "ioa-skull-signs-board-wait-color.top.ktx2",
+     "ioa-skull-signs-board-wait-bump.top.ktx2",
+     "ioa-skull-signs-board-warning-color.top.ktx2",
+     "ioa-skull-signs-board-warning2-color.top.ktx2",
+     "ioa-skull-signs-board-entrance-color.top.ktx2",
+     "ioa-skull-signs-board-entrance-bump.top.ktx2",
+     "ioa-skull-signs-board-express-color.top.ktx2",
+     "ioa-skull-signs-board-express-bump.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-skull-signs-board-wait-color.ktx2",
+     "ioa-skull-signs-board-wait-bump.ktx2",
+     "ioa-skull-signs-board-warning-color.ktx2",
+     "ioa-skull-signs-board-warning2-color.ktx2",
+     "ioa-skull-signs-board-entrance-color.ktx2",
+     "ioa-skull-signs-board-entrance-bump.ktx2",
+     "ioa-skull-signs-board-express-color.ktx2",
+     "ioa-skull-signs-board-express-bump.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 846985,
+    "phone": 507482,
+    "textures": 591717,
+    "geometry": 203712,
+    "collision": 363
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 2910272,
+     "geometry": 1028361
+    },
+    "phone": {
+     "textures": 731200,
+     "geometry": 1028361,
+     "astc4": 731200,
+     "etc2": 365600
+    }
+   },
+   "codeMs": {
+    "load": 6988,
+    "settle": 649
+   },
+   "hash": "8a70d45b135604ef",
+   "sources": [
+    "assets-src/landmarks/skull-temple-plan.json",
+    "src/data/ioa-skull-court-plan.json",
+    "src/data/ioa-skull-queue-plan.json",
+    "src/data/ioa-skull-rock-plan.json",
+    "src/world/far-shadow.ts",
+    "src/world/ioa-skull-court.ts",
+    "src/world/ioa-skull-craggy.ts",
+    "src/world/ioa-skull-face-geom.ts",
+    "src/world/ioa-skull-face-mats.ts",
+    "src/world/ioa-skull-face.ts",
+    "src/world/ioa-skull-letters-85eni.ts",
+    "src/world/ioa-skull-rock-mats.ts",
+    "src/world/ioa-skull-rock.ts",
+    "src/world/ioa-skull-signs-mats.ts",
+    "src/world/ioa-skull-signs-skull.ts",
+    "src/world/ioa-skull-signs.ts",
+    "src/world/kit-collide.ts",
+    "src/world/shared-csm.ts",
+    "src/world/skull-temple.ts",
+    "src/world/sky.ts",
+    "src/world/sun.ts",
+    "tools/assets/skull-temple.mjs"
+   ],
+   "offenders": [
+    "ioa-skull-signs-board-wait-color: RGBA with unused alpha: shipped RGB",
+    "ioa-skull-signs-board-wait-bump: RGBA with unused alpha: shipped RGB",
+    "ioa-skull-signs-board-wait-bump: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "ioa-skull-signs-board-warning-color: RGBA with unused alpha: shipped RGB",
+    "ioa-skull-signs-board-warning2-color: RGBA with unused alpha: shipped RGB",
+    "ioa-skull-signs-board-entrance-color: RGBA with unused alpha: shipped RGB",
+    "ioa-skull-signs-board-entrance-bump: RGBA with unused alpha: shipped RGB",
+    "ioa-skull-signs-board-entrance-bump: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "ioa-skull-signs-board-express-color: RGBA with unused alpha: shipped RGB",
+    "ioa-skull-signs-board-express-bump: RGBA with unused alpha: shipped RGB",
+    "ioa-skull-signs-board-express-bump: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)"
+   ],
+   "bakedAt": "2026-12-10T10:07:31.789Z",
+   "bakeS": {
+    "load": 8.5,
+    "write": 3.6
+   }
+  },
+  "skull-trucks": {
+   "land": "ioa-skull",
+   "label": "Skull Island expedition trucks: the bodies', wheel's and lettering plate's templates; the clock stays code (9.10e-b)",
+   "dir": "ioa-skull/skull-trucks/",
+   "bounds": {
+    "min": [
+     -3.549999952316284,
+     -0.5207824110984802,
+     -1.4600000381469727
+    ],
+    "max": [
+     3.609999895095825,
+     3.569999933242798,
+     1.4600000381469727
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 17602,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "skull-trucks-lettering-color.ktx2",
+     "skull-trucks-lettering-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "skull-trucks-lettering-color.ktx2"
+    ]
+   },
+   "bytes": {
+    "desktop": 120622,
+    "phone": 115740,
+    "textures": 9288,
+    "geometry": 94302,
+    "collision": 0
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 43792,
+     "geometry": 930738
+    },
+    "phone": {
+     "textures": 11024,
+     "geometry": 930738,
+     "astc4": 11024,
+     "etc2": 5512
+    }
+   },
+   "codeMs": {
+    "load": 264,
+    "settle": 42
+   },
+   "hash": "9f0e9f40fcaaa0e0",
+   "sources": [
+    "src/data/ioa-skull-ridepath-plan.json",
+    "src/world/ioa-skull-trucks-path.ts",
+    "src/world/ioa-skull-trucks.ts"
+   ],
+   "offenders": [
+    "skull-trucks-lettering-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T20:06:22.658Z",
+   "bakeS": {
+    "load": 0.7,
+    "write": 0.5
+   }
+  },
+  "toon-barges": {
+   "land": "ioa-toon",
+   "label": "Popeye & Bluto's Bilge-Rat Barges (station, rockwork, chutes; the water stays code)",
+   "dir": "ioa-toon/toon-barges/",
+   "bounds": {
+    "min": [
+     -322.2900085449219,
+     -1.5199999809265137,
+     728.1126708984375
+    ],
+    "max": [
+     -164.01060485839844,
+     17.200000762939453,
+     836.4064331054688
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 149308,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-toon-barges-sign-bilge-rat-barges-color.ktx2",
+     "ioa-toon-barges-sign-popeye-bluto-color.ktx2",
+     "ioa-toon-barges-sign-blutos-garage-color.ktx2",
+     "ioa-toon-barges-sign-warning-color.ktx2",
+     "ioa-toon-barges-fence-net-color.ktx2",
+     "collision.bvhz",
+     "ioa-toon-barges-sign-bilge-rat-barges-color.top.ktx2",
+     "ioa-toon-barges-sign-popeye-bluto-color.top.ktx2",
+     "ioa-toon-barges-sign-blutos-garage-color.top.ktx2",
+     "ioa-toon-barges-sign-warning-color.top.ktx2",
+     "ioa-toon-barges-fence-net-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-toon-barges-sign-bilge-rat-barges-color.ktx2",
+     "ioa-toon-barges-sign-popeye-bluto-color.ktx2",
+     "ioa-toon-barges-sign-blutos-garage-color.ktx2",
+     "ioa-toon-barges-sign-warning-color.ktx2",
+     "ioa-toon-barges-fence-net-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 1702583,
+    "phone": 1564895,
+    "textures": 284555,
+    "geometry": 1027576,
+    "collision": 324355
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 1960528,
+     "geometry": 6741540
+    },
+    "phone": {
+     "textures": 490960,
+     "geometry": 6741540,
+     "astc4": 490960,
+     "etc2": 248224
+    }
+   },
+   "codeMs": {
+    "load": 1466,
+    "settle": 156
+   },
+   "hash": "b250031ade12a75b",
+   "sources": [
+    "src/data/ioa-toon-barges-plan.json",
+    "src/world/golf-course.ts",
+    "src/world/golf-floor.ts",
+    "src/world/golf-kit.ts",
+    "src/world/ioa-marvel-surface.ts",
+    "src/world/ioa-poe-surface.ts",
+    "src/world/ioa-toon-barges-mats.ts",
+    "src/world/ioa-toon-barges.ts",
+    "src/world/water-looks.ts"
+   ],
+   "offenders": [
+    "ioa-toon-barges-sign-bilge-rat-barges-color: RGBA with unused alpha: shipped RGB",
+    "ioa-toon-barges-sign-popeye-bluto-color: RGBA with unused alpha: shipped RGB",
+    "ioa-toon-barges-sign-blutos-garage-color: RGBA with unused alpha: shipped RGB",
+    "ioa-toon-barges-sign-warning-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-09T06:48:01.044Z",
+   "bakeS": {
+    "load": 4,
+    "write": 4.2
+   }
+  },
+  "toon-faces": {
+   "land": "ioa-toon",
+   "label": "Toon Lagoon east and north faces",
+   "dir": "ioa-toon/toon-faces/",
+   "bounds": {
+    "min": [
+     -232.92869567871094,
+     3.9917283058166504,
+     853.1094360351562
+    ],
+    "max": [
+     -205.59913635253906,
+     14.78499984741211,
+     892.0897216796875
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 23022,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "toon-faces-word-KRAZY-color.ktx2",
+     "toon-faces-word-edge-KRAZY-color.ktx2",
+     "toon-faces-word-KAT-color.ktx2",
+     "toon-faces-word-edge-KAT-color.ktx2",
+     "toon-faces-word-LITTLE-NEMO-color.ktx2",
+     "toon-faces-word-edge-LITTLE-NEMO-color.ktx2",
+     "toon-faces-word-BOOP-OOP-color.ktx2",
+     "toon-faces-word-edge-BOOP-OOP-color.ktx2",
+     "toon-faces-word-A-DOOP-color.ktx2",
+     "toon-faces-word-edge-A-DOOP-color.ktx2",
+     "toon-faces-snuffy-page-color.ktx2",
+     "toon-faces-word-SNUFFY-color.ktx2",
+     "toon-faces-word-edge-SNUFFY-color.ktx2",
+     "toon-faces-word-SMITH-color.ktx2",
+     "toon-faces-word-edge-SMITH-color.ktx2",
+     "toon-faces-toon-lagoon-color.ktx2",
+     "toon-faces-toon-lagoon-edge-color.ktx2",
+     "toon-faces-river-color.ktx2",
+     "toon-faces-word-HUSH-A-BOMB-color.ktx2",
+     "toon-faces-word-edge-HUSH-A-BOMB-color.ktx2",
+     "collision.bvhz",
+     "toon-faces-word-KRAZY-color.top.ktx2",
+     "toon-faces-word-edge-KRAZY-color.top.ktx2",
+     "toon-faces-word-KAT-color.top.ktx2",
+     "toon-faces-word-edge-KAT-color.top.ktx2",
+     "toon-faces-word-LITTLE-NEMO-color.top.ktx2",
+     "toon-faces-word-edge-LITTLE-NEMO-color.top.ktx2",
+     "toon-faces-word-BOOP-OOP-color.top.ktx2",
+     "toon-faces-word-edge-BOOP-OOP-color.top.ktx2",
+     "toon-faces-word-A-DOOP-color.top.ktx2",
+     "toon-faces-word-edge-A-DOOP-color.top.ktx2",
+     "toon-faces-snuffy-page-color.top.ktx2",
+     "toon-faces-word-SNUFFY-color.top.ktx2",
+     "toon-faces-word-edge-SNUFFY-color.top.ktx2",
+     "toon-faces-word-SMITH-color.top.ktx2",
+     "toon-faces-word-edge-SMITH-color.top.ktx2",
+     "toon-faces-toon-lagoon-color.top.ktx2",
+     "toon-faces-toon-lagoon-edge-color.top.ktx2",
+     "toon-faces-river-color.top.ktx2",
+     "toon-faces-word-HUSH-A-BOMB-color.top.ktx2",
+     "toon-faces-word-edge-HUSH-A-BOMB-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "toon-faces-word-KRAZY-color.ktx2",
+     "toon-faces-word-edge-KRAZY-color.ktx2",
+     "toon-faces-word-KAT-color.ktx2",
+     "toon-faces-word-edge-KAT-color.ktx2",
+     "toon-faces-word-LITTLE-NEMO-color.ktx2",
+     "toon-faces-word-edge-LITTLE-NEMO-color.ktx2",
+     "toon-faces-word-BOOP-OOP-color.ktx2",
+     "toon-faces-word-edge-BOOP-OOP-color.ktx2",
+     "toon-faces-word-A-DOOP-color.ktx2",
+     "toon-faces-word-edge-A-DOOP-color.ktx2",
+     "toon-faces-snuffy-page-color.ktx2",
+     "toon-faces-word-SNUFFY-color.ktx2",
+     "toon-faces-word-edge-SNUFFY-color.ktx2",
+     "toon-faces-word-SMITH-color.ktx2",
+     "toon-faces-word-edge-SMITH-color.ktx2",
+     "toon-faces-toon-lagoon-color.ktx2",
+     "toon-faces-toon-lagoon-edge-color.ktx2",
+     "toon-faces-river-color.ktx2",
+     "toon-faces-word-HUSH-A-BOMB-color.ktx2",
+     "toon-faces-word-edge-HUSH-A-BOMB-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 726822,
+    "phone": 452502,
+    "textures": 555779,
+    "geometry": 124097,
+    "collision": 6700
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 3128368,
+     "geometry": 1010025
+    },
+    "phone": {
+     "textures": 791856,
+     "geometry": 1010025,
+     "astc4": 791856,
+     "etc2": 689848
+    }
+   },
+   "codeMs": {
+    "load": 817,
+    "settle": 97
+   },
+   "hash": "9242f83be7362f8a",
+   "sources": [
+    "src/data/ioa-toon-blondie-faces-plan.json",
+    "src/world/ioa-toon-blondie-faces-mats.ts",
+    "src/world/ioa-toon-blondie-faces.ts"
+   ],
+   "offenders": [
+    "toon-faces-word-edge-KRAZY-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-faces-word-edge-KAT-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-faces-word-LITTLE-NEMO-color: over the standard: 827 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-faces-word-edge-LITTLE-NEMO-color: over the standard: 827 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-faces-word-edge-LITTLE-NEMO-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-faces-word-BOOP-OOP-color: over the standard: 487 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-faces-word-edge-BOOP-OOP-color: over the standard: 487 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-faces-word-edge-BOOP-OOP-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-faces-word-A-DOOP-color: over the standard: 488 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-faces-word-edge-A-DOOP-color: over the standard: 488 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-faces-word-edge-A-DOOP-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-faces-snuffy-page-color: RGBA with unused alpha: shipped RGB",
+    "toon-faces-word-SNUFFY-color: over the standard: 390 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-faces-word-edge-SNUFFY-color: over the standard: 390 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-faces-word-edge-SNUFFY-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-faces-word-SMITH-color: over the standard: 353 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-faces-word-edge-SMITH-color: over the standard: 353 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-faces-word-edge-SMITH-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-faces-toon-lagoon-edge-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-faces-river-color: RGBA with unused alpha: shipped RGB",
+    "toon-faces-word-edge-HUSH-A-BOMB-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)"
+   ],
+   "bakedAt": "2026-12-08T21:38:18.140Z",
+   "bakeS": {
+    "load": 2,
+    "write": 4.4
+   }
+  },
+  "toon-figures": {
+   "land": "ioa-toon",
+   "label": "Toon Lagoon figures, statue and gate signs",
+   "dir": "ioa-toon/toon-figures/",
+   "bounds": {
+    "min": [
+     -292.58740234375,
+     2.9095540046691895,
+     741.775146484375
+    ],
+    "max": [
+     -139.45965576171875,
+     20.100000381469727,
+     920.791748046875
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 140896,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-toon-figures-board-a-color.ktx2",
+     "ioa-toon-figures-board-b-color.ktx2",
+     "collision.bvhz",
+     "collision-1.bvhz",
+     "collision-2.bvhz",
+     "collision-3.bvhz",
+     "collision-4.bvhz",
+     "collision-5.bvhz",
+     "collision-6.bvhz",
+     "ioa-toon-figures-board-a-color.top.ktx2",
+     "ioa-toon-figures-board-b-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-toon-figures-board-a-color.ktx2",
+     "ioa-toon-figures-board-b-color.ktx2",
+     "collision.bvhz",
+     "collision-1.bvhz",
+     "collision-2.bvhz",
+     "collision-3.bvhz",
+     "collision-4.bvhz",
+     "collision-5.bvhz",
+     "collision-6.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 1761432,
+    "phone": 1190322,
+    "textures": 1203324,
+    "geometry": 477173,
+    "collision": 14934
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 5640352,
+     "geometry": 3087576
+    },
+    "phone": {
+     "textures": 1410208,
+     "geometry": 3087576,
+     "astc4": 1410208,
+     "etc2": 1410208
+    }
+   },
+   "codeMs": {
+    "load": 3191,
+    "settle": 519
+   },
+   "hash": "34cf967e282a74ee",
+   "sources": [
+    "src/data/ioa-toon-blondie-faces-plan.json",
+    "src/data/ioa-toon-meship-plan.json",
+    "src/data/ioa-toon-north-plan.json",
+    "src/data/ioa-toon-south-plan.json",
+    "src/data/ioa-toon-station-plan.json",
+    "src/data/ioa-toon-sweethaven-plan.json",
+    "src/data/ioa-toon-wossamotta-plan.json",
+    "src/world/ioa-marvel-heroes.ts",
+    "src/world/ioa-toon-blondie-faces-mats.ts",
+    "src/world/ioa-toon-blondie-faces.ts",
+    "src/world/ioa-toon-figures-art.ts",
+    "src/world/ioa-toon-figures-mats.ts",
+    "src/world/ioa-toon-figures.ts",
+    "src/world/ioa-toon-meship-mats.ts",
+    "src/world/ioa-toon-meship.ts",
+    "src/world/ioa-toon-north-mats.ts",
+    "src/world/ioa-toon-north.ts",
+    "src/world/ioa-toon-south-mats.ts",
+    "src/world/ioa-toon-south.ts",
+    "src/world/ioa-toon-station-mats.ts",
+    "src/world/ioa-toon-station.ts",
+    "src/world/ioa-toon-sweethaven-mats.ts",
+    "src/world/ioa-toon-sweethaven.ts",
+    "src/world/ioa-toon-wossamotta-mats.ts",
+    "src/world/ioa-toon-wossamotta.ts",
+    "src/world/water-looks.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-10T13:00:46.354Z",
+   "bakeS": {
+    "load": 6.1,
+    "write": 18
+   }
+  },
+  "toon-loop": {
+   "land": "ioa-toon",
+   "label": "Toon Lagoon: the barges' loop round Me Ship (the rock planters, the log boom, the floaters, the wrecked tug and its jet, the wet lines)",
+   "dir": "ioa-toon/toon-loop/",
+   "bounds": {
+    "min": [
+     -217.69381713867188,
+     -1.0700000524520874,
+     727.9668579101562
+    ],
+    "max": [
+     -179.49534606933594,
+     6.136175632476807,
+     761.3773803710938
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 29664,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz"
+    ]
+   },
+   "bytes": {
+    "desktop": 236356,
+    "phone": 236356,
+    "textures": 0,
+    "geometry": 228946,
+    "collision": 0
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 0,
+     "geometry": 1256314
+    },
+    "phone": {
+     "textures": 0,
+     "geometry": 1256314,
+     "astc4": 0,
+     "etc2": 0
+    }
+   },
+   "codeMs": {
+    "load": 264,
+    "settle": 27
+   },
+   "hash": "2ca24beca5e8535b",
+   "sources": [
+    "src/data/ioa-toon-loop-plan.json",
+    "src/data/ioa-toon-meship-plan.json",
+    "src/world/ioa-toon-loop-mats.ts",
+    "src/world/ioa-toon-loop.ts",
+    "src/world/ioa-toon-meship-mats.ts",
+    "src/world/ioa-toon-meship.ts",
+    "src/world/water-looks.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-10T12:57:42.119Z",
+   "bakeS": {
+    "load": 0.7,
+    "write": 0.2
+   }
+  },
+  "toon-meship": {
+   "land": "ioa-toon",
+   "label": "Toon Lagoon: Me Ship, The Olive (the hull, decks, deckhouse, wheelhouse, funnel, masts, slide, cannons, landing, sign and entrance) and the lagoon walk's rock masses",
+   "dir": "ioa-toon/toon-meship/",
+   "bounds": {
+    "min": [
+     -256.4356689453125,
+     -2.0199999809265137,
+     735.0106201171875
+    ],
+    "max": [
+     -194.39772033691406,
+     21.00345230102539,
+     766.1239013671875
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 56625,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "meship-letters-funnel-color.ktx2",
+     "meship-letters-sign-color.ktx2",
+     "meship-net-color.ktx2",
+     "collision.bvhz",
+     "meship-letters-funnel-color.top.ktx2",
+     "meship-letters-sign-color.top.ktx2",
+     "meship-net-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "meship-letters-funnel-color.ktx2",
+     "meship-letters-sign-color.ktx2",
+     "meship-net-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 553793,
+    "phone": 502836,
+    "textures": 110685,
+    "geometry": 274376,
+    "collision": 144557
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 1054160,
+     "geometry": 1655670
+    },
+    "phone": {
+     "textures": 263632,
+     "geometry": 1655670,
+     "astc4": 263632,
+     "etc2": 263632
+    }
+   },
+   "codeMs": {
+    "load": 536,
+    "settle": 188
+   },
+   "hash": "9e5a2f01b7a5f0a4",
+   "sources": [
+    "src/data/ioa-toon-meship-plan.json",
+    "src/world/ioa-toon-meship-mats.ts",
+    "src/world/ioa-toon-meship.ts",
+    "src/world/water-looks.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-10T14:15:14.117Z",
+   "bakeS": {
+    "load": 1.9,
+    "write": 2.3
+   }
+  },
+  "toon-north": {
+   "land": "ioa-toon",
+   "label": "Toon Lagoon north side (shop block, Gasoline Alley)",
+   "dir": "ioa-toon/toon-north/",
+   "bounds": {
+    "min": [
+     -262.5531921386719,
+     3.430000066757202,
+     828.1112670898438
+    ],
+    "max": [
+     -177.79501342773438,
+     16.20400047302246,
+     875.9838256835938
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 53904,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "toon-north-word-TUMBLEWEEDS-color.ktx2",
+     "toon-north-word-edge-TUMBLEWEEDS-color.ktx2",
+     "toon-north-news-sunday-color.ktx2",
+     "toon-north-word-HAGAR-color.ktx2",
+     "toon-north-word-edge-HAGAR-color.ktx2",
+     "toon-north-news-comics-color.ktx2",
+     "toon-north-word-CROCK-color.ktx2",
+     "toon-north-word-edge-CROCK-color.ktx2",
+     "toon-north-word-F-color.ktx2",
+     "toon-north-word-edge-F-color.ktx2",
+     "toon-north-word-L-color.ktx2",
+     "toon-north-word-edge-L-color.ktx2",
+     "toon-north-word-A-color.ktx2",
+     "toon-north-word-edge-A-color.ktx2",
+     "toon-north-word-S-color.ktx2",
+     "toon-north-word-edge-S-color.ktx2",
+     "toon-north-word-H-color.ktx2",
+     "toon-north-word-edge-H-color.ktx2",
+     "toon-north-word-G-color.ktx2",
+     "toon-north-word-edge-G-color.ktx2",
+     "toon-north-word-O-color.ktx2",
+     "toon-north-word-edge-O-color.ktx2",
+     "toon-north-word-R-color.ktx2",
+     "toon-north-word-edge-R-color.ktx2",
+     "toon-north-word-D-color.ktx2",
+     "toon-north-word-edge-D-color.ktx2",
+     "toon-north-word-N-color.ktx2",
+     "toon-north-word-edge-N-color.ktx2",
+     "toon-north-word-Shoe-color.ktx2",
+     "toon-north-word-edge-Shoe-color.ktx2",
+     "toon-north-word-Photo-Funnies-color.ktx2",
+     "toon-north-word-edge-Photo-Funnies-color.ktx2",
+     "toon-north-word-S-2-color.ktx2",
+     "toon-north-word-edge-S-2-color.ktx2",
+     "toon-north-word-U-color.ktx2",
+     "toon-north-word-edge-U-color.ktx2",
+     "toon-north-word-N-2-color.ktx2",
+     "toon-north-word-edge-N-2-color.ktx2",
+     "toon-north-word-D-2-color.ktx2",
+     "toon-north-word-edge-D-2-color.ktx2",
+     "toon-north-word-A-2-color.ktx2",
+     "toon-north-word-edge-A-2-color.ktx2",
+     "toon-north-word-Y-color.ktx2",
+     "toon-north-word-edge-Y-color.ktx2",
+     "toon-north-word-F-2-color.ktx2",
+     "toon-north-word-edge-F-2-color.ktx2",
+     "toon-north-word-I-color.ktx2",
+     "toon-north-word-edge-I-color.ktx2",
+     "toon-north-word-E-color.ktx2",
+     "toon-north-word-edge-E-color.ktx2",
+     "toon-north-plate-PHANTOM-board-color.ktx2",
+     "toon-north-plate-edge-PHANTOM-board-color.ktx2",
+     "toon-north-plate-PHANTOM-color.ktx2",
+     "toon-north-plate-edge-PHANTOM-color.ktx2",
+     "toon-north-word-The-color.ktx2",
+     "toon-north-word-edge-The-color.ktx2",
+     "toon-north-word-BEETLE-BAILEY-color.ktx2",
+     "toon-north-word-Gasoline-Alley-color.ktx2",
+     "toon-north-word-edge-Gasoline-Alley-color.ktx2",
+     "toon-north-fin-face-color.ktx2",
+     "collision.bvhz",
+     "toon-north-word-TUMBLEWEEDS-color.top.ktx2",
+     "toon-north-word-edge-TUMBLEWEEDS-color.top.ktx2",
+     "toon-north-news-sunday-color.top.ktx2",
+     "toon-north-word-HAGAR-color.top.ktx2",
+     "toon-north-word-edge-HAGAR-color.top.ktx2",
+     "toon-north-news-comics-color.top.ktx2",
+     "toon-north-word-CROCK-color.top.ktx2",
+     "toon-north-word-edge-CROCK-color.top.ktx2",
+     "toon-north-word-F-color.top.ktx2",
+     "toon-north-word-edge-F-color.top.ktx2",
+     "toon-north-word-L-color.top.ktx2",
+     "toon-north-word-edge-L-color.top.ktx2",
+     "toon-north-word-A-color.top.ktx2",
+     "toon-north-word-edge-A-color.top.ktx2",
+     "toon-north-word-S-color.top.ktx2",
+     "toon-north-word-edge-S-color.top.ktx2",
+     "toon-north-word-H-color.top.ktx2",
+     "toon-north-word-edge-H-color.top.ktx2",
+     "toon-north-word-G-color.top.ktx2",
+     "toon-north-word-edge-G-color.top.ktx2",
+     "toon-north-word-O-color.top.ktx2",
+     "toon-north-word-edge-O-color.top.ktx2",
+     "toon-north-word-R-color.top.ktx2",
+     "toon-north-word-edge-R-color.top.ktx2",
+     "toon-north-word-D-color.top.ktx2",
+     "toon-north-word-edge-D-color.top.ktx2",
+     "toon-north-word-N-color.top.ktx2",
+     "toon-north-word-edge-N-color.top.ktx2",
+     "toon-north-word-Shoe-color.top.ktx2",
+     "toon-north-word-edge-Shoe-color.top.ktx2",
+     "toon-north-word-Photo-Funnies-color.top.ktx2",
+     "toon-north-word-edge-Photo-Funnies-color.top.ktx2",
+     "toon-north-word-S-2-color.top.ktx2",
+     "toon-north-word-edge-S-2-color.top.ktx2",
+     "toon-north-word-U-color.top.ktx2",
+     "toon-north-word-edge-U-color.top.ktx2",
+     "toon-north-word-N-2-color.top.ktx2",
+     "toon-north-word-edge-N-2-color.top.ktx2",
+     "toon-north-word-D-2-color.top.ktx2",
+     "toon-north-word-edge-D-2-color.top.ktx2",
+     "toon-north-word-A-2-color.top.ktx2",
+     "toon-north-word-edge-A-2-color.top.ktx2",
+     "toon-north-word-Y-color.top.ktx2",
+     "toon-north-word-edge-Y-color.top.ktx2",
+     "toon-north-word-F-2-color.top.ktx2",
+     "toon-north-word-edge-F-2-color.top.ktx2",
+     "toon-north-word-I-color.top.ktx2",
+     "toon-north-word-edge-I-color.top.ktx2",
+     "toon-north-word-E-color.top.ktx2",
+     "toon-north-word-edge-E-color.top.ktx2",
+     "toon-north-plate-PHANTOM-board-color.top.ktx2",
+     "toon-north-plate-edge-PHANTOM-board-color.top.ktx2",
+     "toon-north-plate-PHANTOM-color.top.ktx2",
+     "toon-north-plate-edge-PHANTOM-color.top.ktx2",
+     "toon-north-word-The-color.top.ktx2",
+     "toon-north-word-edge-The-color.top.ktx2",
+     "toon-north-word-BEETLE-BAILEY-color.top.ktx2",
+     "toon-north-word-Gasoline-Alley-color.top.ktx2",
+     "toon-north-word-edge-Gasoline-Alley-color.top.ktx2",
+     "toon-north-fin-face-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "toon-north-word-TUMBLEWEEDS-color.ktx2",
+     "toon-north-word-edge-TUMBLEWEEDS-color.ktx2",
+     "toon-north-news-sunday-color.ktx2",
+     "toon-north-word-HAGAR-color.ktx2",
+     "toon-north-word-edge-HAGAR-color.ktx2",
+     "toon-north-news-comics-color.ktx2",
+     "toon-north-word-CROCK-color.ktx2",
+     "toon-north-word-edge-CROCK-color.ktx2",
+     "toon-north-word-F-color.ktx2",
+     "toon-north-word-edge-F-color.ktx2",
+     "toon-north-word-L-color.ktx2",
+     "toon-north-word-edge-L-color.ktx2",
+     "toon-north-word-A-color.ktx2",
+     "toon-north-word-edge-A-color.ktx2",
+     "toon-north-word-S-color.ktx2",
+     "toon-north-word-edge-S-color.ktx2",
+     "toon-north-word-H-color.ktx2",
+     "toon-north-word-edge-H-color.ktx2",
+     "toon-north-word-G-color.ktx2",
+     "toon-north-word-edge-G-color.ktx2",
+     "toon-north-word-O-color.ktx2",
+     "toon-north-word-edge-O-color.ktx2",
+     "toon-north-word-R-color.ktx2",
+     "toon-north-word-edge-R-color.ktx2",
+     "toon-north-word-D-color.ktx2",
+     "toon-north-word-edge-D-color.ktx2",
+     "toon-north-word-N-color.ktx2",
+     "toon-north-word-edge-N-color.ktx2",
+     "toon-north-word-Shoe-color.ktx2",
+     "toon-north-word-edge-Shoe-color.ktx2",
+     "toon-north-word-Photo-Funnies-color.ktx2",
+     "toon-north-word-edge-Photo-Funnies-color.ktx2",
+     "toon-north-word-S-2-color.ktx2",
+     "toon-north-word-edge-S-2-color.ktx2",
+     "toon-north-word-U-color.ktx2",
+     "toon-north-word-edge-U-color.ktx2",
+     "toon-north-word-N-2-color.ktx2",
+     "toon-north-word-edge-N-2-color.ktx2",
+     "toon-north-word-D-2-color.ktx2",
+     "toon-north-word-edge-D-2-color.ktx2",
+     "toon-north-word-A-2-color.ktx2",
+     "toon-north-word-edge-A-2-color.ktx2",
+     "toon-north-word-Y-color.ktx2",
+     "toon-north-word-edge-Y-color.ktx2",
+     "toon-north-word-F-2-color.ktx2",
+     "toon-north-word-edge-F-2-color.ktx2",
+     "toon-north-word-I-color.ktx2",
+     "toon-north-word-edge-I-color.ktx2",
+     "toon-north-word-E-color.ktx2",
+     "toon-north-word-edge-E-color.ktx2",
+     "toon-north-plate-PHANTOM-board-color.ktx2",
+     "toon-north-plate-edge-PHANTOM-board-color.ktx2",
+     "toon-north-plate-PHANTOM-color.ktx2",
+     "toon-north-plate-edge-PHANTOM-color.ktx2",
+     "toon-north-word-The-color.ktx2",
+     "toon-north-word-edge-The-color.ktx2",
+     "toon-north-word-BEETLE-BAILEY-color.ktx2",
+     "toon-north-word-Gasoline-Alley-color.ktx2",
+     "toon-north-word-edge-Gasoline-Alley-color.ktx2",
+     "toon-north-fin-face-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 1805192,
+    "phone": 1139857,
+    "textures": 1345332,
+    "geometry": 343840,
+    "collision": 4742
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 8619616,
+     "geometry": 2461320
+    },
+    "phone": {
+     "textures": 2170080,
+     "geometry": 2461320,
+     "astc4": 2170080,
+     "etc2": 1754832
+    }
+   },
+   "codeMs": {
+    "load": 1041,
+    "settle": 175
+   },
+   "hash": "f2e1fc91990d9630",
+   "sources": [
+    "src/data/ioa-toon-north-plan.json",
+    "src/world/ioa-toon-north-mats.ts",
+    "src/world/ioa-toon-north.ts"
+   ],
+   "offenders": [
+    "toon-north-word-edge-TUMBLEWEEDS-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-news-sunday-color: RGBA with unused alpha: shipped RGB",
+    "toon-north-word-edge-HAGAR-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-news-comics-color: RGBA with unused alpha: shipped RGB",
+    "toon-north-word-edge-CROCK-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-edge-F-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-edge-L-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-edge-A-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-edge-S-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-edge-H-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-edge-G-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-edge-O-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-edge-R-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-edge-D-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-edge-N-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-edge-Shoe-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-edge-Photo-Funnies-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-S-2-color: over the standard: 346 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-S-2-color: over the standard: 346 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-S-2-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-U-color: over the standard: 423 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-U-color: over the standard: 423 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-U-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-N-2-color: over the standard: 426 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-N-2-color: over the standard: 426 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-N-2-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-D-2-color: over the standard: 423 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-D-2-color: over the standard: 423 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-D-2-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-A-2-color: over the standard: 392 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-A-2-color: over the standard: 392 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-A-2-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-Y-color: over the standard: 382 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-Y-color: over the standard: 382 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-Y-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-F-2-color: over the standard: 356 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-F-2-color: over the standard: 356 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-F-2-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-edge-I-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-E-color: over the standard: 377 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-E-color: over the standard: 377 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-E-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-plate-edge-PHANTOM-board-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-plate-edge-PHANTOM-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-edge-The-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-word-BEETLE-BAILEY-color: over the standard: 532 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-north-word-edge-Gasoline-Alley-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-north-fin-face-color: RGBA with unused alpha: shipped RGB"
+   ],
+   "bakedAt": "2026-12-08T21:36:47.892Z",
+   "bakeS": {
+    "load": 2.5,
+    "write": 10.2
+   }
+  },
+  "toon-paving": {
+   "land": "ioa-toon",
+   "label": "Toon Lagoon: the east lane's painted concrete slabs",
+   "dir": "ioa-toon/toon-paving/",
+   "bounds": {
+    "min": [
+     -227.5,
+     2.309999942779541,
+     830.5
+    ],
+    "max": [
+     -71.5,
+     6.7729997634887695,
+     928.5
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 2626,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "ioa-toon-paving-lane-e-color.ktx2",
+     "ioa-toon-paving-lane-e-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "ioa-toon-paving-lane-e-color.ktx2"
+    ]
+   },
+   "bytes": {
+    "desktop": 264954,
+    "phone": 125339,
+    "textures": 241765,
+    "geometry": 20805,
+    "collision": 0
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 3518896,
+     "geometry": 107450
+    },
+    "phone": {
+     "textures": 881072,
+     "geometry": 107450,
+     "astc4": 881072,
+     "etc2": 881072
+    }
+   },
+   "codeMs": {
+    "load": 182,
+    "settle": 319
+   },
+   "hash": "618d6b1cd4bd4e50",
+   "sources": [
+    "public/assets/patches/ioa-toon/toon-paving.json",
+    "src/world/ioa-toon-paving.ts"
+   ],
+   "offenders": [],
+   "bakedAt": "2026-12-10T10:35:59.486Z",
+   "bakeS": {
+    "load": 1.3,
+    "write": 4.9
+   }
+  },
+  "toon-rides": {
+   "land": "ioa-toon",
+   "label": "Toon Lagoon: the ride vehicles parked (Ripsaw Falls' logs on their run-outs, in the station's trough and on the display pad; the barges' rafts round the station)",
+   "dir": "ioa-toon/toon-rides/",
+   "bounds": {
+    "min": [
+     -235.72564697265625,
+     -0.20999999344348907,
+     -1.8714979887008667
+    ],
+    "max": [
+     2.5569632053375244,
+     5.034999847412109,
+     920.0403442382812
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 7298,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "toon-rides-paint-color.ktx2",
+     "toon-rides-net-color.ktx2",
+     "collision.bvhz",
+     "toon-rides-paint-color.top.ktx2",
+     "toon-rides-net-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "toon-rides-paint-color.ktx2",
+     "toon-rides-net-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 173331,
+    "phone": 124563,
+    "textures": 131822,
+    "geometry": 23043,
+    "collision": 368
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 1403616,
+     "geometry": 194109
+    },
+    "phone": {
+     "textures": 350944,
+     "geometry": 194109,
+     "astc4": 350944,
+     "etc2": 176168
+    }
+   },
+   "codeMs": {
+    "load": 115,
+    "settle": 170
+   },
+   "draws": 4,
+   "hash": "8aa480656d88c751",
+   "sources": [
+    "src/data/ioa-toon-rides-plan.json",
+    "src/world/ioa-toon-rides.ts"
+   ],
+   "offenders": [
+    "toon-rides-paint-color: RGBA with unused alpha: shipped RGB",
+    "toon-rides-net-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)"
+   ],
+   "bakedAt": "2026-12-10T14:28:58.077Z",
+   "bakeS": {
+    "load": 0.9,
+    "write": 2.7
+   }
+  },
+  "toon-south": {
+   "land": "ioa-toon",
+   "label": "Toon Lagoon south side",
+   "dir": "ioa-toon/toon-south/",
+   "bounds": {
+    "min": [
+     -234.53292846679688,
+     1.5499999523162842,
+     856.253173828125
+    ],
+    "max": [
+     -90.64344787597656,
+     20,
+     952.6407470703125
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 82119,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "toon-south-word-AESOP-SON-color.ktx2",
+     "toon-south-word-edge-AESOP-SON-color.ktx2",
+     "toon-south-word-SPIKE-color.ktx2",
+     "toon-south-word-edge-SPIKE-color.ktx2",
+     "toon-south-word-Cathy-s-color.ktx2",
+     "toon-south-word-edge-Cathy-s-color.ktx2",
+     "toon-south-word-ICE-CREAM-color.ktx2",
+     "toon-south-word-edge-ICE-CREAM-color.ktx2",
+     "toon-south-tower-page-color.ktx2",
+     "toon-south-word-COMIC-color.ktx2",
+     "toon-south-word-edge-COMIC-color.ktx2",
+     "toon-south-word-STRIP-color.ktx2",
+     "toon-south-word-edge-STRIP-color.ktx2",
+     "toon-south-word-CAFE-color.ktx2",
+     "toon-south-word-edge-CAFE-color.ktx2",
+     "toon-south-word-HOME-OF-THE-DAGWOOD-color.ktx2",
+     "toon-south-word-edge-HOME-OF-THE-DAGWOOD-color.ktx2",
+     "toon-south-word-BLONDIE-S-color.ktx2",
+     "collision.bvhz",
+     "toon-south-word-AESOP-SON-color.top.ktx2",
+     "toon-south-word-edge-AESOP-SON-color.top.ktx2",
+     "toon-south-word-SPIKE-color.top.ktx2",
+     "toon-south-word-edge-SPIKE-color.top.ktx2",
+     "toon-south-word-Cathy-s-color.top.ktx2",
+     "toon-south-word-edge-Cathy-s-color.top.ktx2",
+     "toon-south-word-ICE-CREAM-color.top.ktx2",
+     "toon-south-word-edge-ICE-CREAM-color.top.ktx2",
+     "toon-south-tower-page-color.top.ktx2",
+     "toon-south-word-COMIC-color.top.ktx2",
+     "toon-south-word-edge-COMIC-color.top.ktx2",
+     "toon-south-word-STRIP-color.top.ktx2",
+     "toon-south-word-edge-STRIP-color.top.ktx2",
+     "toon-south-word-CAFE-color.top.ktx2",
+     "toon-south-word-edge-CAFE-color.top.ktx2",
+     "toon-south-word-HOME-OF-THE-DAGWOOD-color.top.ktx2",
+     "toon-south-word-edge-HOME-OF-THE-DAGWOOD-color.top.ktx2",
+     "toon-south-word-BLONDIE-S-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "toon-south-word-AESOP-SON-color.ktx2",
+     "toon-south-word-edge-AESOP-SON-color.ktx2",
+     "toon-south-word-SPIKE-color.ktx2",
+     "toon-south-word-edge-SPIKE-color.ktx2",
+     "toon-south-word-Cathy-s-color.ktx2",
+     "toon-south-word-edge-Cathy-s-color.ktx2",
+     "toon-south-word-ICE-CREAM-color.ktx2",
+     "toon-south-word-edge-ICE-CREAM-color.ktx2",
+     "toon-south-tower-page-color.ktx2",
+     "toon-south-word-COMIC-color.ktx2",
+     "toon-south-word-edge-COMIC-color.ktx2",
+     "toon-south-word-STRIP-color.ktx2",
+     "toon-south-word-edge-STRIP-color.ktx2",
+     "toon-south-word-CAFE-color.ktx2",
+     "toon-south-word-edge-CAFE-color.ktx2",
+     "toon-south-word-HOME-OF-THE-DAGWOOD-color.ktx2",
+     "toon-south-word-edge-HOME-OF-THE-DAGWOOD-color.ktx2",
+     "toon-south-word-BLONDIE-S-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 1020404,
+    "phone": 747941,
+    "textures": 561736,
+    "geometry": 406992,
+    "collision": 8410
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 3552752,
+     "geometry": 3763811
+    },
+    "phone": {
+     "textures": 896304,
+     "geometry": 3763811,
+     "astc4": 896304,
+     "etc2": 765208
+    }
+   },
+   "codeMs": {
+    "load": 952,
+    "settle": 515
+   },
+   "hash": "c70191154c802d77",
+   "sources": [
+    "src/data/ioa-toon-blondie-faces-plan.json",
+    "src/data/ioa-toon-south-plan.json",
+    "src/data/ioa-toon-wossamotta-plan.json",
+    "src/world/ioa-toon-south-mats.ts",
+    "src/world/ioa-toon-south.ts"
+   ],
+   "offenders": [
+    "toon-south-word-edge-AESOP-SON-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-south-word-edge-SPIKE-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-south-word-Cathy-s-color: over the standard: 342 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-south-word-edge-Cathy-s-color: over the standard: 342 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-south-word-edge-Cathy-s-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-south-word-edge-ICE-CREAM-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-south-tower-page-color: RGBA with unused alpha: shipped RGB",
+    "toon-south-word-edge-COMIC-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-south-word-edge-STRIP-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-south-word-edge-CAFE-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-south-word-HOME-OF-THE-DAGWOOD-color: over the standard: 867 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-south-word-edge-HOME-OF-THE-DAGWOOD-color: over the standard: 867 px/m against 256 (above 15 ft); shipped at 256",
+    "toon-south-word-edge-HOME-OF-THE-DAGWOOD-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)"
+   ],
+   "bakedAt": "2026-12-08T21:38:21.487Z",
+   "bakeS": {
+    "load": 4,
+    "write": 5.7
+   }
+  },
+  "toon-station": {
+   "land": "ioa-toon",
+   "label": "Ripsaw Falls' gate, queue, station front, pavilion and lockers",
+   "dir": "ioa-toon/toon-station/",
+   "bounds": {
+    "min": [
+     -279.2943420410156,
+     -0.8849999904632568,
+     902.2739868164062
+    ],
+    "max": [
+     -209.6158905029297,
+     11.609999656677246,
+     938
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 18285,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "station-letters-dudley-color.ktx2",
+     "station-cut-rip-f-color.ktx2",
+     "station-cut-rip-b-color.ktx2",
+     "station-cut-saw-f-color.ktx2",
+     "station-cut-saw-b-color.ktx2",
+     "station-cut-falls-f-color.ktx2",
+     "station-cut-falls-b-color.ktx2",
+     "station-letters-express-color.ktx2",
+     "station-letters-wait-color.ktx2",
+     "station-letters-lockers-color.ktx2",
+     "station-net-color.ktx2",
+     "collision.bvhz",
+     "station-letters-dudley-color.top.ktx2",
+     "station-cut-rip-f-color.top.ktx2",
+     "station-cut-rip-b-color.top.ktx2",
+     "station-cut-saw-f-color.top.ktx2",
+     "station-cut-saw-b-color.top.ktx2",
+     "station-cut-falls-f-color.top.ktx2",
+     "station-cut-falls-b-color.top.ktx2",
+     "station-letters-express-color.top.ktx2",
+     "station-letters-wait-color.top.ktx2",
+     "station-letters-lockers-color.top.ktx2",
+     "station-net-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "station-letters-dudley-color.ktx2",
+     "station-cut-rip-f-color.ktx2",
+     "station-cut-rip-b-color.ktx2",
+     "station-cut-saw-f-color.ktx2",
+     "station-cut-saw-b-color.ktx2",
+     "station-cut-falls-f-color.ktx2",
+     "station-cut-falls-b-color.ktx2",
+     "station-letters-express-color.ktx2",
+     "station-letters-wait-color.ktx2",
+     "station-letters-lockers-color.ktx2",
+     "station-net-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 633894,
+    "phone": 408712,
+    "textures": 455204,
+    "geometry": 128406,
+    "collision": 20512
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 3497936,
+     "geometry": 831460
+    },
+    "phone": {
+     "textures": 876816,
+     "geometry": 831460,
+     "astc4": 876816,
+     "etc2": 876816
+    }
+   },
+   "codeMs": {
+    "load": 572,
+    "settle": 85
+   },
+   "hash": "ae12e8d34b19c05c",
+   "sources": [
+    "src/data/ioa-toon-station-plan.json",
+    "src/world/ioa-toon-station-mats.ts",
+    "src/world/ioa-toon-station.ts",
+    "src/world/water-looks.ts"
+   ],
+   "offenders": [
+    "station-letters-dudley-color: over the standard: 540 px/m against 256 (above 15 ft); shipped at 256",
+    "station-cut-rip-f-color: over the standard: 517 px/m against 256 (above 15 ft); shipped at 256",
+    "station-cut-rip-b-color: over the standard: 507 px/m against 256 (above 15 ft); shipped at 256",
+    "station-cut-saw-f-color: over the standard: 444 px/m against 256 (above 15 ft); shipped at 256",
+    "station-cut-saw-b-color: over the standard: 436 px/m against 256 (above 15 ft); shipped at 256"
+   ],
+   "bakedAt": "2026-12-09T03:00:10.447Z",
+   "bakeS": {
+    "load": 1.5,
+    "write": 2.7
+   }
+  },
+  "toon-sweethaven": {
+   "land": "ioa-toon",
+   "label": "Popeye's Sweethaven",
+   "dir": "ioa-toon/toon-sweethaven/",
+   "bounds": {
+    "min": [
+     -230.4468536376953,
+     -1.2374855279922485,
+     775.90869140625
+    ],
+    "max": [
+     -182.4117889404297,
+     13.893903732299805,
+     836.964599609375
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 42787,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "sign-wimpys-color.ktx2",
+     "sign-wimpys-back-color.ktx2",
+     "sweethaven-board-color.ktx2",
+     "sweethaven-board-back-color.ktx2",
+     "sweethaven-board-2-color.ktx2",
+     "sweethaven-board-back-2-color.ktx2",
+     "sweethaven-name-color.ktx2",
+     "collision.bvhz",
+     "sign-wimpys-color.top.ktx2",
+     "sign-wimpys-back-color.top.ktx2",
+     "sweethaven-board-color.top.ktx2",
+     "sweethaven-board-back-color.top.ktx2",
+     "sweethaven-board-2-color.top.ktx2",
+     "sweethaven-board-back-2-color.top.ktx2",
+     "sweethaven-name-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "sign-wimpys-color.ktx2",
+     "sign-wimpys-back-color.ktx2",
+     "sweethaven-board-color.ktx2",
+     "sweethaven-board-back-color.ktx2",
+     "sweethaven-board-2-color.ktx2",
+     "sweethaven-board-back-2-color.ktx2",
+     "sweethaven-name-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 893016,
+    "phone": 614626,
+    "textures": 579611,
+    "geometry": 283547,
+    "collision": 9216
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 7224144,
+     "geometry": 1593186
+    },
+    "phone": {
+     "textures": 1811280,
+     "geometry": 1593186,
+     "astc4": 1811280,
+     "etc2": 1811280
+    }
+   },
+   "codeMs": {
+    "load": 705,
+    "settle": 124
+   },
+   "hash": "3046524f5e7ba151",
+   "sources": [
+    "src/data/ioa-toon-sweethaven-plan.json",
+    "src/world/ioa-toon-sweethaven-mats.ts",
+    "src/world/ioa-toon-sweethaven.ts"
+   ],
+   "offenders": [
+    "sweethaven-board-2-color: over the standard: 409 px/m against 256 (above 15 ft); shipped at 256",
+    "sweethaven-board-back-2-color: over the standard: 409 px/m against 256 (above 15 ft); shipped at 256"
+   ],
+   "bakedAt": "2026-12-08T21:38:26.365Z",
+   "bakeS": {
+    "load": 1.4,
+    "write": 6.8
+   }
+  },
+  "toon-wossamotta": {
+   "land": "ioa-toon",
+   "label": "Toon Lagoon: Wossamotta U (the shop wing and its display windows, the pediment block, the gable bay, the STADIUM drum)",
+   "dir": "ioa-toon/toon-wossamotta/",
+   "bounds": {
+    "min": [
+     -245.3920440673828,
+     4.184999942779541,
+     853.9617919921875
+    ],
+    "max": [
+     -231.17471313476562,
+     15.503000259399414,
+     870.6936645507812
+    ]
+   },
+   "levels": {
+    "full": {
+     "file": "place.glbz"
+    }
+   },
+   "triangles": 7944,
+   "files": {
+    "desktop": [
+     "place.json",
+     "place.glbz",
+     "toon-wossa-word-WOSSAMOTTA-color.ktx2",
+     "toon-wossa-word-edge-WOSSAMOTTA-color.ktx2",
+     "toon-wossa-word-STADIUM-color.ktx2",
+     "toon-wossa-word-edge-STADIUM-color.ktx2",
+     "collision.bvhz",
+     "toon-wossa-word-WOSSAMOTTA-color.top.ktx2",
+     "toon-wossa-word-edge-WOSSAMOTTA-color.top.ktx2",
+     "toon-wossa-word-STADIUM-color.top.ktx2",
+     "toon-wossa-word-edge-STADIUM-color.top.ktx2"
+    ],
+    "phone": [
+     "place.json",
+     "place.glbz",
+     "toon-wossa-word-WOSSAMOTTA-color.ktx2",
+     "toon-wossa-word-edge-WOSSAMOTTA-color.ktx2",
+     "toon-wossa-word-STADIUM-color.ktx2",
+     "toon-wossa-word-edge-STADIUM-color.ktx2",
+     "collision.bvhz"
+    ]
+   },
+   "bytes": {
+    "desktop": 277478,
+    "phone": 175427,
+    "textures": 199961,
+    "geometry": 60124,
+    "collision": 1737
+   },
+   "gpu": {
+    "desktop": {
+     "textures": 999520,
+     "geometry": 296020
+    },
+    "phone": {
+     "textures": 252256,
+     "geometry": 296020,
+     "astc4": 252256,
+     "etc2": 252256
+    }
+   },
+   "codeMs": {
+    "load": 463,
+    "settle": 40
+   },
+   "hash": "6457006cccf34d9f",
+   "sources": [
+    "src/data/ioa-toon-wossamotta-plan.json",
+    "src/world/ioa-toon-wossamotta-mats.ts",
+    "src/world/ioa-toon-wossamotta.ts"
+   ],
+   "offenders": [
+    "toon-wossa-word-edge-WOSSAMOTTA-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)",
+    "toon-wossa-word-edge-STADIUM-color: single-channel content: an R8 / BC4 / EAC R11 candidate (shipped as color)"
+   ],
+   "bakedAt": "2026-12-10T10:35:32.637Z",
+   "bakeS": {
+    "load": 1.5,
+    "write": 2.6
+   }
+  }
+ },
+ "tool": 2,
+ "about": "9.9a: baked places (npm run bake). Per place: land, folder, bounds, levels, files and bytes per tier (phones never fetch *.top.ktx2), GPU bytes computed at bake time (desktop BC7; phone without the top level: BC7 / ASTC 4x4, ETC2), the source hash and its files."
+}

@@ -1,0 +1,354 @@
+{
+ "version": 2,
+ "place": "poe-dock",
+ "land": "ioa-poe",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 43467,
+  "glbBytes": 103208,
+  "encoding": "gzip",
+  "gpuBytes": 300756,
+  "kinds": {
+   "POSITION Int16 norm": 77196,
+   "COLOR_0 Uint8 norm": 38598,
+   "NORMAL Int8 norm": 38598,
+   "index": 69168
+  },
+  "meshes": 5,
+  "primitives": 5,
+  "vertices": 12866,
+  "triangles": 11528,
+  "rawVertexBytes": 463176
+ },
+ "textures": [],
+ "collision": [
+  {
+   "id": "ioa-poe-dock",
+   "bounds": {
+    "min": [
+     -76.61,
+     -0.87,
+     619.91
+    ],
+    "max": [
+     -53.96,
+     3.4,
+     645.49
+    ]
+   },
+   "triangles": 77,
+   "vertices": 81,
+   "nodes": 23,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 1422,
+   "decodedBytes": 2408,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-poe-dock--wood--wood-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "wood",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.88,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-dock--paint--paint-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-dock--glass--glass-far",
+   "material": "ioa-poe-dock-glass",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.08,
+    "metalness": 0.1,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-dock--wood--wood-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "wood",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.88,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-dock--paint--paint-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -65.89,
+   632.92
+  ],
+  "nearM": 160,
+  "nearPhoneM": 90,
+  "sets": {
+   "ioa-poe-dock-far": [
+    "ioa-poe-dock--wood--wood-far",
+    "ioa-poe-dock--paint--paint-far",
+    "ioa-poe-dock--glass--glass-far"
+   ],
+   "ioa-poe-dock-near": [
+    "ioa-poe-dock--wood--wood-near",
+    "ioa-poe-dock--paint--paint-near"
+   ]
+  },
+  "collisionId": "ioa-poe-dock",
+  "stats": {
+   "meshes": 5,
+   "tris": 11528,
+   "nearTris": 5968,
+   "colliders": 4,
+   "posts": 20,
+   "piles": 38,
+   "walkPieces": 1
+  },
+  "pools": null,
+  "closes": [],
+  "marks": null,
+  "moving": {},
+  "walk": [
+   [
+    [
+     -68.092,
+     638.892,
+     -68.084,
+     638.888,
+     -70.57,
+     634.85,
+     -71.09,
+     634,
+     -71,
+     634,
+     -71,
+     633,
+     -70,
+     633,
+     -70,
+     632,
+     -69,
+     632,
+     -69,
+     631.15,
+     -68.76,
+     631,
+     -68,
+     631,
+     -68,
+     630.53,
+     -64.99,
+     628.66,
+     -66.77,
+     625.18,
+     -69.62,
+     625.797,
+     -71.263,
+     631.694,
+     -71.274,
+     631.726,
+     -71.287,
+     631.757,
+     -71.304,
+     631.787,
+     -71.324,
+     631.815,
+     -71.346,
+     631.84,
+     -71.37,
+     631.864,
+     -71.397,
+     631.885,
+     -71.425,
+     631.903,
+     -71.456,
+     631.919,
+     -71.487,
+     631.931,
+     -76.148,
+     633.516,
+     -71.952,
+     644.96,
+     -69.153,
+     645.082,
+     -69.211,
+     645.124,
+     -69.249,
+     645.153,
+     -69.324,
+     645.219,
+     -69.391,
+     645.291,
+     -69.451,
+     645.371,
+     -69.481,
+     645.418,
+     -67.997,
+     645.483,
+     -67.834,
+     645.363
+    ]
+   ]
+  ],
+  "bake": {
+   "canvases": 0,
+   "shared": 0
+  },
+  "art": []
+ },
+ "bounds": {
+  "min": [
+   -76.5999984741211,
+   -2.6610000133514404,
+   620.2211303710938
+  ],
+  "max": [
+   -53.9630012512207,
+   12.5,
+   645.4860229492188
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

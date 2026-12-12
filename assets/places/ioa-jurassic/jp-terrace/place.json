@@ -1,0 +1,336 @@
+{
+ "version": 2,
+ "place": "jp-terrace",
+ "land": "ioa-jurassic",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 305971,
+  "glbBytes": 743892,
+  "encoding": "gzip",
+  "gpuBytes": 3096286,
+  "kinds": {
+   "_INFO Float32": 495492,
+   "POSITION Int16 norm": 601248,
+   "NORMAL Int8 norm": 300624,
+   "COLOR_0 Uint8 norm": 300576,
+   "index": 443628,
+   "_INFO Int16 norm": 334524,
+   "_INFO Uint16 norm": 18882,
+   "TEXCOORD_0 Uint16 norm": 64
+  },
+  "meshes": 6,
+  "primitives": 6,
+  "vertices": 100208,
+  "triangles": 73938,
+  "rawVertexBytes": 4809728
+ },
+ "textures": [
+  {
+   "id": "boards-color",
+   "file": "boards-color.ktx2",
+   "top": {
+    "file": "boards-color.top.ktx2",
+    "bytes": 219723,
+    "width": 2048,
+    "height": 2048
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 1.26,
+   "upShare": 0,
+   "srcW": 2048,
+   "srcH": 2048,
+   "width": 2048,
+   "height": 2048,
+   "pxPerM": 1022,
+   "srcPxPerM": 1021.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 16,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 242935,
+   "gpu": {
+    "desktop": 5592432,
+    "phone": 1398128,
+    "astc4": 1398128,
+    "etc2": 1398128
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-jurassic-terrace",
+   "bounds": {
+    "min": [
+     -440.44,
+     3.02,
+     864.49
+    ],
+    "max": [
+     -389.64,
+     16.4,
+     931.14
+    ]
+   },
+   "triangles": 54010,
+   "vertices": 35325,
+   "nodes": 15977,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 651922,
+   "decodedBytes": 1259496,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-jurassic-terrace-thatch",
+   "material": "ioa-jurassic-terrace-thatch",
+   "branch": "archetype",
+   "archetype": "thatch",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.97,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-terrace-timber",
+   "material": "ioa-jurassic-terrace-timber",
+   "branch": "archetype",
+   "archetype": "timber",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-terrace-plain",
+   "material": "ioa-jurassic-terrace-plain",
+   "branch": "archetype",
+   "archetype": "plain",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-terrace-glass",
+   "material": "ioa-jurassic-terrace-glass",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.08,
+    "metalness": 0.25,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-terrace-soft",
+   "material": "ioa-jurassic-terrace-plain",
+   "branch": "archetype",
+   "archetype": "plain",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-terrace-boards",
+   "material": "ioa-jurassic-terrace-boards",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "boards-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "replaced": [
+   "r17295426",
+   "r17295422",
+   "r17295423",
+   "r17295424",
+   "r17295425",
+   "w985212494",
+   "w985212495",
+   "w985212496",
+   "w985212497",
+   "w985212498",
+   "w985212502",
+   "w985212503",
+   "r17295451",
+   "w985202905"
+  ],
+  "triangles": 73938,
+  "stats": {
+   "posts": 21,
+   "rafters": 112,
+   "mullions": 39,
+   "umbrellas": 8,
+   "plants": 38,
+   "blocks": 110
+  }
+ },
+ "bounds": {
+  "min": [
+   -440.4309997558594,
+   3.0209999084472656,
+   864.4922485351562
+  ],
+  "max": [
+   -389.5087890625,
+   16.395000457763672,
+   931.135986328125
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

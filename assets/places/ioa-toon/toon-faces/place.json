@@ -1,0 +1,2101 @@
+{
+ "version": 2,
+ "place": "toon-faces",
+ "land": "ioa-toon",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 124097,
+  "glbBytes": 319416,
+  "encoding": "gzip",
+  "gpuBytes": 1010025,
+  "kinds": {
+   "TEXCOORD_0 Float32": 241424,
+   "POSITION Int16 norm": 205302,
+   "NORMAL Int8 norm": 102651,
+   "COLOR_0 Uint8 norm": 101058,
+   "index": 138132,
+   "TEXCOORD_0 Uint16 norm": 16156
+  },
+  "meshes": 27,
+  "primitives": 27,
+  "vertices": 34217,
+  "triangles": 23022,
+  "rawVertexBytes": 1499176
+ },
+ "textures": [
+  {
+   "id": "toon-faces-word-KRAZY-color",
+   "file": "toon-faces-word-KRAZY-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-KRAZY-color.top.ktx2",
+    "bytes": 16580,
+    "width": 664,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.87,
+   "upShare": 0,
+   "srcW": 667,
+   "srcH": 168,
+   "width": 664,
+   "height": 168,
+   "pxPerM": 309,
+   "srcPxPerM": 310.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 16888,
+   "gpu": {
+    "desktop": 149648,
+    "phone": 38096,
+    "astc4": 38096,
+    "etc2": 38096
+   }
+  },
+  {
+   "id": "toon-faces-word-edge-KRAZY-color",
+   "file": "toon-faces-word-edge-KRAZY-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-edge-KRAZY-color.top.ktx2",
+    "bytes": 7293,
+    "width": 664,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.87,
+   "upShare": 0,
+   "srcW": 667,
+   "srcH": 168,
+   "width": 664,
+   "height": 168,
+   "pxPerM": 309,
+   "srcPxPerM": 310.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 11185,
+   "gpu": {
+    "desktop": 149648,
+    "phone": 38096,
+    "astc4": 38096,
+    "etc2": 38096
+   }
+  },
+  {
+   "id": "toon-faces-word-KAT-color",
+   "file": "toon-faces-word-KAT-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-KAT-color.top.ktx2",
+    "bytes": 8795,
+    "width": 408,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.04,
+   "upShare": 0,
+   "srcW": 407,
+   "srcH": 168,
+   "width": 408,
+   "height": 168,
+   "pxPerM": 314,
+   "srcPxPerM": 313.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 10049,
+   "gpu": {
+    "desktop": 92000,
+    "phone": 23456,
+    "astc4": 23456,
+    "etc2": 23456
+   }
+  },
+  {
+   "id": "toon-faces-word-edge-KAT-color",
+   "file": "toon-faces-word-edge-KAT-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-edge-KAT-color.top.ktx2",
+    "bytes": 4281,
+    "width": 408,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.04,
+   "upShare": 0,
+   "srcW": 407,
+   "srcH": 168,
+   "width": 408,
+   "height": 168,
+   "pxPerM": 314,
+   "srcPxPerM": 313.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 7238,
+   "gpu": {
+    "desktop": 92000,
+    "phone": 23456,
+    "astc4": 23456,
+    "etc2": 23456
+   }
+  },
+  {
+   "id": "toon-faces-word-LITTLE-NEMO-color",
+   "file": "toon-faces-word-LITTLE-NEMO-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-LITTLE-NEMO-color.top.ktx2",
+    "bytes": 7206,
+    "width": 384,
+    "height": 48
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.82,
+   "upShare": 0,
+   "srcW": 1241,
+   "srcH": 154,
+   "width": 384,
+   "height": 48,
+   "pxPerM": 256,
+   "srcPxPerM": 827.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 5886,
+   "gpu": {
+    "desktop": 24784,
+    "phone": 6352,
+    "astc4": 6352,
+    "etc2": 6352
+   }
+  },
+  {
+   "id": "toon-faces-word-edge-LITTLE-NEMO-color",
+   "file": "toon-faces-word-edge-LITTLE-NEMO-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-edge-LITTLE-NEMO-color.top.ktx2",
+    "bytes": 5937,
+    "width": 384,
+    "height": 48
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.82,
+   "upShare": 0,
+   "srcW": 1241,
+   "srcH": 154,
+   "width": 384,
+   "height": 48,
+   "pxPerM": 256,
+   "srcPxPerM": 827.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 5791,
+   "gpu": {
+    "desktop": 24784,
+    "phone": 6352,
+    "astc4": 6352,
+    "etc2": 6352
+   }
+  },
+  {
+   "id": "toon-faces-word-BOOP-OOP-color",
+   "file": "toon-faces-word-BOOP-OOP-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-BOOP-OOP-color.top.ktx2",
+    "bytes": 16343,
+    "width": 512,
+    "height": 88
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.86,
+   "upShare": 0,
+   "srcW": 973,
+   "srcH": 166,
+   "width": 512,
+   "height": 88,
+   "pxPerM": 256,
+   "srcPxPerM": 486.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 10451,
+   "gpu": {
+    "desktop": 60560,
+    "phone": 15504,
+    "astc4": 15504,
+    "etc2": 15504
+   }
+  },
+  {
+   "id": "toon-faces-word-edge-BOOP-OOP-color",
+   "file": "toon-faces-word-edge-BOOP-OOP-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-edge-BOOP-OOP-color.top.ktx2",
+    "bytes": 8956,
+    "width": 512,
+    "height": 88
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.86,
+   "upShare": 0,
+   "srcW": 973,
+   "srcH": 166,
+   "width": 512,
+   "height": 88,
+   "pxPerM": 256,
+   "srcPxPerM": 486.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 10273,
+   "gpu": {
+    "desktop": 60560,
+    "phone": 15504,
+    "astc4": 15504,
+    "etc2": 15504
+   }
+  },
+  {
+   "id": "toon-faces-word-A-DOOP-color",
+   "file": "toon-faces-word-A-DOOP-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-A-DOOP-color.top.ktx2",
+    "bytes": 12511,
+    "width": 384,
+    "height": 88
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.26,
+   "upShare": 0,
+   "srcW": 732,
+   "srcH": 166,
+   "width": 384,
+   "height": 88,
+   "pxPerM": 256,
+   "srcPxPerM": 488,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 8284,
+   "gpu": {
+    "desktop": 45424,
+    "phone": 11632,
+    "astc4": 11632,
+    "etc2": 11632
+   }
+  },
+  {
+   "id": "toon-faces-word-edge-A-DOOP-color",
+   "file": "toon-faces-word-edge-A-DOOP-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-edge-A-DOOP-color.top.ktx2",
+    "bytes": 6898,
+    "width": 384,
+    "height": 88
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.26,
+   "upShare": 0,
+   "srcW": 732,
+   "srcH": 166,
+   "width": 384,
+   "height": 88,
+   "pxPerM": 256,
+   "srcPxPerM": 488,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 7993,
+   "gpu": {
+    "desktop": 45424,
+    "phone": 11632,
+    "astc4": 11632,
+    "etc2": 11632
+   }
+  },
+  {
+   "id": "toon-faces-snuffy-page-color",
+   "file": "toon-faces-snuffy-page-color.ktx2",
+   "top": {
+    "file": "toon-faces-snuffy-page-color.top.ktx2",
+    "bytes": 21415,
+    "width": 512,
+    "height": 904
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0.15,
+   "upShare": 0.01,
+   "srcW": 512,
+   "srcH": 900,
+   "width": 512,
+   "height": 904,
+   "pxPerM": 107,
+   "srcPxPerM": 106.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 22204,
+   "gpu": {
+    "desktop": 617600,
+    "phone": 154752,
+    "astc4": 154752,
+    "etc2": 77376
+   }
+  },
+  {
+   "id": "toon-faces-word-SNUFFY-color",
+   "file": "toon-faces-word-SNUFFY-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-SNUFFY-color.top.ktx2",
+    "bytes": 10842,
+    "width": 496,
+    "height": 112
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7,
+   "upShare": 0,
+   "srcW": 760,
+   "srcH": 165,
+   "width": 496,
+   "height": 112,
+   "pxPerM": 254,
+   "srcPxPerM": 389.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 10356,
+   "gpu": {
+    "desktop": 74320,
+    "phone": 18768,
+    "astc4": 18768,
+    "etc2": 18768
+   }
+  },
+  {
+   "id": "toon-faces-word-edge-SNUFFY-color",
+   "file": "toon-faces-word-edge-SNUFFY-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-edge-SNUFFY-color.top.ktx2",
+    "bytes": 6507,
+    "width": 496,
+    "height": 112
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7,
+   "upShare": 0,
+   "srcW": 760,
+   "srcH": 165,
+   "width": 496,
+   "height": 112,
+   "pxPerM": 254,
+   "srcPxPerM": 389.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 9316,
+   "gpu": {
+    "desktop": 74320,
+    "phone": 18768,
+    "astc4": 18768,
+    "etc2": 18768
+   }
+  },
+  {
+   "id": "toon-faces-word-SMITH-color",
+   "file": "toon-faces-word-SMITH-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-SMITH-color.top.ktx2",
+    "bytes": 9474,
+    "width": 448,
+    "height": 120
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 6.43,
+   "upShare": 0,
+   "srcW": 618,
+   "srcH": 165,
+   "width": 448,
+   "height": 120,
+   "pxPerM": 256,
+   "srcPxPerM": 353.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 9273,
+   "gpu": {
+    "desktop": 72032,
+    "phone": 18272,
+    "astc4": 18272,
+    "etc2": 18272
+   }
+  },
+  {
+   "id": "toon-faces-word-edge-SMITH-color",
+   "file": "toon-faces-word-edge-SMITH-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-edge-SMITH-color.top.ktx2",
+    "bytes": 5092,
+    "width": 448,
+    "height": 120
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 6.43,
+   "upShare": 0,
+   "srcW": 618,
+   "srcH": 165,
+   "width": 448,
+   "height": 120,
+   "pxPerM": 256,
+   "srcPxPerM": 353.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 7840,
+   "gpu": {
+    "desktop": 72032,
+    "phone": 18272,
+    "astc4": 18272,
+    "etc2": 18272
+   }
+  },
+  {
+   "id": "toon-faces-toon-lagoon-color",
+   "file": "toon-faces-toon-lagoon-color.ktx2",
+   "top": {
+    "file": "toon-faces-toon-lagoon-color.top.ktx2",
+    "bytes": 56366,
+    "width": 1384,
+    "height": 184
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 1.02,
+   "upShare": 0,
+   "srcW": 1385,
+   "srcH": 185,
+   "width": 1384,
+   "height": 184,
+   "pxPerM": 221,
+   "srcPxPerM": 221.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 43010,
+   "gpu": {
+    "desktop": 340864,
+    "phone": 86208,
+    "astc4": 86208,
+    "etc2": 86208
+   }
+  },
+  {
+   "id": "toon-faces-toon-lagoon-edge-color",
+   "file": "toon-faces-toon-lagoon-edge-color.ktx2",
+   "top": {
+    "file": "toon-faces-toon-lagoon-edge-color.top.ktx2",
+    "bytes": 13954,
+    "width": 1384,
+    "height": 184
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 1.02,
+   "upShare": 0,
+   "srcW": 1385,
+   "srcH": 185,
+   "width": 1384,
+   "height": 184,
+   "pxPerM": 221,
+   "srcPxPerM": 221.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 19742,
+   "gpu": {
+    "desktop": 340864,
+    "phone": 86208,
+    "astc4": 86208,
+    "etc2": 86208
+   }
+  },
+  {
+   "id": "toon-faces-river-color",
+   "file": "toon-faces-river-color.ktx2",
+   "top": {
+    "file": "toon-faces-river-color.top.ktx2",
+    "bytes": 7534,
+    "width": 192,
+    "height": 768
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0.77,
+   "upShare": 0,
+   "srcW": 192,
+   "srcH": 768,
+   "width": 192,
+   "height": 768,
+   "pxPerM": 148,
+   "srcPxPerM": 147.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 15056,
+   "gpu": {
+    "desktop": 196720,
+    "phone": 49264,
+    "astc4": 49264,
+    "etc2": 24632
+   }
+  },
+  {
+   "id": "toon-faces-word-HUSH-A-BOMB-color",
+   "file": "toon-faces-word-HUSH-A-BOMB-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-HUSH-A-BOMB-color.top.ktx2",
+    "bytes": 33385,
+    "width": 1320,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 1.04,
+   "upShare": 0,
+   "srcW": 1322,
+   "srcH": 167,
+   "width": 1320,
+   "height": 168,
+   "pxPerM": 518,
+   "srcPxPerM": 518.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 28979,
+   "gpu": {
+    "desktop": 297392,
+    "phone": 75632,
+    "astc4": 75632,
+    "etc2": 75632
+   }
+  },
+  {
+   "id": "toon-faces-word-edge-HUSH-A-BOMB-color",
+   "file": "toon-faces-word-edge-HUSH-A-BOMB-color.ktx2",
+   "top": {
+    "file": "toon-faces-word-edge-HUSH-A-BOMB-color.top.ktx2",
+    "bytes": 14951,
+    "width": 1320,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 1.04,
+   "upShare": 0,
+   "srcW": 1322,
+   "srcH": 167,
+   "width": 1320,
+   "height": 168,
+   "pxPerM": 518,
+   "srcPxPerM": 518.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 21645,
+   "gpu": {
+    "desktop": 297392,
+    "phone": 75632,
+    "astc4": 75632,
+    "etc2": 75632
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-toon-blondie-faces",
+   "bounds": {
+    "min": [
+     -232.28,
+     3.94,
+     853.19
+    ],
+    "max": [
+     -205.82,
+     8.34,
+     891.67
+    ]
+   },
+   "triangles": 524,
+   "vertices": 407,
+   "nodes": 145,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 6700,
+   "decodedBytes": 12920,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-toon-blondie-faces-ink-far",
+   "material": "toon-faces-ink",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-paint-far",
+   "material": "toon-faces-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.62,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-gloss-far",
+   "material": "toon-faces-gloss",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.32,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-metal-far",
+   "material": "toon-faces-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0.5,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-KRAZY",
+   "material": "toon-faces-word-KRAZY",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-KRAZY-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-edge-KRAZY",
+   "material": "toon-faces-word-edge-KRAZY",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#235c20",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-edge-KRAZY-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-KAT",
+   "material": "toon-faces-word-KAT",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-KAT-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-edge-KAT",
+   "material": "toon-faces-word-edge-KAT",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#235c20",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-edge-KAT-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-LITTLE-NEMO",
+   "material": "toon-faces-word-LITTLE-NEMO",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-LITTLE-NEMO-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-edge-LITTLE-NEMO",
+   "material": "toon-faces-word-edge-LITTLE-NEMO",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#22408a",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-edge-LITTLE-NEMO-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-BOOP-OOP",
+   "material": "toon-faces-word-BOOP-OOP",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-BOOP-OOP-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-edge-BOOP-OOP",
+   "material": "toon-faces-word-edge-BOOP-OOP",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#2a1c22",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-edge-BOOP-OOP-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-A-DOOP",
+   "material": "toon-faces-word-A-DOOP",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-A-DOOP-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-edge-A-DOOP",
+   "material": "toon-faces-word-edge-A-DOOP",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#2a1c22",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-edge-A-DOOP-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-snuffy-page",
+   "material": "toon-faces-snuffy-page",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-snuffy-page-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-SNUFFY",
+   "material": "toon-faces-word-SNUFFY",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-SNUFFY-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-edge-SNUFFY",
+   "material": "toon-faces-word-edge-SNUFFY",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#5a1410",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-edge-SNUFFY-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-SMITH",
+   "material": "toon-faces-word-SMITH",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-SMITH-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-edge-SMITH",
+   "material": "toon-faces-word-edge-SMITH",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#5a1410",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-edge-SMITH-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-toon-lagoon",
+   "material": "toon-faces-toon-lagoon",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-toon-lagoon-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-toon-lagoon-edge",
+   "material": "toon-faces-toon-lagoon-edge",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#14203f",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-toon-lagoon-edge-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-river",
+   "material": "toon-faces-river",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-river-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-HUSH-A-BOMB",
+   "material": "toon-faces-word-HUSH-A-BOMB",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-HUSH-A-BOMB-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-word-edge-HUSH-A-BOMB",
+   "material": "toon-faces-word-edge-HUSH-A-BOMB",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#5a0f12",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-faces-word-edge-HUSH-A-BOMB-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-paint-near",
+   "material": "toon-faces-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.62,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-gloss-near",
+   "material": "toon-faces-gloss",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.32,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-blondie-faces-ink-near",
+   "material": "toon-faces-ink",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -216,
+   870
+  ],
+  "nearM": 150,
+  "nearPhoneM": 85,
+  "near": [
+   "ioa-toon-blondie-faces-paint-near",
+   "ioa-toon-blondie-faces-gloss-near",
+   "ioa-toon-blondie-faces-ink-near"
+  ],
+  "marks": [
+   {
+    "name": "mount-ignatz",
+    "kind": "mount",
+    "at": [
+     -214.678,
+     13.85,
+     870.479
+    ],
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "note": "Ignatz the mouse with his brick on top of the tower (photo 05): 8.4j"
+   },
+   {
+    "name": "mount-krazy-kat",
+    "kind": "mount",
+    "at": [
+     -214.882,
+     7.35,
+     869.593
+    ],
+    "out": [
+     0.987,
+     0,
+     -0.16
+    ],
+    "note": "Krazy Kat leaning out from the tower over Blondie's umbrellas (photo 05): 8.4j"
+   },
+   {
+    "name": "mount-nemo",
+    "kind": "mount",
+    "at": [
+     -211.053,
+     8.09,
+     879.97
+    ],
+    "out": [
+     0.883,
+     0,
+     -0.47
+    ],
+    "note": "Little Nemo tumbling out of his bed over the canopy (photo 03; eo0508-010): 8.4j"
+   },
+   {
+    "name": "mount-moon-face",
+    "kind": "mount",
+    "at": [
+     -212.841,
+     13.39,
+     878.57
+    ],
+    "out": [
+     0.883,
+     0,
+     -0.47
+    ],
+    "note": "the moon's drawn face on the yellow disc (photo 04; eo0508-010): 8.4j"
+   },
+   {
+    "name": "mount-lounge-panels",
+    "kind": "mount",
+    "at": [
+     -212.788,
+     5.74,
+     882.669
+    ],
+    "out": [
+     -0.47,
+     0,
+     -0.883
+    ],
+    "note": "the MARK TRAIL panel, the UOAP balloon and the balloons on the red walls (eo0508-023..-026): 8.4j"
+   },
+   {
+    "name": "mount-boop-sheet",
+    "kind": "mount",
+    "at": [
+     -206.897,
+     9.32,
+     886.327
+    ],
+    "out": [
+     0.06,
+     0,
+     0.998
+    ],
+    "note": "the BOOP-OOP-A-DOOP music sheet on the piano's desk (photo 04): 8.4j"
+   },
+   {
+    "name": "mount-boop-pianist",
+    "kind": "mount",
+    "at": [
+     -206.833,
+     4.27,
+     887.395
+    ],
+    "out": [
+     0.06,
+     0,
+     0.998
+    ],
+    "note": "the pianist and his stool at the keyboard end (photo 04, smt0425-004): 8.4j"
+   },
+   {
+    "name": "mount-betty-boop",
+    "kind": "mount",
+    "at": [
+     -207.126,
+     8.87,
+     882.504
+    ],
+    "out": [
+     0.998,
+     0,
+     -0.06
+    ],
+    "note": "Betty Boop sitting on the piano's tail (photo 04; EO 5:32-5:47): 8.4j"
+   },
+   {
+    "name": "mount-snuffy-page",
+    "kind": "mount",
+    "at": [
+     -208.389,
+     8.25,
+     889.632
+    ],
+    "out": [
+     0.919,
+     0,
+     0.394
+    ],
+    "note": "the SNUFFY SMITH and FAMILY CIRCUS strip panels on the page (photo 04): 8.4j"
+   },
+   {
+    "name": "mount-tower-climber",
+    "kind": "mount",
+    "at": [
+     -219.089,
+     6.93,
+     853.646
+    ],
+    "out": [
+     0.17,
+     0,
+     -0.985
+    ],
+    "note": "the figure climbing the rope on the blue arch and the dog on top (eo0857-003): 8.4j"
+   },
+   {
+    "name": "mount-tower-comics",
+    "kind": "mount",
+    "at": [
+     -219.55,
+     14.08,
+     856.15
+    ],
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "note": "the comic art round the tower's crown: the white dog and its rider, the purple panel, the balloons (eo0857-002, smt0201-013): 8.4j"
+   },
+   {
+    "name": "mount-comic-wall-panels",
+    "kind": "mount",
+    "at": [
+     -224.734,
+     9.28,
+     856.089
+    ],
+    "out": [
+     -0.068,
+     0,
+     -0.998
+    ],
+    "note": "the comic panels up the wall (KABOOMSKY, NEXT TIME SUNNY, the dog panel over the parapet) (eo0857-003..-005): 8.4j"
+   },
+   {
+    "name": "mount-comic-wall-figures",
+    "kind": "mount",
+    "at": [
+     -226.811,
+     4.48,
+     857.359
+    ],
+    "out": [
+     -0.8,
+     0,
+     -0.6
+    ],
+    "note": "the cut-out figures before the wall by the house (eo0857-004, -005): 8.4j"
+   }
+  ],
+  "closes": [
+   [
+    -214.62319741239395,
+    870.817535547722,
+    0.15984896734728674,
+    0.9871414830904464,
+    1.1,
+    0.95
+   ],
+   [
+    -212.63339142703563,
+    880.5767659242404,
+    0.4702127233849986,
+    0.8825531115841487,
+    1.5,
+    0.8
+   ],
+   [
+    -206.20298327070483,
+    886.2055653486138,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -207.65039145893178,
+    886.2922229313956,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -207.65782287886603,
+    881.9849680313464,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -208.85535245839515,
+    889.4317492114901,
+    -0.3941734027694219,
+    0.9190360866414197,
+    2.675,
+    0.7
+   ],
+   [
+    -219.55,
+    856.15,
+    1,
+    0,
+    2.75,
+    2.75
+   ],
+   [
+    -229.520185,
+    858.203525,
+    0.9165,
+    0.4001,
+    2.4000000000000004,
+    2.0500000000000003
+   ],
+   [
+    -228.15,
+    854.15,
+    1,
+    0,
+    1.25,
+    1.25
+   ]
+  ],
+  "walk": null,
+  "collisionId": "ioa-toon-blondie-faces",
+  "stats": {
+   "meshes": 27,
+   "tris": 22659,
+   "nearTris": 6456,
+   "colliders": 524,
+   "words": 9
+  },
+  "eyes": [
+   [
+    -212.6,
+    4.2,
+    868.5
+   ],
+   [
+    -211,
+    4.28,
+    873.2
+   ],
+   [
+    -209.4,
+    4.27,
+    877.4
+   ],
+   [
+    -213.4,
+    4.41,
+    880.6
+   ],
+   [
+    -212.6,
+    4.51,
+    882.1
+   ],
+   [
+    -208.8,
+    4.31,
+    879.6
+   ],
+   [
+    -206,
+    4.28,
+    882.3
+   ],
+   [
+    -204.2,
+    4.42,
+    885.8
+   ],
+   [
+    -205.6,
+    4.29,
+    889.6
+   ],
+   [
+    -209,
+    4.28,
+    892
+   ],
+   [
+    -215.5,
+    4.17,
+    891.8
+   ],
+   [
+    -213.6,
+    4.33,
+    856.8
+   ],
+   [
+    -216.6,
+    4.35,
+    853.2
+   ],
+   [
+    -220.2,
+    4.34,
+    852.3
+   ],
+   [
+    -223.2,
+    4.3,
+    853.9
+   ],
+   [
+    -225.4,
+    4.26,
+    855
+   ],
+   [
+    -227,
+    4.23,
+    853
+   ],
+   [
+    -230.2,
+    4.24,
+    854.6
+   ],
+   [
+    -232.8,
+    4.25,
+    856
+   ],
+   [
+    -229,
+    4.27,
+    851
+   ]
+  ],
+  "replaced": null,
+  "ground": 4.29,
+  "bake": {
+   "split": 0,
+   "canvases": 20,
+   "shared": 0
+  }
+ },
+ "bounds": {
+  "min": [
+   -232.92869567871094,
+   3.9917283058166504,
+   853.1094360351562
+  ],
+  "max": [
+   -205.59913635253906,
+   14.78499984741211,
+   892.0897216796875
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

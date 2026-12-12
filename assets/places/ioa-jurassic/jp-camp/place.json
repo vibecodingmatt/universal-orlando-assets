@@ -1,0 +1,898 @@
+{
+ "version": 2,
+ "place": "jp-camp",
+ "land": "ioa-jurassic",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 2777535,
+  "glbBytes": 3761024,
+  "encoding": "gzip",
+  "gpuBytes": 12061561,
+  "kinds": {
+   "_INFO Float32": 464620,
+   "POSITION Int16 norm": 2096340,
+   "NORMAL Int8 norm": 526494,
+   "COLOR_0 Uint8 norm": 1048401,
+   "index": 4118238,
+   "_AXIS Int16 norm": 393216,
+   "_AXIS Float32": 1203216,
+   "TEXCOORD_0 Float32": 114696
+  },
+  "meshes": 17,
+  "primitives": 20,
+  "vertices": 349390,
+  "triangles": 444990,
+  "rawVertexBytes": 13061224,
+  "shaped": {
+   "ioa-jurassic-camp-rock": {
+    "normal": {
+     "blend": 0.25
+    }
+   },
+   "ioa-jurassic-camp-wood": {
+    "dropped": [
+     "info",
+     "axis"
+    ],
+    "normal": "face"
+   },
+   "ioa-jurassic-camp-posts": {
+    "dropped": [
+     "info",
+     "axis"
+    ],
+    "normal": "face"
+   },
+   "ioa-jurassic-camp-sign": {
+    "dropped": [
+     "info",
+     "axis"
+    ],
+    "normal": "face"
+   },
+   "ioa-jurassic-camp-stone": {
+    "dropped": [
+     "info"
+    ]
+   },
+   "ioa-jurassic-camp-letters": {
+    "dropped": [
+     "info",
+     "axis"
+    ]
+   },
+   "ioa-jurassic-camp-cave": {
+    "dropped": [
+     "info",
+     "axis"
+    ],
+    "normal": "face"
+   },
+   "ioa-jurassic-camp-timber": {
+    "dropped": [
+     "info"
+    ],
+    "normal": "face"
+   },
+   "ioa-jurassic-camp-net": {
+    "dropped": [
+     "info",
+     "axis"
+    ]
+   },
+   "ioa-jurassic-camp-cane": {
+    "normal": "face"
+   },
+   "ioa-jurassic-camp-lamp": {
+    "dropped": [
+     "info",
+     "axis"
+    ],
+    "normal": "face"
+   },
+   "ioa-jurassic-camp-pool": {
+    "dropped": [
+     "info",
+     "axis"
+    ],
+    "normal": "face"
+   },
+   "ioa-jurassic-camp-mounts": {
+    "dropped": [
+     "info",
+     "axis"
+    ]
+   }
+  }
+ },
+ "textures": [],
+ "collision": [
+  {
+   "id": "ioa-jurassic-camp-bridges",
+   "bounds": {
+    "min": [
+     -364.17,
+     8.69,
+     828.43
+    ],
+    "max": [
+     -332.81,
+     13.47,
+     880.66
+    ]
+   },
+   "triangles": 738,
+   "vertices": 556,
+   "nodes": 223,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 10625,
+   "decodedBytes": 18496,
+   "encoding": "gzip"
+  },
+  {
+   "id": "ioa-jurassic-camp-pool",
+   "bounds": {
+    "min": [
+     -372.56,
+     3.81,
+     813.44
+    ],
+    "max": [
+     -354.19,
+     8.08,
+     838.53
+    ]
+   },
+   "triangles": 118,
+   "vertices": 196,
+   "nodes": 31,
+   "kind": "scene",
+   "file": "collision-1.bvhz",
+   "bytes": 2388,
+   "decodedBytes": 4304,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-jurassic-camp-rock",
+   "material": "ioa-jurassic-camp-rock",
+   "branch": "archetype",
+   "archetype": "rock",
+   "normal": {
+    "blend": 0.25
+   },
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-wood",
+   "material": "ioa-jurassic-camp-wood",
+   "branch": "archetype",
+   "archetype": "wood",
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.88,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-posts",
+   "material": "ioa-jurassic-camp-posts",
+   "branch": "archetype",
+   "archetype": "posts",
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.88,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-sign",
+   "material": "ioa-jurassic-camp-sign",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-stone",
+   "material": "",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-letters",
+   "material": "ioa-jurassic-camp-letters",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-cave",
+   "material": "ioa-jurassic-camp-cave",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 1,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-timber",
+   "material": "ioa-jurassic-camp-timber",
+   "branch": "archetype",
+   "archetype": "timber",
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-net",
+   "material": "ioa-jurassic-camp-net",
+   "branch": "archetype",
+   "archetype": "net",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": true,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-rope",
+   "material": "ioa-jurassic-camp-rope",
+   "branch": "archetype",
+   "archetype": "rope",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-wrap",
+   "material": "ioa-jurassic-camp-wrap",
+   "branch": "archetype",
+   "archetype": "wrap",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-ropenet",
+   "material": "ioa-jurassic-camp-ropenet",
+   "branch": "archetype",
+   "archetype": "ropenet",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-cane",
+   "material": "ioa-jurassic-camp-cane",
+   "branch": "archetype",
+   "archetype": "cane",
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-lamp",
+   "material": "ioa-jurassic-camp-lamp",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0.1,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-pool",
+   "material": "ioa-jurassic-camp-pool",
+   "branch": "archetype",
+   "archetype": "pool",
+   "normal": "face",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.22,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-mounts",
+   "material": "ioa-jurassic-camp-mounts",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.42,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-camp-wet",
+   "material": "ioa-jurassic-camp-wet",
+   "branch": "archetype",
+   "archetype": "wet",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.1,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": true,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   },
+   "renderOrder": 2
+  }
+ ],
+ "extra": {
+  "replaced": [
+   "l-370_823",
+   "l-357_802",
+   "r17295544",
+   "w186696511",
+   "w186696514",
+   "w186696517",
+   "w186696539",
+   "w186696533"
+  ],
+  "triangles": 444990,
+  "stats": {
+   "rock": 212350,
+   "wood": 4836,
+   "posts": 50,
+   "sign": 3960,
+   "stone": 41248,
+   "letters": 4356,
+   "cave": 240,
+   "timber": 155832,
+   "net": 130,
+   "rope": 10608,
+   "wrap": 3316,
+   "ropenet": 3736,
+   "cane": 948,
+   "lamp": 692,
+   "planks": 611,
+   "platforms": 5,
+   "spans": 7,
+   "sprayers": 8,
+   "edgeStones": 51,
+   "cannons": 3,
+   "fallLipY": 9.25,
+   "streakRows": 33,
+   "streakTris": 384,
+   "pool": 50,
+   "mounts": 1984,
+   "wet": 384,
+   "cut": 1,
+   "collided": 738,
+   "poolCollided": 118,
+   "rocks": 55,
+   "blocks": 1194,
+   "shakes": 4980,
+   "houses": 5
+  },
+  "S": [
+   -0.20803,
+   0,
+   0.97812
+  ],
+  "cuts": [
+   {
+    "id": "8.6k-c-pool",
+    "bounds": [
+     -372.961,
+     813.282,
+     -350.161,
+     838.546
+    ],
+    "ring": [
+     -372.461,
+     831.003,
+     -371.178,
+     830.953,
+     -369.345,
+     830.362,
+     -369.313,
+     829.708,
+     -369.682,
+     828.998,
+     -370.846,
+     828.738,
+     -369.939,
+     826.903,
+     -365.953,
+     826.664,
+     -364.823,
+     825.483,
+     -363.989,
+     822.683,
+     -365.166,
+     820.64,
+     -365.39,
+     820.428,
+     -364.966,
+     819.5,
+     -362.725,
+     817.259,
+     -359.316,
+     814.149,
+     -356.72,
+     813.782,
+     -357.212,
+     814.467,
+     -358.209,
+     816.491,
+     -359.263,
+     818.248,
+     -359.671,
+     819.808,
+     -360.088,
+     821.424,
+     -359.827,
+     822.267,
+     -358.853,
+     823.578,
+     -357.801,
+     824.901,
+     -357.285,
+     825.545,
+     -356.348,
+     826.158,
+     -355.519,
+     826.993,
+     -354.926,
+     828.036,
+     -353.554,
+     827.776,
+     -352.763,
+     828.178,
+     -351.716,
+     828.315,
+     -350.904,
+     828.407,
+     -350.661,
+     828.973,
+     -352.22,
+     829.443,
+     -353.337,
+     829.76,
+     -354.582,
+     830.342,
+     -355.183,
+     831.126,
+     -355.451,
+     832.045,
+     -355.346,
+     832.865,
+     -355.017,
+     833.919,
+     -353.641,
+     834.833,
+     -352.734,
+     835.789,
+     -354.117,
+     836.371,
+     -353.487,
+     838.046,
+     -355.092,
+     838.006,
+     -359.368,
+     834.899,
+     -361.531,
+     834.713,
+     -363.286,
+     835.393,
+     -367.568,
+     836.395,
+     -370.605,
+     837.037,
+     -372.086,
+     835.192,
+     -371.873,
+     833.287
+    ],
+    "ceilingY": 4.25,
+    "maxS": 8
+   }
+  ]
+ },
+ "bounds": {
+  "min": [
+   -395.4792175292969,
+   1.319265365600586,
+   794.0763549804688
+  ],
+  "max": [
+   -332.6767272949219,
+   18.579999923706055,
+   885.38818359375
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

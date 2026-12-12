@@ -1,0 +1,623 @@
+{
+ "version": 2,
+ "place": "jp-ra-show",
+ "land": "ioa-jurassic",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 128543,
+  "glbBytes": 271564,
+  "encoding": "gzip",
+  "gpuBytes": 860448,
+  "kinds": {
+   "_INFO Float32": 22356,
+   "POSITION Int16 norm": 186522,
+   "NORMAL Int8 norm": 93261,
+   "COLOR_0 Uint8 norm": 93261,
+   "index": 103182,
+   "_INFO Uint16 norm": 175344
+  },
+  "meshes": 11,
+  "primitives": 11,
+  "vertices": 31087,
+  "triangles": 17197,
+  "rawVertexBytes": 1492176
+ },
+ "textures": [],
+ "collision": [
+  {
+   "id": "ioa-jurassic-ra-show",
+   "bounds": {
+    "min": [
+     -513.87,
+     1.21,
+     848.03
+    ],
+    "max": [
+     -454.52,
+     45.77,
+     950.93
+    ]
+   },
+   "triangles": 14352,
+   "vertices": 7718,
+   "nodes": 4049,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 148815,
+   "decodedBytes": 308552,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-jp-show-walls",
+   "material": "ioa-jp-show-wall",
+   "branch": "archetype",
+   "archetype": "walls",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jp-show-band",
+   "material": "ioa-jp-show-band",
+   "branch": "archetype",
+   "archetype": "band",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jp-show-roofs",
+   "material": "ioa-jp-show-roof",
+   "branch": "archetype",
+   "archetype": "roofs",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jp-show-metal",
+   "material": "ioa-jp-show-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0.1,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jp-show-tunnel",
+   "material": "ioa-jp-show-tunnel",
+   "branch": "archetype",
+   "archetype": "tunnel",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 0.1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jp-show-rails",
+   "material": "ioa-jp-show-rails",
+   "branch": "archetype",
+   "archetype": "rails",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jp-show-rock",
+   "material": "ioa-jp-show-rock",
+   "branch": "archetype",
+   "archetype": "rock",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jp-show-falls",
+   "material": "ioa-jp-show-falls",
+   "branch": "archetype",
+   "archetype": "falls",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.3,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jp-show-foam",
+   "material": "ioa-jp-show-foam",
+   "branch": "archetype",
+   "archetype": "foam",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jp-show-flow",
+   "material": "ioa-jp-show-flow",
+   "branch": "archetype",
+   "archetype": "flow",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 0.08,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jp-show-door",
+   "material": "ioa-jp-show-door",
+   "branch": "archetype",
+   "archetype": "door",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {
+  "replaced": [
+   "r17295623",
+   "r17295627",
+   "r17295628",
+   "r17295629",
+   "r17295630",
+   "r17295631"
+  ],
+  "triangles": 17197,
+  "stats": {
+   "walls": 807,
+   "band": 4,
+   "roofs": 179,
+   "metal": 12,
+   "tunnel": 993,
+   "rails": 580,
+   "rock": 13318,
+   "falls": 80,
+   "foam": 1136,
+   "flow": 56,
+   "door": 32
+  },
+  "frame": {
+   "o": [
+    -488.2,
+    937
+   ],
+   "d": [
+    0.57574,
+    -0.81763
+   ],
+   "n": [
+    0.81763,
+    0.57574
+   ]
+  },
+  "band": {
+   "p0": [
+    -468.269,
+    905.048
+   ],
+   "p1": [
+    -465.244,
+    907.178
+   ],
+   "n": [
+    0.5757,
+    -0.8176
+   ],
+   "y0": 14.048,
+   "y1": 41.042
+  },
+  "cuts": [
+   {
+    "id": "8.6h-tube",
+    "bounds": [
+     -475.26,
+     892.26,
+     -454.8,
+     915.94
+    ],
+    "ring": [
+     -475.26,
+     910.64,
+     -462.32,
+     892.26,
+     -454.8,
+     897.56,
+     -467.74,
+     915.94
+    ],
+    "ceilingY": 1.314,
+    "maxS": 8
+   },
+   {
+    "id": "8.6h-rock-0",
+    "bounds": [
+     -472.68,
+     874.71,
+     -464.39,
+     886.47
+    ],
+    "ring": [
+     -471.45,
+     884.03,
+     -472.68,
+     883.17,
+     -466.72,
+     874.71,
+     -464.39,
+     876.35,
+     -466.12,
+     878.8,
+     -465.5,
+     879.23,
+     -467.66,
+     882.3,
+     -467.05,
+     882.73,
+     -469.12,
+     885.67,
+     -470.35,
+     884.81,
+     -469.82,
+     885.37,
+     -470.6,
+     886.47,
+     -472.31,
+     885.26
+    ],
+    "ceilingY": 2.114,
+    "maxS": 8
+   },
+   {
+    "id": "8.6h-rock-1",
+    "bounds": [
+     -479.59,
+     885.81,
+     -464.69,
+     901.1
+    ],
+    "ring": [
+     -474.92,
+     886.36,
+     -474.31,
+     886.79,
+     -473.88,
+     886.18,
+     -473.26,
+     886.61,
+     -472.83,
+     886,
+     -472.22,
+     886.43,
+     -471.79,
+     885.81,
+     -470.56,
+     886.68,
+     -470.13,
+     886.07,
+     -469.03,
+     886.84,
+     -470.32,
+     888.68,
+     -469.71,
+     889.11,
+     -470.14,
+     889.73,
+     -469.53,
+     890.16,
+     -470.39,
+     891.39,
+     -469.78,
+     891.82,
+     -470.99,
+     893.53,
+     -471.6,
+     893.1,
+     -472.46,
+     894.33,
+     -473.16,
+     894.02,
+     -471.94,
+     894.88,
+     -472.24,
+     895.58,
+     -470.52,
+     893.13,
+     -469.29,
+     893.99,
+     -468.86,
+     893.38,
+     -467.76,
+     894.16,
+     -468.19,
+     894.77,
+     -467.57,
+     895.2,
+     -468.01,
+     895.82,
+     -467.27,
+     896.33,
+     -466.84,
+     895.72,
+     -466.22,
+     896.15,
+     -465.79,
+     895.54,
+     -464.69,
+     896.32,
+     -468.06,
+     901.1,
+     -479.59,
+     892.98
+    ],
+    "ceilingY": 2.114,
+    "maxS": 8
+   }
+  ]
+ },
+ "bounds": {
+  "min": [
+   -513.8629760742188,
+   1.2139999866485596,
+   848.0390014648438
+  ],
+  "max": [
+   -440.5314636230469,
+   45.768001556396484,
+   950.9240112304688
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

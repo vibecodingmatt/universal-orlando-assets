@@ -1,0 +1,1283 @@
+{
+ "version": 2,
+ "place": "poe-defotos",
+ "land": "ioa-poe",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 655880,
+  "glbBytes": 870436,
+  "encoding": "gzip",
+  "gpuBytes": 1927048,
+  "kinds": {
+   "POSITION Int16 norm": 571008,
+   "NORMAL Int8 norm": 285504,
+   "COLOR_0 Uint8 norm": 285504,
+   "index": 212934,
+   "TEXCOORD_0 Uint16 norm": 640,
+   "TEXCOORD_0 Float32": 360,
+   "_RIM Uint16 norm": 90
+  },
+  "meshes": 22,
+  "primitives": 23,
+  "vertices": 95168,
+  "triangles": 35489,
+  "rawVertexBytes": 3427868
+ },
+ "textures": [
+  {
+   "id": "ioa-poe-defotos-banner-color",
+   "file": "ioa-poe-defotos-banner-color.ktx2",
+   "top": {
+    "file": "ioa-poe-defotos-banner-color.top.ktx2",
+    "bytes": 393,
+    "width": 64,
+    "height": 256
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 4.11,
+   "upShare": 0,
+   "srcW": 64,
+   "srcH": 256,
+   "width": 64,
+   "height": 256,
+   "pxPerM": 143,
+   "srcPxPerM": 143.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 1083,
+   "gpu": {
+    "desktop": 21904,
+    "phone": 5520,
+    "astc4": 5520,
+    "etc2": 2760
+   }
+  },
+  {
+   "id": "ioa-poe-defotos-shop-color",
+   "file": "ioa-poe-defotos-shop-color.ktx2",
+   "top": {
+    "file": "ioa-poe-defotos-shop-color.top.ktx2",
+    "bytes": 5245,
+    "width": 512,
+    "height": 384
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.72,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 384,
+   "width": 512,
+   "height": 384,
+   "pxPerM": 167,
+   "srcPxPerM": 167.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 6757,
+   "gpu": {
+    "desktop": 262192,
+    "phone": 65584,
+    "astc4": 65584,
+    "etc2": 32792
+   }
+  },
+  {
+   "id": "ioa-poe-defotos-frame-color",
+   "file": "ioa-poe-defotos-frame-color.ktx2",
+   "top": {
+    "file": "ioa-poe-defotos-frame-color.top.ktx2",
+    "bytes": 15400,
+    "width": 520,
+    "height": 576
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.67,
+   "upShare": 0,
+   "srcW": 518,
+   "srcH": 579,
+   "width": 520,
+   "height": 576,
+   "pxPerM": 161,
+   "srcPxPerM": 159.9,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 14169,
+   "gpu": {
+    "desktop": 399920,
+    "phone": 100400,
+    "astc4": 100400,
+    "etc2": 100400
+   }
+  },
+  {
+   "id": "ioa-poe-defotos-leaf-color",
+   "file": "ioa-poe-defotos-leaf-color.ktx2",
+   "top": {
+    "file": "ioa-poe-defotos-leaf-color.top.ktx2",
+    "bytes": 5021,
+    "width": 256,
+    "height": 768
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.7,
+   "upShare": 0.02,
+   "srcW": 256,
+   "srcH": 768,
+   "width": 256,
+   "height": 768,
+   "pxPerM": 434,
+   "srcPxPerM": 434.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 5600,
+   "gpu": {
+    "desktop": 262192,
+    "phone": 65584,
+    "astc4": 65584,
+    "etc2": 32792
+   }
+  },
+  {
+   "id": "ioa-poe-defotos-board-color",
+   "file": "ioa-poe-defotos-board-color.ktx2",
+   "top": {
+    "file": "ioa-poe-defotos-board-color.top.ktx2",
+    "bytes": 53108,
+    "width": 1024,
+    "height": 424
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.03,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 420,
+   "width": 1024,
+   "height": 424,
+   "pxPerM": 432,
+   "srcPxPerM": 432.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 45408,
+   "gpu": {
+    "desktop": 580048,
+    "phone": 145872,
+    "astc4": 145872,
+    "etc2": 145872
+   }
+  },
+  {
+   "id": "ioa-poe-defotos-disc-color",
+   "file": "ioa-poe-defotos-disc-color.ktx2",
+   "top": {
+    "file": "ioa-poe-defotos-disc-color.top.ktx2",
+    "bytes": 10882,
+    "width": 176,
+    "height": 176
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.66,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 512,
+   "width": 176,
+   "height": 176,
+   "pxPerM": 251,
+   "srcPxPerM": 731.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 7541,
+   "gpu": {
+    "desktop": 41472,
+    "phone": 10496,
+    "astc4": 10496,
+    "etc2": 10496
+   }
+  },
+  {
+   "id": "ioa-poe-defotos-medallion-color",
+   "file": "ioa-poe-defotos-medallion-color.ktx2",
+   "top": {
+    "file": "ioa-poe-defotos-medallion-color.top.ktx2",
+    "bytes": 16471,
+    "width": 512,
+    "height": 512
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 3.43,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 512,
+   "width": 512,
+   "height": 512,
+   "pxPerM": 410,
+   "srcPxPerM": 409.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 17132,
+   "gpu": {
+    "desktop": 349552,
+    "phone": 87408,
+    "astc4": 87408,
+    "etc2": 87408
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-poe-defotos",
+   "bounds": {
+    "min": [
+     73.99,
+     1.4,
+     593.4
+    ],
+    "max": [
+     88.72,
+     8.8,
+     615.9
+    ]
+   },
+   "triangles": 395,
+   "vertices": 277,
+   "nodes": 121,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 4918,
+   "decodedBytes": 9808,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-poe-defotos--rock--rock-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "rock",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos--paint--paint-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos--stucco--stucco-far",
+   "material": "ioa-poe-stucco-stucco-smooth",
+   "branch": "archetype",
+   "archetype": "stucco",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos--tile--tile-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "tile",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos--membrane--membrane-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "membrane",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos--wood--wood-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "wood",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos--brick--brick-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "brick",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos--iron--iron-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "iron",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0.35,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos--paint--paint-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos--ioa-poe-defotos-window--ioa-poe-defotos-window-near",
+   "material": "ioa-poe-defotos-window",
+   "branch": "archetype",
+   "archetype": "ioa-poe-defotos-window",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.15,
+    "metalness": 0.2,
+    "color": "#22282b",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos--wood--wood-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "wood",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos-banner-near",
+   "material": "ioa-poe-defotos-banner",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-poe-defotos-banner-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos--ioa-poe-defotos-shopglass--ioa-poe-defotos-shopglass-near",
+   "material": "ioa-poe-defotos-shopglass",
+   "branch": "archetype",
+   "archetype": "ioa-poe-defotos-shopglass",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#1c1a17",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos--ioa-poe-defotos-shop--shop-near",
+   "material": "ioa-poe-defotos-shop",
+   "branch": "look",
+   "archetype": "ioa-poe-defotos-shop",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-poe-defotos-shop-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos-frame-near",
+   "material": "ioa-poe-defotos-frame",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-poe-defotos-frame-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos-leaf-near",
+   "material": "ioa-poe-defotos-leaf",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-poe-defotos-leaf-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos-board-near",
+   "material": "ioa-poe-defotos-board",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-poe-defotos-board-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos-disc-near",
+   "material": "ioa-poe-defotos-disc",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0.2,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-poe-defotos-disc-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos--brick--brick-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "brick",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos-medallion-near",
+   "material": "ioa-poe-defotos-medallion",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0.25,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-poe-defotos-medallion-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-defotos--ioa-poe-defotos-lantern--lantern-near",
+   "material": "ioa-poe-defotos-lantern",
+   "branch": "archetype",
+   "archetype": "ioa-poe-defotos-lantern",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.3,
+    "metalness": 0,
+    "color": "#b7a27c",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-brick-defotos",
+   "material": "ioa-poe-brick-patch",
+   "branch": "archetype",
+   "archetype": "brick",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 1,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true,
+     "polygonOffset": [
+      -1,
+      -4
+     ]
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   83.02,
+   603.28
+  ],
+  "nearM": 230,
+  "nearPhoneM": 120,
+  "sets": {
+   "ioa-poe-defotos-far": [
+    "ioa-poe-defotos--rock--rock-far",
+    "ioa-poe-defotos--paint--paint-far",
+    "ioa-poe-defotos--stucco--stucco-far",
+    "ioa-poe-defotos--tile--tile-far",
+    "ioa-poe-defotos--membrane--membrane-far",
+    "ioa-poe-defotos--wood--wood-far",
+    "ioa-poe-defotos--brick--brick-far"
+   ],
+   "ioa-poe-defotos-near": [
+    "ioa-poe-defotos--iron--iron-near",
+    "ioa-poe-defotos--paint--paint-near",
+    "ioa-poe-defotos--ioa-poe-defotos-window--ioa-poe-defotos-window-near",
+    "ioa-poe-defotos--wood--wood-near",
+    "ioa-poe-defotos-banner-near",
+    "ioa-poe-defotos--ioa-poe-defotos-shopglass--ioa-poe-defotos-shopglass-near",
+    "ioa-poe-defotos--ioa-poe-defotos-shop--shop-near",
+    "ioa-poe-defotos-frame-near",
+    "ioa-poe-defotos-leaf-near",
+    "ioa-poe-defotos-board-near",
+    "ioa-poe-defotos-disc-near",
+    "ioa-poe-defotos--brick--brick-near",
+    "ioa-poe-defotos-medallion-near",
+    "ioa-poe-defotos--ioa-poe-defotos-lantern--lantern-near",
+    "ioa-poe-brick-defotos"
+   ]
+  },
+  "collisionId": "ioa-poe-defotos",
+  "stats": {
+   "meshes": 21,
+   "tris": 35423,
+   "nearTris": 3320,
+   "farTris": 32103,
+   "colliders": 18,
+   "masses": 3,
+   "signs": 2,
+   "lamps": 2
+  },
+  "pools": null,
+  "closes": [
+   [
+    80.33,
+    614.94,
+    0.9957709841286342,
+    0.09187027357905984,
+    1.3499999999999999,
+    1.05
+   ],
+   [
+    81.23,
+    614.2,
+    0.665972205669017,
+    0.7459765554468482,
+    0.7,
+    0.62
+   ],
+   [
+    81.81363235558058,
+    610.2180376415726,
+    1,
+    0,
+    0.42000000000000004,
+    0.42000000000000004
+   ],
+   [
+    82.4318723555806,
+    609.8468176415726,
+    1,
+    0,
+    0.38,
+    0.38
+   ],
+   [
+    86.859764,
+    598.044292,
+    0.5094,
+    -0.8606,
+    0.51,
+    0.525
+   ],
+   [
+    84.36300800000001,
+    602.144608,
+    0.5094,
+    -0.8606,
+    0.47,
+    0.47500000000000003
+   ],
+   [
+    85.417466,
+    600.363166,
+    0.5094,
+    -0.8606,
+    0.40000000000000024,
+    0.47500000000000003
+   ],
+   [
+    86.780111,
+    598.061061,
+    0.5094,
+    -0.8606,
+    0.3750000000000001,
+    0.47500000000000003
+   ],
+   [
+    87.83711600000001,
+    596.275316,
+    0.5094,
+    -0.8606,
+    0.5000000000000001,
+    0.47500000000000003
+   ],
+   [
+    85.625971,
+    601.5324909999999,
+    0.5094,
+    -0.8606,
+    0.8,
+    0.45
+   ],
+   [
+    88.158891,
+    597.744111,
+    0.5094,
+    -0.8606,
+    1.1,
+    0.25
+   ]
+  ],
+  "marks": {
+   "sign": {
+    "p": [
+     80.859638,
+     5.9399999999999995,
+     611.929676
+    ],
+    "n": [
+     0.9039,
+     0.4278
+    ],
+    "u": [
+     -0.4278,
+     0.9039
+    ]
+   },
+   "disc": {
+    "p": [
+     80.485589,
+     6.44,
+     612.8368879999999
+    ],
+    "n": [
+     0.9039,
+     0.4278
+    ],
+    "u": [
+     -0.4278,
+     0.9039
+    ]
+   },
+   "door": {
+    "p": [
+     80.48,
+     4.08,
+     611.75
+    ],
+    "n": [
+     0.9039,
+     0.4278
+    ],
+    "u": [
+     -0.4278,
+     0.9039
+    ]
+   },
+   "medallion": {
+    "p": [
+     86.40206300000001,
+     5.49,
+     599.3770989999999
+    ],
+    "n": [
+     0.8606,
+     0.5094
+    ],
+    "u": [
+     0.5094,
+     -0.8606
+    ]
+   },
+   "brickArch": {
+    "p": [
+     86.10515600000001,
+     4.17,
+     599.2013559999999
+    ],
+    "n": [
+     0.8606,
+     0.5094
+    ],
+    "u": [
+     0.5094,
+     -0.8606
+    ]
+   }
+  },
+  "moving": {},
+  "walk": null,
+  "ledges": {
+   "cells": 1475,
+   "ledges": 3800,
+   "b64": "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"
+  },
+  "chunk": "defotos",
+  "surface": {
+   "patches": 1,
+   "estPatches": 1,
+   "photoPatches": 0,
+   "missedPhoto": [],
+   "cells": 1457,
+   "overflow": 4251
+  },
+  "bake": {
+   "canvases": 7,
+   "shared": 0
+  },
+  "art": [
+   "ioa-poe-defotos-shop",
+   "ioa-poe-defotos-frame",
+   "ioa-poe-defotos-leaf",
+   "ioa-poe-defotos-medallion"
+  ]
+ },
+ "bounds": {
+  "min": [
+   73.93000030517578,
+   1.409999966621399,
+   593.3367309570312
+  ],
+  "max": [
+   88.78547668457031,
+   16.378000259399414,
+   616.0672607421875
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}
