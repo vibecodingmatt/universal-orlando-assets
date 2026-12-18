@@ -1,0 +1,343 @@
+{
+ "version": 2,
+ "place": "poe-windmill",
+ "land": "ioa-poe",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 97856,
+  "glbBytes": 151932,
+  "encoding": "gzip",
+  "gpuBytes": 394596,
+  "kinds": {
+   "POSITION Int16 norm": 90168,
+   "NORMAL Int8 norm": 45084,
+   "COLOR_0 Uint8 norm": 45084,
+   "index": 124092
+  },
+  "meshes": 7,
+  "primitives": 7,
+  "vertices": 15028,
+  "triangles": 20682,
+  "rawVertexBytes": 541008
+ },
+ "textures": [],
+ "collision": [
+  {
+   "id": "ioa-poe-windmill",
+   "bounds": {
+    "min": [
+     42.18,
+     1.56,
+     617.11
+    ],
+    "max": [
+     48.48,
+     4.82,
+     623.13
+    ]
+   },
+   "triangles": 512,
+   "vertices": 288,
+   "nodes": 139,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 6090,
+   "decodedBytes": 11216,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-poe-windmill--wood--wood-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "wood",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-windmill--paint--paint-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.72,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-windmill--stone--stone-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "stone",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-windmill--water--water-far",
+   "material": "ioa-poe-windmill-water",
+   "branch": "archetype",
+   "archetype": "water",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.16,
+    "metalness": 0,
+    "color": "#2c3b36",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-windmill--rock--rock-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "rock",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-windmill--paint--paint-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.72,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-windmill--wood--wood-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "wood",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   45.3,
+   618.85
+  ],
+  "nearM": 180,
+  "nearPhoneM": 100,
+  "sets": {
+   "ioa-poe-windmill-far": [
+    "ioa-poe-windmill--wood--wood-far",
+    "ioa-poe-windmill--paint--paint-far",
+    "ioa-poe-windmill--stone--stone-far",
+    "ioa-poe-windmill--water--water-far",
+    "ioa-poe-windmill--rock--rock-far"
+   ],
+   "ioa-poe-windmill-near": [
+    "ioa-poe-windmill--paint--paint-near",
+    "ioa-poe-windmill--wood--wood-near"
+   ]
+  },
+  "collisionId": "ioa-poe-windmill",
+  "stats": {
+   "meshes": 10,
+   "tris": 21610,
+   "nearTris": 2424,
+   "farTris": 18258,
+   "rotorTris": 928,
+   "colliders": 15,
+   "shells": 3,
+   "poles": 20,
+   "rocks": 6,
+   "streams": 12
+  },
+  "pools": null,
+  "closes": [],
+  "marks": null,
+  "moving": {
+   "ioa-poe-windmill-sails": "ioa-poe-windmill",
+   "ioa-poe-windmill-water": "ioa-poe-windmill-near"
+  },
+  "walk": null,
+  "bake": {
+   "canvases": 0,
+   "shared": 0
+  },
+  "art": []
+ },
+ "bounds": {
+  "min": [
+   41.9739990234375,
+   1.6319999694824219,
+   607.7060546875
+  ],
+  "max": [
+   50.18299865722656,
+   16.212963104248047,
+   623.2960205078125
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

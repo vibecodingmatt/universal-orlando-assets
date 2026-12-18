@@ -1,0 +1,194 @@
+{
+ "version": 2,
+ "place": "skull-show",
+ "land": "ioa-skull",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 11982,
+  "glbBytes": 28984,
+  "encoding": "gzip",
+  "gpuBytes": 104892,
+  "kinds": {
+   "_INFO Float32": 32232,
+   "POSITION Int16 norm": 16116,
+   "NORMAL Int16 norm": 16116,
+   "COLOR_0 Uint16 norm": 16116,
+   "index": 8196
+  },
+  "meshes": 3,
+  "primitives": 3,
+  "vertices": 2686,
+  "triangles": 1366,
+  "rawVertexBytes": 128928
+ },
+ "textures": [],
+ "collision": [
+  {
+   "id": "ioa-skull-show",
+   "bounds": {
+    "min": [
+     -438.09,
+     3.21,
+     923.09
+    ],
+    "max": [
+     -324.42,
+     26.24,
+     1001.11
+    ]
+   },
+   "triangles": 1366,
+   "vertices": 1012,
+   "nodes": 407,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 17614,
+   "decodedBytes": 33616,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-skull-show-walls",
+   "material": "ioa-skull-show-wall",
+   "branch": "archetype",
+   "archetype": "wall",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-skull-show-roofs",
+   "material": "ioa-skull-show-roof",
+   "branch": "archetype",
+   "archetype": "roof",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-skull-show-scenic",
+   "material": "ioa-skull-show-scenic",
+   "branch": "archetype",
+   "archetype": "scenic",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -410,
+   990
+  ],
+  "coverR": 12,
+  "closes": [],
+  "stats": {
+   "triangles": 1366
+  },
+  "parts": 6,
+  "triangles": 1366,
+  "replaced": [
+   "r17295434",
+   "r17295435",
+   "r17295436",
+   "r17295437",
+   "r17295438",
+   "r17295439"
+  ]
+ },
+ "bounds": {
+  "min": [
+   -438.08099365234375,
+   3.2139999866485596,
+   923.0989990234375
+  ],
+  "max": [
+   -324.4219970703125,
+   26.236000061035156,
+   1001.1010131835938
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

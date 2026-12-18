@@ -1,0 +1,144 @@
+{
+ "version": 2,
+ "place": "vb-lifts",
+ "land": "volcano-bay",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 244468,
+  "glbBytes": 502520,
+  "encoding": "gzip",
+  "gpuBytes": 1889610,
+  "kinds": {
+   "POSITION Int16 norm": 528864,
+   "COLOR_0 Uint8 norm": 264432,
+   "index": 440658,
+   "NORMAL Int8 norm": 126792
+  },
+  "meshes": 2,
+  "primitives": 2,
+  "vertices": 88144,
+  "triangles": 73443,
+  "rawVertexBytes": 2622624,
+  "shaped": {
+   "vb-lift-steel": {
+    "normal": "face"
+   }
+  }
+ },
+ "textures": [],
+ "collision": [
+  {
+   "id": "vb-lifts",
+   "bounds": {
+    "min": [
+     -533.18,
+     8.25,
+     1666.93
+    ],
+    "max": [
+     -422.99,
+     34.16,
+     1962.67
+    ]
+   },
+   "triangles": 518,
+   "vertices": 524,
+   "nodes": 141,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 6658,
+   "decodedBytes": 14152,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "vb-lift-steel",
+   "material": "vb-lift-steel",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.79,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": true,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "vb-lift-paint",
+   "material": "vb-lift-paint",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.27,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {},
+ "bounds": {
+  "min": [
+   -535.354736328125,
+   8.260000228881836,
+   1648.760009765625
+  ],
+  "max": [
+   -384.54351806640625,
+   49.900001525878906,
+   1981.5201416015625
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

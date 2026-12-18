@@ -1,0 +1,899 @@
+{
+ "version": 2,
+ "place": "poe-exit",
+ "land": "ioa-poe",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 570974,
+  "glbBytes": 738176,
+  "encoding": "gzip",
+  "gpuBytes": 1616090,
+  "kinds": {
+   "POSITION Int16 norm": 332418,
+   "NORMAL Int8 norm": 166209,
+   "COLOR_0 Uint8 norm": 166209,
+   "index": 258648,
+   "TEXCOORD_0 Uint16 norm": 908,
+   "TEXCOORD_0 Float32": 359280
+  },
+  "meshes": 18,
+  "primitives": 18,
+  "vertices": 55403,
+  "triangles": 43108,
+  "rawVertexBytes": 2355604
+ },
+ "textures": [
+  {
+   "id": "ioa-exit-ww-sign-color",
+   "file": "ioa-exit-ww-sign-color.ktx2",
+   "top": {
+    "file": "ioa-exit-ww-sign-color.top.ktx2",
+    "bytes": 6312,
+    "width": 512,
+    "height": 128
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.43,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 128,
+   "width": 512,
+   "height": 128,
+   "pxPerM": 171,
+   "srcPxPerM": 170.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 7647,
+   "gpu": {
+    "desktop": 87440,
+    "phone": 21904,
+    "astc4": 21904,
+    "etc2": 10952
+   }
+  },
+  {
+   "id": "ioa-exit-pp-disc-color",
+   "file": "ioa-exit-pp-disc-color.ktx2",
+   "top": {
+    "file": "ioa-exit-pp-disc-color.top.ktx2",
+    "bytes": 8181,
+    "width": 256,
+    "height": 256
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.68,
+   "upShare": 0,
+   "srcW": 256,
+   "srcH": 256,
+   "width": 256,
+   "height": 256,
+   "pxPerM": 207,
+   "srcPxPerM": 206.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 10617,
+   "gpu": {
+    "desktop": 87408,
+    "phone": 21872,
+    "astc4": 21872,
+    "etc2": 21872
+   }
+  },
+  {
+   "id": "ioa-exit-green-sign-color",
+   "file": "ioa-exit-green-sign-color.ktx2",
+   "top": {
+    "file": "ioa-exit-green-sign-color.top.ktx2",
+    "bytes": 6274,
+    "width": 256,
+    "height": 256
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 4.67,
+   "upShare": 0,
+   "srcW": 256,
+   "srcH": 256,
+   "width": 256,
+   "height": 256,
+   "pxPerM": 171,
+   "srcPxPerM": 170.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 10299,
+   "gpu": {
+    "desktop": 87408,
+    "phone": 21872,
+    "astc4": 21872,
+    "etc2": 21872
+   }
+  },
+  {
+   "id": "ioa-exit-pp-sign-color",
+   "file": "ioa-exit-pp-sign-color.ktx2",
+   "top": {
+    "file": "ioa-exit-pp-sign-color.top.ktx2",
+    "bytes": 5024,
+    "width": 512,
+    "height": 160
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.26,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 160,
+   "width": 512,
+   "height": 160,
+   "pxPerM": 320,
+   "srcPxPerM": 320,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 8782,
+   "gpu": {
+    "desktop": 109392,
+    "phone": 27472,
+    "astc4": 27472,
+    "etc2": 13736
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-exit-flanks",
+   "bounds": {
+    "min": [
+     93.27,
+     1.03,
+     659.65
+    ],
+    "max": [
+     156.06,
+     13.4,
+     685.65
+    ]
+   },
+   "triangles": 356,
+   "vertices": 251,
+   "nodes": 99,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 4424,
+   "decodedBytes": 8560,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-exit-flanks--stucco--stucco-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "stucco",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks--tile--tile-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "tile",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks--paint--paint-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks--membrane--membrane-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "membrane",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks--wood--wood-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "wood",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks--iron--iron-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "iron",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0.35,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks--paint--paint-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks-ww-sign-near",
+   "material": "ioa-exit-ww-sign",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-exit-ww-sign-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks--ioa-exit-flanks-window--ioa-exit-flanks-window-near",
+   "material": "ioa-exit-flanks-window",
+   "branch": "archetype",
+   "archetype": "ioa-exit-flanks-window",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.15,
+    "metalness": 0.2,
+    "color": "#22282b",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks--wood--wood-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "wood",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks--glass--glass-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.15,
+    "metalness": 0.2,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks--stone--stone-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "stone",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks--stucco--stucco-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "stucco",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks-pp-disc-near",
+   "material": "ioa-exit-pp-disc",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-exit-pp-disc-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks-green-sign-near",
+   "material": "ioa-exit-green-sign",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-exit-green-sign-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks-pp-sign-near",
+   "material": "ioa-exit-pp-sign",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-exit-pp-sign-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks--ioa-exit-flanks-lantern--lantern-near",
+   "material": "ioa-exit-flanks-lantern",
+   "branch": "archetype",
+   "archetype": "ioa-exit-flanks-lantern",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.3,
+    "metalness": 0,
+    "color": "#b7a27c",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-exit-flanks--stone--stone-farOnly",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "stone",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   124,
+   668
+  ],
+  "nearM": 230,
+  "nearPhoneM": 120,
+  "sets": {
+   "ioa-exit-flanks-far": [
+    "ioa-exit-flanks--stucco--stucco-far",
+    "ioa-exit-flanks--tile--tile-far",
+    "ioa-exit-flanks--paint--paint-far",
+    "ioa-exit-flanks--membrane--membrane-far",
+    "ioa-exit-flanks--wood--wood-far"
+   ],
+   "ioa-exit-flanks-near": [
+    "ioa-exit-flanks--iron--iron-near",
+    "ioa-exit-flanks--paint--paint-near",
+    "ioa-exit-flanks-ww-sign-near",
+    "ioa-exit-flanks--ioa-exit-flanks-window--ioa-exit-flanks-window-near",
+    "ioa-exit-flanks--wood--wood-near",
+    "ioa-exit-flanks--glass--glass-near",
+    "ioa-exit-flanks--stone--stone-near",
+    "ioa-exit-flanks--stucco--stucco-near",
+    "ioa-exit-flanks-pp-disc-near",
+    "ioa-exit-flanks-green-sign-near",
+    "ioa-exit-flanks-pp-sign-near",
+    "ioa-exit-flanks--ioa-exit-flanks-lantern--lantern-near"
+   ],
+   "ioa-exit-flanks-faronly": [
+    "ioa-exit-flanks--stone--stone-farOnly"
+   ]
+  },
+  "collisionId": "ioa-exit-flanks",
+  "stats": {
+   "meshes": 18,
+   "tris": 43108,
+   "nearTris": 41320,
+   "farTris": 1788,
+   "colliders": 19,
+   "masses": 11,
+   "blocks": 625,
+   "lamps": 6
+  },
+  "pools": {
+   "name": "ioa-exit-flanks-pools",
+   "spots": [
+    [
+     106.76947784423828,
+     1.7846240997314453,
+     661.3048706054688,
+     2.299999952316284
+    ],
+    [
+     114.90992736816406,
+     1.7616103887557983,
+     664.6612548828125,
+     2.299999952316284
+    ],
+    [
+     140.6325225830078,
+     1.7211893796920776,
+     667.42333984375,
+     2.299999952316284
+    ],
+    [
+     141.04283142089844,
+     1.7053104639053345,
+     669.889404296875,
+     2.299999952316284
+    ],
+    [
+     151.64825439453125,
+     1.70986807346344,
+     669.263916015625,
+     2.299999952316284
+    ],
+    [
+     132.47000122070312,
+     1.5707980394363403,
+     669.4203491210938,
+     2.299999952316284
+    ]
+   ],
+   "tint": [
+    1,
+    0.8,
+    0.52
+   ],
+   "k": 0.42,
+   "capacity": 6,
+   "group": "ioa-exit-flanks-near"
+  },
+  "closes": [],
+  "marks": null,
+  "moving": {},
+  "walk": null,
+  "bake": {
+   "canvases": 4,
+   "shared": 0
+  },
+  "art": []
+ },
+ "bounds": {
+  "min": [
+   93.21109008789062,
+   0.8789464235305786,
+   659.6537475585938
+  ],
+  "max": [
+   156.75999450683594,
+   15,
+   685.722412109375
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

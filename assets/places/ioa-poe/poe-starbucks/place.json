@@ -1,0 +1,844 @@
+{
+ "version": 2,
+ "place": "poe-starbucks",
+ "land": "ioa-poe",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 64598,
+  "glbBytes": 169132,
+  "encoding": "gzip",
+  "gpuBytes": 462650,
+  "kinds": {
+   "POSITION Int16 norm": 126420,
+   "NORMAL Int8 norm": 63210,
+   "COLOR_0 Uint8 norm": 63210,
+   "index": 79176,
+   "TEXCOORD_0 Uint16 norm": 164,
+   "TEXCOORD_0 Float32": 3240,
+   "_RIM Uint16 norm": 810
+  },
+  "meshes": 18,
+  "primitives": 18,
+  "vertices": 21070,
+  "triangles": 13196,
+  "rawVertexBytes": 763708
+ },
+ "textures": [
+  {
+   "id": "ioa-poe-starbucks-sign-color",
+   "file": "ioa-poe-starbucks-sign-color.ktx2",
+   "top": {
+    "file": "ioa-poe-starbucks-sign-color.top.ktx2",
+    "bytes": 10645,
+    "width": 256,
+    "height": 256
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.71,
+   "upShare": 0,
+   "srcW": 256,
+   "srcH": 256,
+   "width": 256,
+   "height": 256,
+   "pxPerM": 207,
+   "srcPxPerM": 206.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 11763,
+   "gpu": {
+    "desktop": 87408,
+    "phone": 21872,
+    "astc4": 21872,
+    "etc2": 21872
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-poe-starbucks",
+   "bounds": {
+    "min": [
+     -18.96,
+     1.52,
+     654.17
+    ],
+    "max": [
+     33.31,
+     14.19,
+     677.68
+    ]
+   },
+   "triangles": 385,
+   "vertices": 252,
+   "nodes": 117,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 4479,
+   "decodedBytes": 9320,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-poe-starbucks--stucco--stucco-far",
+   "material": "ioa-poe-stucco-stucco-sand",
+   "branch": "archetype",
+   "archetype": "stucco",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks--membrane--membrane-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "membrane",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks--paint--paint-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks--tile--tile-far",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "tile",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks--stucco--stucco-near",
+   "material": "ioa-poe-stucco-stucco-sand",
+   "branch": "archetype",
+   "archetype": "stucco",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks--paint--paint-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks--ioa-poe-starbucks-window--ioa-poe-starbucks-window-near",
+   "material": "ioa-poe-starbucks-window",
+   "branch": "archetype",
+   "archetype": "ioa-poe-starbucks-window",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.15,
+    "metalness": 0.2,
+    "color": "#22282b",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks--wood--wood-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "wood",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks--iron--lamp-iron-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "iron",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0.35,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks--ioa-poe-starbucks-lantern--ioa-poe-starbucks-lantern-near",
+   "material": "ioa-poe-starbucks-lantern",
+   "branch": "archetype",
+   "archetype": "ioa-poe-starbucks-lantern",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.3,
+    "metalness": 0,
+    "color": "#b7a27c",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks-starbucks-sign-near",
+   "material": "ioa-poe-starbucks-sign",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0.2,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-poe-starbucks-sign-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks--paint--sign-paint-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks--ioa-poe-starbucks-lantern--lantern-near",
+   "material": "ioa-poe-starbucks-lantern",
+   "branch": "archetype",
+   "archetype": "ioa-poe-starbucks-lantern",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.3,
+    "metalness": 0,
+    "color": "#b7a27c",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks--ioa-poe-starbucks-window--glass-lit-near",
+   "material": "ioa-poe-starbucks-window",
+   "branch": "archetype",
+   "archetype": "ioa-poe-starbucks-window",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.15,
+    "metalness": 0.2,
+    "color": "#22282b",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks-ioa-poe-starbucks-interior-near",
+   "material": "ioa-poe-starbucks-interior",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 1,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#3a2818",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks--iron--iron-near",
+   "material": "",
+   "branch": "archetype",
+   "archetype": "iron",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0.35,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-starbucks-ioa-poe-starbucks-canvas-near",
+   "material": "ioa-poe-starbucks-canvas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-poe-brick-starbucks",
+   "material": "ioa-poe-brick-patch",
+   "branch": "archetype",
+   "archetype": "brick",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 1,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true,
+     "polygonOffset": [
+      -1,
+      -4
+     ]
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   8,
+   664
+  ],
+  "nearM": 240,
+  "nearPhoneM": 120,
+  "sets": {
+   "ioa-poe-starbucks-far": [
+    "ioa-poe-starbucks--stucco--stucco-far",
+    "ioa-poe-starbucks--membrane--membrane-far",
+    "ioa-poe-starbucks--paint--paint-far",
+    "ioa-poe-starbucks--tile--tile-far"
+   ],
+   "ioa-poe-starbucks-near": [
+    "ioa-poe-starbucks--stucco--stucco-near",
+    "ioa-poe-starbucks--paint--paint-near",
+    "ioa-poe-starbucks--ioa-poe-starbucks-window--ioa-poe-starbucks-window-near",
+    "ioa-poe-starbucks--wood--wood-near",
+    "ioa-poe-starbucks--iron--lamp-iron-near",
+    "ioa-poe-starbucks--ioa-poe-starbucks-lantern--ioa-poe-starbucks-lantern-near",
+    "ioa-poe-starbucks-starbucks-sign-near",
+    "ioa-poe-starbucks--paint--sign-paint-near",
+    "ioa-poe-starbucks--ioa-poe-starbucks-lantern--lantern-near",
+    "ioa-poe-starbucks--ioa-poe-starbucks-window--glass-lit-near",
+    "ioa-poe-starbucks-ioa-poe-starbucks-interior-near",
+    "ioa-poe-starbucks--iron--iron-near",
+    "ioa-poe-starbucks-ioa-poe-starbucks-canvas-near",
+    "ioa-poe-brick-starbucks"
+   ]
+  },
+  "collisionId": "ioa-poe-starbucks",
+  "stats": {
+   "meshes": 17,
+   "tris": 12602,
+   "nearTris": 8847,
+   "farTris": 3755,
+   "colliders": 16,
+   "masses": 7,
+   "lamps": 2
+  },
+  "pools": null,
+  "closes": [
+   [
+    8.309556617417272,
+    656.8529926241741,
+    0.3763770469559323,
+    0.9264665771223114,
+    2.658584887050747,
+    0.7
+   ],
+   [
+    13.184003592070464,
+    657.1606118072467,
+    0.88979671409715,
+    -0.45635710532642604,
+    4.5680000996412975,
+    0.7
+   ],
+   [
+    -17.3,
+    671,
+    1,
+    0,
+    1.15,
+    1.15
+   ],
+   [
+    -17,
+    667.9,
+    1,
+    0,
+    1.15,
+    1.15
+   ],
+   [
+    -18,
+    664.6,
+    1,
+    0,
+    1.15,
+    1.15
+   ]
+  ],
+  "marks": [
+   {
+    "id": "starbucks-door",
+    "c": [
+     -13.469123416729136,
+     3.68,
+     674.1865457580401
+    ],
+    "n": [
+     -0.6824683345827446,
+     0.7309151608031227
+    ],
+    "w": 2
+   },
+   {
+    "id": "starbucks-sign",
+    "c": [
+     -13.5100715168041,
+     7.080000000000001,
+     674.2304006676883
+    ],
+    "n": [
+     -0.6824683345827446,
+     0.7309151608031227
+    ],
+    "w": 1.24
+   },
+   {
+    "id": "starbucks-west-door",
+    "c": [
+     -13.989864573561055,
+     3.68,
+     670.01792807124
+    ],
+    "n": [
+     -0.8972914712211147,
+     -0.4414385751991411
+    ],
+    "w": 1.6
+   },
+   {
+    "id": "low-door",
+    "c": [
+     28.99235828527229,
+     3.16,
+     654.9655874085275
+    ],
+    "n": [
+     -0.1528342945542213,
+     -0.9882518294484021
+    ],
+    "w": 1.3
+   }
+  ],
+  "moving": {},
+  "walk": null,
+  "ledges": {
+   "cells": 5811,
+   "ledges": 9967,
+   "b64": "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"
+  },
+  "chunk": "starbucks",
+  "surface": {
+   "patches": 9,
+   "estPatches": 8,
+   "photoPatches": 1,
+   "missedPhoto": [],
+   "cells": 5811,
+   "overflow": 562
+  },
+  "bake": {
+   "canvases": 1,
+   "shared": 0
+  },
+  "art": []
+ },
+ "bounds": {
+  "min": [
+   -19.334171295166016,
+   1.5299999713897705,
+   653.0552368164062
+  ],
+  "max": [
+   33.3754997253418,
+   14.699999809265137,
+   677.7724609375
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

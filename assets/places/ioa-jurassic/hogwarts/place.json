@@ -1,0 +1,623 @@
+{
+ "version": 2,
+ "place": "hogwarts",
+ "land": "ioa-jurassic",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 3161817,
+  "glbBytes": 4886456,
+  "encoding": "gzip",
+  "gpuBytes": 13936847,
+  "kinds": {
+   "_SV Float32": 1596648,
+   "_SW Float32": 1064432,
+   "POSITION Int16 norm": 2504166,
+   "NORMAL Int8 norm": 1252083,
+   "COLOR_0 Uint16 norm": 2504166,
+   "index": 2511186
+  },
+  "meshes": 14,
+  "primitives": 18,
+  "vertices": 417361,
+  "triangles": 418531,
+  "rawVertexBytes": 17686076,
+  "shaped": {
+   "ioa-hogwarts-rock": {
+    "dropped": [
+     "sv",
+     "sw"
+    ]
+   }
+  }
+ },
+ "textures": [],
+ "collision": [],
+ "meshes": [
+  {
+   "name": "ioa-hogwarts-stone",
+   "material": "ioa-hogwarts-stone",
+   "branch": "archetype",
+   "archetype": "stone",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.95,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true,
+     "type": "MeshPhysicalNodeMaterial"
+    }
+   }
+  },
+  {
+   "name": "ioa-hogwarts-slate",
+   "material": "ioa-hogwarts-slate",
+   "branch": "archetype",
+   "archetype": "slate",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.96,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true,
+     "type": "MeshPhysicalNodeMaterial"
+    }
+   }
+  },
+  {
+   "name": "ioa-hogwarts-metal",
+   "material": "ioa-hogwarts-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.62,
+    "metalness": 0.12,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true,
+     "type": "MeshPhysicalNodeMaterial"
+    }
+   }
+  },
+  {
+   "name": "ioa-hogwarts-rock",
+   "material": "ioa-hogwarts-rock",
+   "branch": "archetype",
+   "archetype": "rock",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.96,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-hogwarts-paint",
+   "material": "ioa-hogwarts-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true,
+     "type": "MeshPhysicalNodeMaterial"
+    }
+   }
+  },
+  {
+   "name": "ioa-hogwarts-glass",
+   "material": "ioa-hogwarts-glass",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.22,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true,
+     "type": "MeshPhysicalNodeMaterial"
+    }
+   }
+  },
+  {
+   "name": "ioa-hogwarts-rock-blocks-close",
+   "material": "ioa-hogwarts-mount",
+   "branch": "archetype",
+   "archetype": "rock-blocks-close",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.96,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-hogwarts-rock-blocks-mid",
+   "material": "ioa-hogwarts-mount",
+   "branch": "archetype",
+   "archetype": "rock-blocks-mid",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.96,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-hogwarts-foot-stone",
+   "material": "ioa-hogwarts-foot-stone",
+   "branch": "archetype",
+   "archetype": "foot-stone",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-hogwarts-foot-iron",
+   "material": "ioa-hogwarts-foot-stone",
+   "branch": "archetype",
+   "archetype": "foot-iron",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-hogwarts-foot-glass",
+   "material": "ioa-hogwarts-foot-stone",
+   "branch": "archetype",
+   "archetype": "foot-glass",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-hogwarts-foot-conifer-body",
+   "material": "ioa-hogwarts-foot-stone",
+   "branch": "archetype",
+   "archetype": "foot-conifer-body",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-hogwarts-foot-conifer-sprays",
+   "material": "ioa-hogwarts-foot-leaf",
+   "branch": "archetype",
+   "archetype": "foot-conifer-sprays",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-hogwarts-far-mesh",
+   "material": "ioa-hogwarts-far",
+   "branch": "archetype",
+   "archetype": "far-mesh",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true,
+     "type": "MeshPhysicalNodeMaterial"
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -432,
+   632
+  ],
+  "farM": 274,
+  "farBand": 4,
+  "mid": [
+   -434,
+   14,
+   632
+  ],
+  "closeM": 40,
+  "closeHysteresis": 0.04,
+  "bedding": [
+   [
+    0.1395431146442365,
+    0,
+    0.9902159962126371
+   ],
+   [
+    -0.4184833630672197,
+    0.9063077870366499,
+    0.058973468548830364
+   ],
+   [
+    0.8974404682157668,
+    0.42261826174069944,
+    -0.12646901142941952
+   ]
+  ],
+  "treeMask": [
+   [
+    -405.25,
+    643.25,
+    0.6
+   ],
+   [
+    -408.8,
+    609.8,
+    1.5
+   ],
+   [
+    -416.2,
+    612.2,
+    1.5
+   ],
+   [
+    -406.8,
+    613.2,
+    1.5
+   ],
+   [
+    -403.8,
+    607.2,
+    1.5
+   ],
+   [
+    -411.2,
+    601.8,
+    1.5
+   ],
+   [
+    -400.8,
+    611.2,
+    1.5
+   ],
+   [
+    -401.2,
+    616.2,
+    1.5
+   ],
+   [
+    -406.8,
+    601.2,
+    1.5
+   ],
+   [
+    -405.2,
+    628.2,
+    1.5
+   ]
+  ],
+  "triangles": {
+   "rock": 11016,
+   "show": 2278,
+   "hall": 39700,
+   "main": 16287,
+   "west": 17635,
+   "near": 86916,
+   "far": 5185
+  },
+  "tips": {
+   "main-tower": 53.05,
+   "main-tower-turret": 49.14,
+   "dark-cone-tower": 39.02,
+   "mid-turret-e": 33.42,
+   "mid-turret-w": 34.18,
+   "spire-turret": 46.57,
+   "front-turret-w": 33.92,
+   "front-turret-e": 33.3,
+   "bastion-turret": 27.83,
+   "hall-fleche": 42.35,
+   "hall-turret-nw": 37.29,
+   "hall-turret-se": 37.78,
+   "terrace-turret": 26.55
+  },
+  "rock": {
+   "blocks": 1298,
+   "mid": 37228,
+   "close": 277801
+  },
+  "foot": {
+   "triangles": 11401,
+   "conifers": 24,
+   "lamps": 6
+  }
+ },
+ "bounds": {
+  "min": [
+   -518,
+   4.050000190734863,
+   600.5134887695312
+  ],
+  "max": [
+   -399.4961853027344,
+   53.04999923706055,
+   697
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

@@ -1,0 +1,363 @@
+{
+ "version": 2,
+ "place": "av-hotel",
+ "land": "hotel-aventura",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 385915,
+  "glbBytes": 915644,
+  "encoding": "gzip",
+  "gpuBytes": 3032912,
+  "kinds": {
+   "POSITION Int16 norm": 865950,
+   "COLOR_0 Uint8 norm": 432975,
+   "NORMAL Int8 norm": 432975,
+   "index": 401622,
+   "TEXCOORD_0 Uint16 norm": 33440
+  },
+  "meshes": 7,
+  "primitives": 7,
+  "vertices": 144325,
+  "triangles": 66937,
+  "rawVertexBytes": 5262580
+ },
+ "textures": [
+  {
+   "id": "av-curtain-color",
+   "file": "av-curtain-color.ktx2",
+   "top": {
+    "file": "av-curtain-color.top.ktx2",
+    "bytes": 67844,
+    "width": 1024,
+    "height": 1024
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 6.42,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 1024,
+   "width": 1024,
+   "height": 1024,
+   "pxPerM": 100,
+   "srcPxPerM": 99.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 45454,
+   "gpu": {
+    "desktop": 1398128,
+    "phone": 349552,
+    "astc4": 349552,
+    "etc2": 174776
+   }
+  },
+  {
+   "id": "av-sign-color",
+   "file": "av-sign-color.ktx2",
+   "top": {
+    "file": "av-sign-color.top.ktx2",
+    "bytes": 45139,
+    "width": 1024,
+    "height": 512
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 9.65,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 512,
+   "width": 1024,
+   "height": 512,
+   "pxPerM": 124,
+   "srcPxPerM": 124.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 50637,
+   "gpu": {
+    "desktop": 699088,
+    "phone": 174800,
+    "astc4": 174800,
+    "etc2": 174800
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "av-hotel",
+   "bounds": {
+    "min": [
+     -252.41,
+     -1.01,
+     1299.88
+    ],
+    "max": [
+     -108.62,
+     71.83,
+     1471.81
+    ]
+   },
+   "triangles": 4244,
+   "vertices": 2957,
+   "nodes": 1289,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 52965,
+   "decodedBytes": 102448,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "av-shell",
+   "material": "av-shell",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.79,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "av-curtain",
+   "material": "av-curtain",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.22,
+    "metalness": 0.18,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "av-curtain-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "av-deck",
+   "material": "av-deck",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.79,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "av-green",
+   "material": "av-green",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.79,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "av-sign",
+   "material": "av-sign",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0.07,
+    "color": "#ffffff",
+    "alphaTest": 0.46,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "av-sign-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "av-rail",
+   "material": "av-rail",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.17,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": true,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 0.145,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "resort-pool-water",
+   "material": "resort-pool-water",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.2,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {},
+ "bounds": {
+  "min": [
+   -252.39999389648438,
+   -1.5,
+   1299.885986328125
+  ],
+  "max": [
+   -108.4926528930664,
+   71.81999969482422,
+   1471.8409423828125
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

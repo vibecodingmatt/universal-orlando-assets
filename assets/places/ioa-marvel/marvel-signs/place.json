@@ -1,0 +1,827 @@
+{
+ "version": 2,
+ "place": "marvel-signs",
+ "land": "ioa-marvel",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 64653,
+  "glbBytes": 171052,
+  "encoding": "gzip",
+  "gpuBytes": 416486,
+  "kinds": {
+   "POSITION Int16 norm": 88692,
+   "TEXCOORD_0 Uint16 norm": 36540,
+   "NORMAL Int8 norm": 44346,
+   "index": 113040,
+   "TEXCOORD_0 Float32": 45176
+  },
+  "meshes": 16,
+  "primitives": 16,
+  "vertices": 14782,
+  "triangles": 18840,
+  "rawVertexBytes": 473024
+ },
+ "textures": [
+  {
+   "id": "ioa-marvel-signs-ring-color",
+   "file": "ioa-marvel-signs-ring-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-signs-ring-color.top.ktx2",
+    "bytes": 12135,
+    "width": 512,
+    "height": 512
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0.17,
+   "upShare": 1,
+   "srcW": 512,
+   "srcH": 512,
+   "width": 512,
+   "height": 512,
+   "pxPerM": 116,
+   "srcPxPerM": 116.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 11379,
+   "gpu": {
+    "desktop": 349552,
+    "phone": 87408,
+    "astc4": 87408,
+    "etc2": 87408
+   }
+  },
+  {
+   "id": "ioa-marvel-signs-medallion-color",
+   "file": "ioa-marvel-signs-medallion-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-signs-medallion-color.top.ktx2",
+    "bytes": 158289,
+    "width": 1024,
+    "height": 1024
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.55,
+   "upShare": 1,
+   "srcW": 1024,
+   "srcH": 1024,
+   "width": 1024,
+   "height": 1024,
+   "pxPerM": 554,
+   "srcPxPerM": 553.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 157739,
+   "gpu": {
+    "desktop": 1398128,
+    "phone": 349552,
+    "astc4": 349552,
+    "etc2": 349552
+   }
+  },
+  {
+   "id": "ioa-marvel-signs-ring-2-color",
+   "file": "ioa-marvel-signs-ring-2-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-signs-ring-2-color.top.ktx2",
+    "bytes": 7703,
+    "width": 512,
+    "height": 512
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 5.32,
+   "upShare": 1,
+   "srcW": 512,
+   "srcH": 512,
+   "width": 512,
+   "height": 512,
+   "pxPerM": 135,
+   "srcPxPerM": 134.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 7404,
+   "gpu": {
+    "desktop": 349552,
+    "phone": 87408,
+    "astc4": 87408,
+    "etc2": 87408
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-marvel-sails",
+   "bounds": {
+    "min": [
+     -56.42,
+     -1.42,
+     718.25
+    ],
+    "max": [
+     -20.58,
+     5.2,
+     728.43
+    ]
+   },
+   "triangles": 1232,
+   "vertices": 634,
+   "nodes": 345,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 13091,
+   "decodedBytes": 26280,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-marvel-signs-ring-bridge",
+   "material": "ioa-marvel-signs-ring",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": true,
+    "maps": {
+     "map": "ioa-marvel-signs-ring-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "envMapIntensity": 1,
+     "graph": false,
+     "type": "MeshBasicNodeMaterial"
+    }
+   },
+   "renderOrder": 1
+  },
+  {
+   "name": "ioa-marvel-signs-medallion-bridge",
+   "material": "ioa-marvel-signs-medallion",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.42,
+    "metalness": 0.25,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-signs-medallion-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   },
+   "renderOrder": 2
+  },
+  {
+   "name": "ioa-marvel-signs-ring-toon",
+   "material": "ioa-marvel-signs-ring-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": true,
+    "maps": {
+     "map": "ioa-marvel-signs-ring-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "envMapIntensity": 1,
+     "graph": false,
+     "type": "MeshBasicNodeMaterial"
+    }
+   },
+   "renderOrder": 1
+  },
+  {
+   "name": "ioa-marvel-signs-medallion-toon",
+   "material": "ioa-marvel-signs-medallion",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.42,
+    "metalness": 0.25,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-signs-medallion-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   },
+   "renderOrder": 2
+  },
+  {
+   "name": "ioa-marvel-sails-footing",
+   "material": "ioa-marvel-sails-footing",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#bdb6a8",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-sails-mast",
+   "material": "ioa-marvel-sails-mast",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0.3,
+    "color": "#b4bbbe",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-sails-collar",
+   "material": "ioa-marvel-sails-collar",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0.35,
+    "color": "#a9b0b3",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-sails-sail",
+   "material": "ioa-marvel-sails-sail",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.88,
+    "metalness": 0,
+    "color": "#efefef",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": true,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 0.66,
+     "depthWrite": true,
+     "emissive": "#efefef",
+     "emissiveIntensity": 0.5,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-sails-hem",
+   "material": "ioa-marvel-sails-hem",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0.2,
+    "color": "#8d9294",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-sails-cable",
+   "material": "ioa-marvel-sails-cable",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0.5,
+    "color": "#3c4044",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-sails-wall",
+   "material": "ioa-marvel-sails-wall",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#a9adb0",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-sails-wall-cap",
+   "material": "ioa-marvel-sails-wall-cap",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#74787b",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-sails-panel",
+   "material": "ioa-marvel-sails-panel",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.84,
+    "metalness": 0,
+    "color": "#b4b9bc",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-sails-bin",
+   "material": "ioa-marvel-sails-bin",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#63686b",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-sails-lid",
+   "material": "ioa-marvel-sails-lid",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#585d60",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-sails-lid-recycle",
+   "material": "ioa-marvel-sails-lid-recycle",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#2f6fb5",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "signs": {
+   "marks": [
+    {
+     "id": "bridge",
+     "what": "the entry bridge from Port of Entry",
+     "c": [
+      -31.1,
+      2.1229999542236326,
+      725.5
+     ],
+     "d": 1.85,
+     "face": 175
+    },
+    {
+     "id": "toon",
+     "what": "the walk from Toon Lagoon",
+     "c": [
+      -123.6,
+      2.4620000362396226,
+      831.3
+     ],
+     "d": 1.85,
+     "face": 15
+    }
+   ],
+   "stats": {
+    "meshes": 4,
+    "triangles": 2848,
+    "texturePx": 1572864,
+    "floor": [
+     "bridge 2.123 (terrain 1.944)",
+     "toon 2.462 (terrain 2.284)"
+    ]
+   }
+  },
+  "sails": {
+   "walls": [
+    {
+     "id": "west",
+     "x": [
+      -39.4,
+      -37.37
+     ],
+     "z": [
+      718.7,
+      723.1
+     ],
+     "y": 2.103649901151657,
+     "top": 4.153649901151657
+    },
+    {
+     "id": "east",
+     "x": [
+      -26.4,
+      -24.4
+     ],
+     "z": [
+      718.3,
+      722.7
+     ],
+     "y": 2.132500112056732,
+     "top": 4.182500112056732
+    }
+   ],
+   "masts": [
+    {
+     "id": "nw",
+     "base": [
+      -40.2,
+      -0.411,
+      715.4
+     ],
+     "top": [
+      -40.6,
+      17.56,
+      709.6
+     ]
+    },
+    {
+     "id": "ne",
+     "base": [
+      -22.1,
+      -0.411,
+      710.2
+     ],
+     "top": [
+      -23.9,
+      20.46,
+      713.7
+     ]
+    },
+    {
+     "id": "sw",
+     "base": [
+      -40.75,
+      2.1275000274181366,
+      723.5
+     ],
+     "top": [
+      -38.7,
+      23.96,
+      727.4
+     ]
+    },
+    {
+     "id": "se",
+     "base": [
+      -20.9,
+      2.1884999990463254,
+      723
+     ],
+     "top": [
+      -21.7,
+      23.46,
+      719.3
+     ]
+    },
+    {
+     "id": "w",
+     "base": [
+      -56.2,
+      -1.3022999999999847,
+      728.2
+     ],
+     "top": [
+      -56,
+      8.56,
+      727.9
+     ]
+    },
+    {
+     "id": "e",
+     "base": [
+      -11.6,
+      -0.411,
+      717.4
+     ],
+     "top": [
+      -11.8,
+      11.76,
+      717.3
+     ]
+    }
+   ],
+   "stats": {
+    "meshes": 13,
+    "triangles": 15992,
+    "sails": 5,
+    "masts": 6,
+    "colliderTris": 1232
+   },
+   "shade": [
+    "ioa-marvel-sails-sail"
+   ]
+  },
+  "bake": {
+   "art": [],
+   "parts": [
+    "ioa-marvel-sails"
+   ]
+  }
+ },
+ "bounds": {
+  "min": [
+   -125.5,
+   -2.8610000610351562,
+   707.6799926757812
+  ],
+  "max": [
+   -11.050000190734863,
+   24.110248565673828,
+   833.2000122070312
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

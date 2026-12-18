@@ -1,0 +1,179 @@
+{
+ "version": 2,
+ "place": "sf-dock",
+ "land": "hotel-sapphirefalls",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 377807,
+  "glbBytes": 711748,
+  "encoding": "gzip",
+  "gpuBytes": 2255702,
+  "kinds": {
+   "POSITION Int16 norm": 654474,
+   "NORMAL Int8 norm": 327237,
+   "TEXCOORD_0 Uint16 norm": 32,
+   "index": 292272,
+   "COLOR_0 Uint8 norm": 327213
+  },
+  "meshes": 2,
+  "primitives": 3,
+  "vertices": 109079,
+  "triangles": 48712,
+  "rawVertexBytes": 3926812
+ },
+ "textures": [
+  {
+   "id": "sapphire-lettering-color",
+   "file": "sapphire-lettering-color.ktx2",
+   "top": {
+    "file": "sapphire-lettering-color.top.ktx2",
+    "bytes": 32256,
+    "width": 1792,
+    "height": 448
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.83,
+   "upShare": 0,
+   "srcW": 1792,
+   "srcH": 448,
+   "width": 1792,
+   "height": 448,
+   "pxPerM": 552,
+   "srcPxPerM": 552.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 60755,
+   "gpu": {
+    "desktop": 1070624,
+    "phone": 267808,
+    "astc4": 267808,
+    "etc2": 133904
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "sf-dock",
+   "bounds": {
+    "min": [
+     -95.42,
+     -1.66,
+     1160.82
+    ],
+    "max": [
+     -54.17,
+     3.34,
+     1205.77
+    ]
+   },
+   "triangles": 584,
+   "vertices": 480,
+   "nodes": 149,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 7897,
+   "decodedBytes": 14264,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "sf-boards",
+   "material": "sapphire-lettering",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "sapphire-lettering-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "sf-pavilion",
+   "material": "sf-finishes",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {},
+ "bounds": {
+  "min": [
+   -95.44500732421875,
+   -2.700000047683716,
+   1160.7747802734375
+  ],
+  "max": [
+   -54.17738723754883,
+   10.837933540344238,
+   1205.7626953125
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

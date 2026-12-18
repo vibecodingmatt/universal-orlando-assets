@@ -1,0 +1,847 @@
+{
+ "version": 2,
+ "place": "jp-photo-ops",
+ "land": "ioa-jurassic",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 569610,
+  "glbBytes": 993132,
+  "encoding": "gzip",
+  "gpuBytes": 3025946,
+  "kinds": {
+   "POSITION Int16 norm": 625494,
+   "NORMAL Int8 norm": 312747,
+   "TEXCOORD_0 Uint16 norm": 416996,
+   "COLOR_0 Uint8 norm": 312747,
+   "index": 732468
+  },
+  "meshes": 16,
+  "primitives": 16,
+  "vertices": 104249,
+  "triangles": 122078,
+  "rawVertexBytes": 4586956
+ },
+ "textures": [
+  {
+   "id": "paint-0-color",
+   "file": "paint-0-color.ktx2",
+   "top": {
+    "file": "paint-0-color.top.ktx2",
+    "bytes": 325237,
+    "width": 1640,
+    "height": 2048
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0.8,
+   "upShare": 0.57,
+   "srcW": 2048,
+   "srcH": 2560,
+   "width": 1640,
+   "height": 2048,
+   "pxPerM": 223,
+   "srcPxPerM": 278.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 196222,
+   "gpu": {
+    "desktop": 4480432,
+    "phone": 1121712,
+    "astc4": 1121712,
+    "etc2": 560856
+   }
+  },
+  {
+   "id": "decals-color",
+   "file": "decals-color.ktx2",
+   "top": {
+    "file": "decals-color.top.ktx2",
+    "bytes": 282554,
+    "width": 1120,
+    "height": 1392
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0.94,
+   "upShare": 0.25,
+   "srcW": 2048,
+   "srcH": 2560,
+   "width": 1120,
+   "height": 1392,
+   "pxPerM": 1027,
+   "srcPxPerM": 1878.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 186582,
+   "gpu": {
+    "desktop": 2079440,
+    "phone": 520400,
+    "astc4": 520400,
+    "etc2": 520400
+   }
+  },
+  {
+   "id": "paint-1-color",
+   "file": "paint-1-color.ktx2",
+   "top": {
+    "file": "paint-1-color.top.ktx2",
+    "bytes": 371944,
+    "width": 1640,
+    "height": 2048
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0.85,
+   "upShare": 0.47,
+   "srcW": 2048,
+   "srcH": 2560,
+   "width": 1640,
+   "height": 2048,
+   "pxPerM": 233,
+   "srcPxPerM": 290.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 225333,
+   "gpu": {
+    "desktop": 4480432,
+    "phone": 1121712,
+    "astc4": 1121712,
+    "etc2": 560856
+   }
+  },
+  {
+   "id": "rex-leaves-color",
+   "file": "rex-leaves-color.ktx2",
+   "top": {
+    "file": "rex-leaves-color.top.ktx2",
+    "bytes": 33665,
+    "width": 720,
+    "height": 360
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.34,
+   "upShare": 0.17,
+   "srcW": 1024,
+   "srcH": 512,
+   "width": 720,
+   "height": 360,
+   "pxPerM": 510,
+   "srcPxPerM": 725.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 26897,
+   "gpu": {
+    "desktop": 346576,
+    "phone": 87376,
+    "astc4": 87376,
+    "etc2": 87376
+   }
+  },
+  {
+   "id": "boards-color",
+   "file": "boards-color.ktx2",
+   "top": {
+    "file": "boards-color.top.ktx2",
+    "bytes": 410267,
+    "width": 2048,
+    "height": 2048
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0,
+   "upShare": 0.1,
+   "srcW": 2048,
+   "srcH": 2048,
+   "width": 2048,
+   "height": 2048,
+   "pxPerM": 479,
+   "srcPxPerM": 479.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 328374,
+   "gpu": {
+    "desktop": 5592432,
+    "phone": 1398128,
+    "astc4": 1398128,
+    "etc2": 699064
+   }
+  },
+  {
+   "id": "boards-normal",
+   "file": "boards-normal.ktx2",
+   "top": {
+    "file": "boards-normal.top.ktx2",
+    "bytes": 173449,
+    "width": 2048,
+    "height": 2048
+   },
+   "kind": "normal",
+   "mode": "uastc",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": null,
+   "drawsText": false,
+   "aboveGround": 0,
+   "upShare": 0.11,
+   "srcW": 2048,
+   "srcH": 2048,
+   "width": 2048,
+   "height": 2048,
+   "pxPerM": 459,
+   "srcPxPerM": 458.5,
+   "srgb": false,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 113673,
+   "gpu": {
+    "desktop": 5592432,
+    "phone": 1398128,
+    "astc4": 1398128,
+    "etc2": 699064
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-jurassic-signs",
+   "bounds": {
+    "min": [
+     -410.41,
+     3.11,
+     657
+    ],
+    "max": [
+     -377.85,
+     9.29,
+     876.63
+    ]
+   },
+   "triangles": 900,
+   "vertices": 528,
+   "nodes": 309,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 12608,
+   "decodedBytes": 21864,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-jurassic-signs-explorer-paint",
+   "material": "ioa-jurassic-signs-paint-0",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.27,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "paint-0-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-signs-explorer-trim",
+   "material": "ioa-jurassic-signs-trim",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0.05,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-signs-explorer-glass",
+   "material": "ioa-jurassic-signs-glass-dark",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.02,
+    "metalness": 0.75,
+    "color": "#050709",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": true,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 0.95,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   },
+   "renderOrder": 2
+  },
+  {
+   "name": "ioa-jurassic-signs-explorer-tint",
+   "material": "ioa-jurassic-signs-tint",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.08,
+    "metalness": 0.45,
+    "color": "#0d1115",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-signs-explorer-decals",
+   "material": "ioa-jurassic-signs-decals",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.42,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "decals-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-signs-explorer-rail",
+   "material": "ioa-jurassic-signs-trim",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0.05,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-signs-jeep-paint",
+   "material": "ioa-jurassic-signs-paint-1",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.27,
+    "metalness": 0.25,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "paint-1-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-signs-jeep-trim",
+   "material": "ioa-jurassic-signs-trim",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0.05,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-signs-jeep-glass",
+   "material": "ioa-jurassic-signs-glass",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.04,
+    "metalness": 0.35,
+    "color": "#0b1014",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": true,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 0.62,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   },
+   "renderOrder": 2
+  },
+  {
+   "name": "ioa-jurassic-signs-jeep-decals",
+   "material": "ioa-jurassic-signs-decals",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.42,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "decals-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-signs-jeep-rail",
+   "material": "ioa-jurassic-signs-trim",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0.05,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-signs-rex-mount-leaves",
+   "material": "ioa-jurassic-signs-rex-leaves",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "rex-leaves-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-signs-rex-mount-cane",
+   "material": "ioa-jurassic-signs-rex-cane",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-signs-boards",
+   "material": "ioa-jurassic-signs-boards",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.72,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "boards-color",
+     "normalMap": "boards-normal"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-signs-boards-metal",
+   "material": "ioa-jurassic-signs-boards-metal",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0.5,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "boards-color",
+     "normalMap": "boards-normal"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-signs-boards-screen",
+   "material": "ioa-jurassic-signs-boards-screen",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.12,
+    "metalness": 0.1,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "boards-color",
+     "emissiveMap": "boards-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#ffffff",
+     "emissiveIntensity": 0.22,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "stats": {
+   "explorer.decalCellsOffPanel": 0,
+   "explorer.paint": 24348,
+   "explorer.trim": 20834,
+   "explorer.glass": 376,
+   "explorer.tint": 560,
+   "explorer.decals": 1416,
+   "explorer.rail": 1824,
+   "explorer.pitchDeg": -1.32,
+   "explorer.rollDeg": 1.37,
+   "jeep.decalCellsOffPanel": 28,
+   "jeep.paint": 19044,
+   "jeep.trim": 25192,
+   "jeep.glass": 2868,
+   "jeep.decals": 496,
+   "jeep.rail": 1538,
+   "jeep.pitchDeg": 0.16,
+   "jeep.rollDeg": -1.19,
+   "rexMount.leaves": 7188,
+   "rexMount.cane": 15510,
+   "boards": 792,
+   "boards-metal": 82,
+   "boards-screen": 10,
+   "collision": 900
+  }
+ },
+ "bounds": {
+  "min": [
+   -415.2398681640625,
+   3.2806191444396973,
+   657.0328369140625
+  ],
+  "max": [
+   -377.8576965332031,
+   11.664825439453125,
+   878.4310302734375
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

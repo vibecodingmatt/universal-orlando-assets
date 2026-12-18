@@ -1,0 +1,1116 @@
+{
+ "version": 2,
+ "place": "marvel-storm",
+ "land": "ioa-marvel",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 79192,
+  "glbBytes": 242340,
+  "encoding": "gzip",
+  "gpuBytes": 692370,
+  "kinds": {
+   "POSITION Int16 norm": 135828,
+   "COLOR_0 Uint8 norm": 67914,
+   "NORMAL Int8 norm": 67914,
+   "TEXCOORD_0 Uint16 norm": 29040,
+   "index": 132822,
+   "TEXCOORD_0 Float32": 123024
+  },
+  "meshes": 23,
+  "primitives": 23,
+  "vertices": 22638,
+  "triangles": 22137,
+  "rawVertexBytes": 996072
+ },
+ "textures": [
+  {
+   "id": "ioa-marvel-storm-sign-color",
+   "file": "ioa-marvel-storm-sign-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-storm-sign-color.top.ktx2",
+    "bytes": 75778,
+    "width": 1280,
+    "height": 552
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.35,
+   "upShare": 0,
+   "srcW": 1280,
+   "srcH": 550,
+   "width": 1280,
+   "height": 552,
+   "pxPerM": 200,
+   "srcPxPerM": 200,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 69282,
+   "gpu": {
+    "desktop": 943472,
+    "phone": 236912,
+    "astc4": 236912,
+    "etc2": 236912
+   }
+  },
+  {
+   "id": "ioa-marvel-storm-small-color",
+   "file": "ioa-marvel-storm-small-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-storm-small-color.top.ktx2",
+    "bytes": 18352,
+    "width": 512,
+    "height": 256
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 1.58,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 256,
+   "width": 512,
+   "height": 256,
+   "pxPerM": 271,
+   "srcPxPerM": 270.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 22409,
+   "gpu": {
+    "desktop": 174800,
+    "phone": 43728,
+    "astc4": 43728,
+    "etc2": 43728
+   }
+  },
+  {
+   "id": "ioa-marvel-storm-ceiling-color",
+   "file": "ioa-marvel-storm-ceiling-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-storm-ceiling-color.top.ktx2",
+    "bytes": 56220,
+    "width": 1024,
+    "height": 1024
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 4.52,
+   "upShare": 1,
+   "srcW": 1024,
+   "srcH": 1024,
+   "width": 1024,
+   "height": 1024,
+   "pxPerM": 38,
+   "srcPxPerM": 38.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 46170,
+   "gpu": {
+    "desktop": 1398128,
+    "phone": 349552,
+    "astc4": 349552,
+    "etc2": 174776
+   }
+  },
+  {
+   "id": "ioa-marvel-storm-fence-color",
+   "file": "ioa-marvel-storm-fence-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-storm-fence-color.top.ktx2",
+    "bytes": 3389,
+    "width": 128,
+    "height": 128
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.9,
+   "upShare": 0,
+   "srcW": 128,
+   "srcH": 128,
+   "width": 128,
+   "height": 128,
+   "pxPerM": 325,
+   "srcPxPerM": 324.8,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2493,
+   "gpu": {
+    "desktop": 21872,
+    "phone": 5488,
+    "astc4": 5488,
+    "etc2": 5488
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-marvel-storm",
+   "bounds": {
+    "min": [
+     28.06,
+     1.55,
+     741.43
+    ],
+    "max": [
+     53.54,
+     5.83,
+     777.24
+    ]
+   },
+   "triangles": 206,
+   "vertices": 182,
+   "nodes": 45,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 2987,
+   "decodedBytes": 5104,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-marvel-storm--gloss--dome-far",
+   "material": "ioa-marvel-storm-gloss",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.42,
+    "metalness": 0.05,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--paint--paint-far",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--matte--matte-far",
+   "material": "ioa-marvel-storm-matte",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--glass--glass-far",
+   "material": "ioa-marvel-storm-glass",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.15,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--gloss--gloss-far",
+   "material": "ioa-marvel-storm-gloss",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.42,
+    "metalness": 0.05,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--metal--metal-far",
+   "material": "ioa-marvel-storm-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.32,
+    "metalness": 0.75,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--look--sign-far",
+   "material": "ioa-marvel-storm-sign",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": true,
+     "glow": 0.12,
+     "rough": 0.55
+    }
+   },
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-storm-sign-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm-sign-back-far",
+   "material": "ioa-marvel-storm-sign-back",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#211b3a",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-storm-sign-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--matte--ride-platform",
+   "material": "ioa-marvel-storm-matte",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--gloss--ride-turn-0",
+   "material": "ioa-marvel-storm-gloss",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.42,
+    "metalness": 0.05,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm-ride-roundels-0",
+   "material": "ioa-marvel-storm-small",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-storm-small-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--gloss--ride-turn-1",
+   "material": "ioa-marvel-storm-gloss",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.42,
+    "metalness": 0.05,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm-ride-roundels-1",
+   "material": "ioa-marvel-storm-small",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-storm-small-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--gloss--ride-turn-2",
+   "material": "ioa-marvel-storm-gloss",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.42,
+    "metalness": 0.05,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm-ride-roundels-2",
+   "material": "ioa-marvel-storm-small",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-storm-small-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--matte--ride-base",
+   "material": "ioa-marvel-storm-matte",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--paint--paint-near",
+   "material": "mat",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--matte--matte-near",
+   "material": "ioa-marvel-storm-matte",
+   "branch": "archetype",
+   "archetype": "matte",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.85,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--look--ceiling-near",
+   "material": "ioa-marvel-storm-ceiling",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "glow": 0.25,
+     "rough": 0.9,
+     "double": true
+    }
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-storm-ceiling-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--look--fence-near",
+   "material": "ioa-marvel-storm-fence",
+   "branch": "look",
+   "archetype": "look",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true,
+    "look": {
+     "kind": "tex",
+     "alpha": true,
+     "rough": 0.6,
+     "double": true
+    }
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-storm-fence-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--metal--metal-near",
+   "material": "ioa-marvel-storm-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.32,
+    "metalness": 0.75,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm--gloss--glow-near",
+   "material": "ioa-marvel-storm-gloss",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.42,
+    "metalness": 0.05,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-storm-small-near",
+   "material": "ioa-marvel-storm-small",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-marvel-storm-small-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   40.8,
+   754.17
+  ],
+  "nearM": 240,
+  "nearPhoneM": 120,
+  "near": [
+   "ioa-marvel-storm--matte--ride-platform",
+   "ioa-marvel-storm--gloss--ride-turn-0",
+   "ioa-marvel-storm-ride-roundels-0",
+   "ioa-marvel-storm--gloss--ride-turn-1",
+   "ioa-marvel-storm-ride-roundels-1",
+   "ioa-marvel-storm--gloss--ride-turn-2",
+   "ioa-marvel-storm-ride-roundels-2",
+   "ioa-marvel-storm--matte--ride-base",
+   "ioa-marvel-storm--paint--paint-near",
+   "ioa-marvel-storm--matte--matte-near",
+   "ioa-marvel-storm--look--ceiling-near",
+   "ioa-marvel-storm--look--fence-near",
+   "ioa-marvel-storm--metal--metal-near",
+   "ioa-marvel-storm--gloss--glow-near",
+   "ioa-marvel-storm-small-near"
+  ],
+  "collisionId": "ioa-marvel-storm",
+  "ground": 2.02,
+  "marks": [
+   {
+    "id": "sign",
+    "c": [
+     29.9134693313993,
+     6.395,
+     746.5471691608946
+    ],
+    "n": [
+     -0.8191520442889918,
+     -0.573576436351046
+    ],
+    "w": 6.4
+   }
+  ],
+  "mounts": [
+   {
+    "id": "mount-storm-cutout",
+    "c": [
+     27.26599980013308,
+     7.52,
+     751.0454298551637
+    ],
+    "y": [
+     5.02,
+     10.02
+    ],
+    "w": 5,
+    "n": [
+     -0.9063077870366499,
+     -0.4226182617406996
+    ],
+    "what": "the character cut-out flying over the canopy beside the board: 16 ft 5 in square, its foot at 9 ft 10 in, facing out and turned 12 degrees toward the entrance"
+   }
+  ],
+  "stats": {
+   "meshes": 23,
+   "tris": 22137,
+   "nearTris": 17478,
+   "farTris": 4659,
+   "colliders": 13,
+   "spinning": true,
+   "spinUpdates": 0
+  },
+  "spin": {
+   "pivot": [
+    40.8,
+    2.6722668037463713,
+    754.17
+   ],
+   "platform": [
+    "ioa-marvel-storm--matte--ride-platform"
+   ],
+   "turns": [
+    {
+     "at": [
+      1.7523825403889273,
+      0.06,
+      4.144774473012983
+     ],
+     "meshes": [
+      "ioa-marvel-storm--gloss--ride-turn-0",
+      "ioa-marvel-storm-ride-roundels-0"
+     ]
+    },
+    {
+     "at": [
+      2.7132887163920403,
+      0.06,
+      -3.5899950336316118
+     ],
+     "meshes": [
+      "ioa-marvel-storm--gloss--ride-turn-1",
+      "ioa-marvel-storm-ride-roundels-1"
+     ]
+    },
+    {
+     "at": [
+      -4.465671256780966,
+      0.06,
+      -0.5547794393813709
+     ],
+     "meshes": [
+      "ioa-marvel-storm--gloss--ride-turn-2",
+      "ioa-marvel-storm-ride-roundels-2"
+     ]
+    }
+   ]
+  },
+  "spinM": 150,
+  "spinRate": 0.32,
+  "turnRate": 0.9,
+  "bake": {
+   "split": 0,
+   "keys": {
+    "gloss": 6,
+    "paint": 2,
+    "matte": 4,
+    "glass": 1,
+    "metal": 2
+   },
+   "looks": {
+    "tex": 3,
+    "plain": 5
+   },
+   "art": [
+    "ioa-marvel-storm-ceiling",
+    "ioa-marvel-storm-fence"
+   ],
+   "canvases": 4,
+   "shared": 0
+  }
+ },
+ "bounds": {
+  "min": [
+   27.57383918762207,
+   1.5557756423950195,
+   741.0800170898438
+  ],
+  "max": [
+   53.88999938964844,
+   17.46000099182129,
+   777.287109375
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

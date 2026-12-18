@@ -1,0 +1,307 @@
+{
+ "version": 2,
+ "place": "jp-gate",
+ "land": "ioa-jurassic",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 145217,
+  "glbBytes": 247912,
+  "encoding": "gzip",
+  "gpuBytes": 530528,
+  "kinds": {
+   "TEXCOORD_0 Float32": 123712,
+   "POSITION Int16 norm": 92784,
+   "NORMAL Int8 norm": 46392,
+   "COLOR_0 Uint16 norm": 92784,
+   "_INFO Uint16 norm": 30928,
+   "index": 51144
+  },
+  "meshes": 4,
+  "primitives": 4,
+  "vertices": 15464,
+  "triangles": 8524,
+  "rawVertexBytes": 742272
+ },
+ "textures": [
+  {
+   "id": "ioa-jurassic-gate-stone-color",
+   "file": "ioa-jurassic-gate-stone-color.ktx2",
+   "top": {
+    "file": "ioa-jurassic-gate-stone-color.top.ktx2",
+    "bytes": 10856,
+    "width": 1024,
+    "height": 1024
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": -0.02,
+   "upShare": 0.28,
+   "srcW": 1024,
+   "srcH": 1024,
+   "width": 1024,
+   "height": 1024,
+   "pxPerM": 1021,
+   "srcPxPerM": 1021,
+   "srgb": false,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 13738,
+   "gpu": {
+    "desktop": 1398128,
+    "phone": 349552,
+    "astc4": 349552,
+    "etc2": 174776
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-jurassic-gate",
+   "bounds": {
+    "min": [
+     -396,
+     4.54,
+     614.17
+    ],
+    "max": [
+     -384.76,
+     16.11,
+     623.05
+    ]
+   },
+   "triangles": 84,
+   "vertices": 56,
+   "nodes": 23,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 1295,
+   "decodedBytes": 2144,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-jurassic-gate-stone",
+   "material": "ioa-jurassic-gate-stone",
+   "branch": "archetype",
+   "archetype": "stone",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "ioa-jurassic-gate-stone-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-gate-letters",
+   "material": "ioa-jurassic-gate-letters",
+   "branch": "archetype",
+   "archetype": "letters",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-gate-iron",
+   "material": "ioa-jurassic-gate-iron",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0.4,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-gate-flame",
+   "material": "ioa-jurassic-gate-flame",
+   "branch": "archetype",
+   "archetype": "flame",
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "envMapIntensity": 1,
+     "graph": false,
+     "type": "MeshBasicNodeMaterial"
+    }
+   }
+  }
+ ],
+ "extra": {
+  "replaced": [
+   "r17295819"
+  ],
+  "triangles": 8524,
+  "stats": {
+   "stone": 2404,
+   "letters": 3304,
+   "iron": 128,
+   "flame": 2688,
+   "collision": 84
+  },
+  "fires": [
+   {
+    "p": [
+     -393.10397232142856,
+     11.075,
+     615.4057584
+    ],
+    "n": [
+     0.559193,
+     0,
+     -0.829038
+    ]
+   },
+   {
+    "p": [
+     -394.37413927857136,
+     11.075,
+     617.288859
+    ],
+    "n": [
+     -0.559193,
+     0,
+     0.829038
+    ]
+   },
+   {
+    "p": [
+     -386.3887645214286,
+     11.075,
+     619.9352216999999
+    ],
+    "n": [
+     0.559193,
+     0,
+     -0.829038
+    ]
+   },
+   {
+    "p": [
+     -387.6589314785714,
+     11.075,
+     621.8183223
+    ],
+    "n": [
+     -0.559193,
+     0,
+     0.829038
+    ]
+   }
+  ],
+  "flameScale": 1.899999976158142
+ },
+ "bounds": {
+  "min": [
+   -396.00701904296875,
+   4.532546043395996,
+   614.2034912109375
+  ],
+  "max": [
+   -384.77325439453125,
+   16.200000762939453,
+   623.0748901367188
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

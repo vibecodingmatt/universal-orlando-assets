@@ -1,0 +1,3 @@
+The Great Ape (Halloween) is built from "King Kong Maya Rig" by Truong CG Artist, https://truongcgartist.gumroad.com/l/kingkong
+As offered by its maker: "Free King Kong Maya rig (fan rig) made by Truong. Available for non-commercial use only, like personal projects, school projects, demo reel".
+This is a personal, non-commercial fan project. Changed: reposed, re-rigged on our own skeleton, decimated copies, resculpted face and body, game fur, eye and gum colors, compressed.

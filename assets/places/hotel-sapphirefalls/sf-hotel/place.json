@@ -1,0 +1,358 @@
+{
+ "version": 2,
+ "place": "sf-hotel",
+ "land": "hotel-sapphirefalls",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 819451,
+  "glbBytes": 1622444,
+  "encoding": "gzip",
+  "gpuBytes": 4562686,
+  "kinds": {
+   "POSITION Int16 norm": 1314516,
+   "NORMAL Int8 norm": 657258,
+   "COLOR_0 Uint8 norm": 657258,
+   "index": 586386,
+   "TEXCOORD_0 Float32": 4704,
+   "TEXCOORD_0 Uint16 norm": 28048
+  },
+  "meshes": 6,
+  "primitives": 7,
+  "vertices": 219086,
+  "triangles": 97731,
+  "rawVertexBytes": 7947896
+ },
+ "textures": [
+  {
+   "id": "sfh-stone-color",
+   "file": "sfh-stone-color.ktx2",
+   "top": {
+    "file": "sfh-stone-color.top.ktx2",
+    "bytes": 63586,
+    "width": 512,
+    "height": 512
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.28,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 512,
+   "width": 512,
+   "height": 512,
+   "pxPerM": 91,
+   "srcPxPerM": 91.4,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 41150,
+   "gpu": {
+    "desktop": 349552,
+    "phone": 87408,
+    "astc4": 87408,
+    "etc2": 43704
+   }
+  },
+  {
+   "id": "sfh-glazing-color",
+   "file": "sfh-glazing-color.ktx2",
+   "top": {
+    "file": "sfh-glazing-color.top.ktx2",
+    "bytes": 54010,
+    "width": 1024,
+    "height": 1024
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 3.88,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 1024,
+   "width": 1024,
+   "height": 1024,
+   "pxPerM": 107,
+   "srcPxPerM": 107.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 37216,
+   "gpu": {
+    "desktop": 1398128,
+    "phone": 349552,
+    "astc4": 349552,
+    "etc2": 174776
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "sf-hotel",
+   "bounds": {
+    "min": [
+     -257.89,
+     -2.55,
+     1043.35
+    ],
+    "max": [
+     -30.15,
+     24.64,
+     1319.98
+    ]
+   },
+   "triangles": 598,
+   "vertices": 504,
+   "nodes": 161,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 8256,
+   "decodedBytes": 15032,
+   "encoding": "gzip"
+  },
+  {
+   "id": "sf-hotel-falls",
+   "bounds": {
+    "min": [
+     -157.63,
+     -2.83,
+     1153.56
+    ],
+    "max": [
+     -122.94,
+     4.18,
+     1177.85
+    ]
+   },
+   "triangles": 896,
+   "vertices": 896,
+   "nodes": 257,
+   "kind": "scene",
+   "file": "collision-1.bvhz",
+   "bytes": 18274,
+   "decodedBytes": 24600,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "sfh-envelope",
+   "material": "sfh-envelope",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.78,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "sfh-stone",
+   "material": "sfh-stone",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.92,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "sfh-stone-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "sfh-glazing",
+   "material": "sfh-glazing",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.34,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "sfh-glazing-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "sfh-rockwork",
+   "material": "sfh-rockwork",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.83,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "sfh-garden",
+   "material": "sfh-garden",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.78,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "sfh-cascade",
+   "material": "sfh-cascade",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.24,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {},
+ "bounds": {
+  "min": [
+   -258.5679931640625,
+   -2.820188283920288,
+   1042.8455810546875
+  ],
+  "max": [
+   -29.45536231994629,
+   29.8799991607666,
+   1320.5318603515625
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

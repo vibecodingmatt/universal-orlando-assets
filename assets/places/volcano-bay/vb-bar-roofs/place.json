@@ -1,0 +1,321 @@
+{
+ "version": 2,
+ "place": "vb-bar-roofs",
+ "land": "volcano-bay",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 232300,
+  "glbBytes": 469544,
+  "encoding": "gzip",
+  "gpuBytes": 1298672,
+  "kinds": {
+   "POSITION Int16 norm": 301512,
+   "COLOR_0 Uint8 norm": 150756,
+   "NORMAL Int8 norm": 150756,
+   "index": 304716,
+   "TEXCOORD_0 Uint16 norm": 81236,
+   "TEXCOORD_0 Float32": 8184
+  },
+  "meshes": 5,
+  "primitives": 5,
+  "vertices": 50252,
+  "triangles": 50786,
+  "rawVertexBytes": 1979728
+ },
+ "textures": [
+  {
+   "id": "vb-barroof-thatch-color",
+   "file": "vb-barroof-thatch-color.ktx2",
+   "top": {
+    "file": "vb-barroof-thatch-color.top.ktx2",
+    "bytes": 178819,
+    "width": 1024,
+    "height": 1024
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.13,
+   "upShare": 0.71,
+   "srcW": 1024,
+   "srcH": 1024,
+   "width": 1024,
+   "height": 1024,
+   "pxPerM": 324,
+   "srcPxPerM": 324.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 89842,
+   "gpu": {
+    "desktop": 1398128,
+    "phone": 349552,
+    "astc4": 349552,
+    "etc2": 174776
+   }
+  },
+  {
+   "id": "vb-barroof-canopy-color",
+   "file": "vb-barroof-canopy-color.ktx2",
+   "top": {
+    "file": "vb-barroof-canopy-color.top.ktx2",
+    "bytes": 271408,
+    "width": 2048,
+    "height": 856
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 3.1,
+   "upShare": 0.78,
+   "srcW": 2048,
+   "srcH": 856,
+   "width": 2048,
+   "height": 856,
+   "pxPerM": 174,
+   "srcPxPerM": 173.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 119251,
+   "gpu": {
+    "desktop": 2339280,
+    "phone": 586192,
+    "astc4": 586192,
+    "etc2": 293096
+   }
+  },
+  {
+   "id": "vb-barroof-sails-color",
+   "file": "vb-barroof-sails-color.ktx2",
+   "top": {
+    "file": "vb-barroof-sails-color.top.ktx2",
+    "bytes": 514083,
+    "width": 2048,
+    "height": 1816
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 4.36,
+   "upShare": 0,
+   "srcW": 2048,
+   "srcH": 1812,
+   "width": 2048,
+   "height": 1816,
+   "pxPerM": 138,
+   "srcPxPerM": 137.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 213028,
+   "gpu": {
+    "desktop": 4960496,
+    "phone": 1241328,
+    "astc4": 1241328,
+    "etc2": 620664
+   }
+  }
+ ],
+ "collision": [],
+ "meshes": [
+  {
+   "name": "vb-barroof-wood",
+   "material": "vb-barroof-wood",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.79,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-barroof-thatch",
+   "material": "vb-barroof-thatch",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.84,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-barroof-thatch-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-barroof-canopy",
+   "material": "vb-barroof-canopy",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.84,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-barroof-canopy-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-barroof-sails",
+   "material": "vb-barroof-sails",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.84,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-barroof-sails-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-barroof-lines",
+   "material": "vb-barroof-lines",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.79,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": true,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {},
+ "bounds": {
+  "min": [
+   -388.49005126953125,
+   9.594523429870605,
+   1676.5498046875
+  ],
+  "max": [
+   -369.0384521484375,
+   35.70233917236328,
+   1691.2742919921875
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

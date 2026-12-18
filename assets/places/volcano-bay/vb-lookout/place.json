@@ -1,0 +1,774 @@
+{
+ "version": 2,
+ "place": "vb-lookout",
+ "land": "volcano-bay",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 579255,
+  "glbBytes": 1145948,
+  "encoding": "gzip",
+  "gpuBytes": 2996904,
+  "kinds": {
+   "POSITION Int16 norm": 613848,
+   "COLOR_0 Uint8 norm": 306668,
+   "NORMAL Int8 norm": 306924,
+   "TEXCOORD_0 Uint16 norm": 280068,
+   "index": 712548,
+   "TEXCOORD_0 Float32": 132440,
+   "_INFO Float32": 30560
+  },
+  "meshes": 16,
+  "primitives": 16,
+  "vertices": 102308,
+  "triangles": 118758,
+  "rawVertexBytes": 4405200
+ },
+ "textures": [
+  {
+   "id": "vb-lookout-trim-near-color",
+   "file": "vb-lookout-trim-near-color.ktx2",
+   "top": {
+    "file": "vb-lookout-trim-near-color.top.ktx2",
+    "bytes": 182503,
+    "width": 1024,
+    "height": 1152
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 2.48,
+   "upShare": 0.66,
+   "srcW": 1024,
+   "srcH": 1152,
+   "width": 1024,
+   "height": 1152,
+   "pxPerM": 338,
+   "srcPxPerM": 337.7,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 107798,
+   "gpu": {
+    "desktop": 1572944,
+    "phone": 393296,
+    "astc4": 393296,
+    "etc2": 393296
+   }
+  },
+  {
+   "id": "vb-lookout-pylon-near-color",
+   "file": "vb-lookout-pylon-near-color.ktx2",
+   "top": {
+    "file": "vb-lookout-pylon-near-color.top.ktx2",
+    "bytes": 198369,
+    "width": 1024,
+    "height": 1536
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 6.56,
+   "upShare": 0.03,
+   "srcW": 1024,
+   "srcH": 1536,
+   "width": 1024,
+   "height": 1536,
+   "pxPerM": 218,
+   "srcPxPerM": 218.3,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 112130,
+   "gpu": {
+    "desktop": 2097184,
+    "phone": 524320,
+    "astc4": 524320,
+    "etc2": 524320
+   }
+  },
+  {
+   "id": "vb-lookout-pylon-near-normal",
+   "file": "vb-lookout-pylon-near-normal.ktx2",
+   "top": {
+    "file": "vb-lookout-pylon-near-normal.top.ktx2",
+    "bytes": 50443,
+    "width": 512,
+    "height": 768
+   },
+   "kind": "normal",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": null,
+   "drawsText": false,
+   "aboveGround": 6.56,
+   "upShare": 0.04,
+   "srcW": 512,
+   "srcH": 768,
+   "width": 512,
+   "height": 768,
+   "pxPerM": 109,
+   "srcPxPerM": 108.6,
+   "srgb": false,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 35331,
+   "gpu": {
+    "desktop": 524320,
+    "phone": 131104,
+    "astc4": 131104,
+    "etc2": 65552
+   }
+  },
+  {
+   "id": "vb-lookout-stone-near-color",
+   "file": "vb-lookout-stone-near-color.ktx2",
+   "top": {
+    "file": "vb-lookout-stone-near-color.top.ktx2",
+    "bytes": 191904,
+    "width": 768,
+    "height": 2048
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 3.31,
+   "upShare": 0.12,
+   "srcW": 768,
+   "srcH": 2048,
+   "width": 768,
+   "height": 2048,
+   "pxPerM": 666,
+   "srcPxPerM": 665.8,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 106624,
+   "gpu": {
+    "desktop": 2097232,
+    "phone": 524368,
+    "astc4": 524368,
+    "etc2": 262184
+   }
+  },
+  {
+   "id": "vb-lookout-stone-near-normal",
+   "file": "vb-lookout-stone-near-normal.ktx2",
+   "top": {
+    "file": "vb-lookout-stone-near-normal.top.ktx2",
+    "bytes": 145206,
+    "width": 384,
+    "height": 1024
+   },
+   "kind": "normal",
+   "mode": "uastc",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": null,
+   "drawsText": false,
+   "aboveGround": 3.31,
+   "upShare": 0.13,
+   "srcW": 384,
+   "srcH": 1024,
+   "width": 384,
+   "height": 1024,
+   "pxPerM": 349,
+   "srcPxPerM": 348.7,
+   "srgb": false,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 72966,
+   "gpu": {
+    "desktop": 524368,
+    "phone": 131152,
+    "astc4": 131152,
+    "etc2": 65576
+   }
+  },
+  {
+   "id": "vb-lookout-water-color",
+   "file": "vb-lookout-water-color.ktx2",
+   "top": {
+    "file": "vb-lookout-water-color.top.ktx2",
+    "bytes": 97594,
+    "width": 512,
+    "height": 512
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 1.2,
+   "upShare": 0.16,
+   "srcW": 512,
+   "srcH": 512,
+   "width": 512,
+   "height": 512,
+   "pxPerM": 354,
+   "srcPxPerM": 353.9,
+   "srgb": false,
+   "repeat": true,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 65340,
+   "gpu": {
+    "desktop": 349552,
+    "phone": 87408,
+    "astc4": 87408,
+    "etc2": 43704
+   }
+  }
+ ],
+ "collision": [],
+ "meshes": [
+  {
+   "name": "vb-lookout-trim-near",
+   "material": "vb-lookout-trim-near",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-lookout-trim-near-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-lookout-net-near",
+   "material": "vb-lookout-net-near",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.4,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-lookout-trim-near-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-lookout-glow-near",
+   "material": "vb-lookout-glow-near",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-lookout-trim-near-color",
+     "emissiveMap": "vb-lookout-trim-near-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#ffffff",
+     "emissiveIntensity": 0.35,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-lookout-pylon-near",
+   "material": "vb-lookout-pylon-near",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.62,
+    "metalness": 0.15,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-lookout-pylon-near-color",
+     "normalMap": "vb-lookout-pylon-near-normal"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-lookout-stone-near",
+   "material": "vb-lookout-stone-near",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-lookout-stone-near-color",
+     "normalMap": "vb-lookout-stone-near-normal"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-lookout-paint-near",
+   "material": "vb-lookout-paint-near",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-lookout-rock-near",
+   "material": "vb-lookout-rock-near",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.93,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-lookout-water-near",
+   "material": "vb-lookout-water",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": true,
+    "maps": {
+     "map": "vb-lookout-water-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "vb-lookout-trim-far",
+   "material": "vb-lookout-trim-far",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-lookout-trim-near-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-lookout-net-far",
+   "material": "vb-lookout-net-far",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.4,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-lookout-trim-near-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-lookout-glow-far",
+   "material": "vb-lookout-glow-far",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-lookout-trim-near-color",
+     "emissiveMap": "vb-lookout-trim-near-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#ffffff",
+     "emissiveIntensity": 0.35,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-lookout-pylon-far",
+   "material": "vb-lookout-pylon-far",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.62,
+    "metalness": 0.15,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-lookout-pylon-near-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-lookout-stone-far",
+   "material": "vb-lookout-stone-far",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-lookout-stone-near-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-lookout-paint-far",
+   "material": "vb-lookout-paint-far",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.55,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-lookout-rock-far",
+   "material": "vb-lookout-rock-far",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.93,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-lookout-water-far",
+   "material": "vb-lookout-water",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": true,
+    "maps": {
+     "map": "vb-lookout-water-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {},
+ "bounds": {
+  "min": [
+   -364.4755554199219,
+   6.751339435577393,
+   1790.5677490234375
+  ],
+  "max": [
+   -330.5870056152344,
+   21.93455696105957,
+   1806.5570068359375
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

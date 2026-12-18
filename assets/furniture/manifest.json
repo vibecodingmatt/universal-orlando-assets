@@ -1,0 +1,1 @@
+{"version":1,"format":1,"walkable":[],"water":[],"parts":[{"id":"path-furniture","kind":"zone","file":"furniture.bvhz","encoding":"gzip","bytes":46826,"decodedBytes":102208,"bounds":{"min":[-41.67,-1.29,-292.73],"max":[446.88,12.32,588.17]},"triangles":2508,"vertices":5016}]}

@@ -1,0 +1,586 @@
+{
+ "version": 2,
+ "place": "vb-shops",
+ "land": "volcano-bay",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 611409,
+  "glbBytes": 1283628,
+  "encoding": "gzip",
+  "gpuBytes": 3472745,
+  "kinds": {
+   "POSITION Int16 norm": 794244,
+   "COLOR_0 Uint8 norm": 397122,
+   "index": 623460,
+   "NORMAL Int8 norm": 244803,
+   "TEXCOORD_0 Uint16 norm": 33440,
+   "TEXCOORD_0 Float32": 585432
+  },
+  "meshes": 9,
+  "primitives": 9,
+  "vertices": 132374,
+  "triangles": 103910,
+  "rawVertexBytes": 4808500,
+  "shaped": {
+   "vb-shops": {
+    "normal": "face"
+   }
+  }
+ },
+ "textures": [
+  {
+   "id": "vb-shopart-color",
+   "file": "vb-shopart-color.ktx2",
+   "top": {
+    "file": "vb-shopart-color.top.ktx2",
+    "bytes": 126434,
+    "width": 1024,
+    "height": 1024
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 9.65,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 1024,
+   "width": 1024,
+   "height": 1024,
+   "pxPerM": 85,
+   "srcPxPerM": 85,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 109954,
+   "gpu": {
+    "desktop": 1398128,
+    "phone": 349552,
+    "astc4": 349552,
+    "etc2": 349552
+   }
+  },
+  {
+   "id": "vb-sailcloth-color",
+   "file": "vb-sailcloth-color.ktx2",
+   "top": {
+    "file": "vb-sailcloth-color.top.ktx2",
+    "bytes": 21926,
+    "width": 512,
+    "height": 512
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 9.65,
+   "upShare": 0.86,
+   "srcW": 512,
+   "srcH": 512,
+   "width": 512,
+   "height": 512,
+   "pxPerM": 112,
+   "srcPxPerM": 111.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 16518,
+   "gpu": {
+    "desktop": 349552,
+    "phone": 87408,
+    "astc4": 87408,
+    "etc2": 43704
+   }
+  },
+  {
+   "id": "vb-shopart-eats-color",
+   "file": "vb-shopart-eats-color.ktx2",
+   "top": {
+    "file": "vb-shopart-eats-color.top.ktx2",
+    "bytes": 122170,
+    "width": 1024,
+    "height": 1024
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 0.25,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 1024,
+   "width": 1024,
+   "height": 1024,
+   "pxPerM": 102,
+   "srcPxPerM": 101.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 128207,
+   "gpu": {
+    "desktop": 1398128,
+    "phone": 349552,
+    "astc4": 349552,
+    "etc2": 349552
+   }
+  },
+  {
+   "id": "vb-eatscloth-color",
+   "file": "vb-eatscloth-color.ktx2",
+   "top": {
+    "file": "vb-eatscloth-color.top.ktx2",
+    "bytes": 47594,
+    "width": 1024,
+    "height": 1024
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 256,
+   "why": "roof",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 3.39,
+   "upShare": 0.77,
+   "srcW": 1024,
+   "srcH": 1024,
+   "width": 1024,
+   "height": 1024,
+   "pxPerM": 148,
+   "srcPxPerM": 148.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 35791,
+   "gpu": {
+    "desktop": 1398128,
+    "phone": 349552,
+    "astc4": 349552,
+    "etc2": 349552
+   }
+  },
+  {
+   "id": "vb-shops-straw-color",
+   "file": "vb-shops-straw-color.ktx2",
+   "top": {
+    "file": "vb-shops-straw-color.top.ktx2",
+    "bytes": 203082,
+    "width": 1024,
+    "height": 1024
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 11.57,
+   "upShare": 0.84,
+   "srcW": 1024,
+   "srcH": 1024,
+   "width": 1024,
+   "height": 1024,
+   "pxPerM": 260,
+   "srcPxPerM": 260.2,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 100766,
+   "gpu": {
+    "desktop": 1398128,
+    "phone": 349552,
+    "astc4": 349552,
+    "etc2": 349552
+   }
+  },
+  {
+   "id": "vb-shops-foliage-color",
+   "file": "vb-shops-foliage-color.ktx2",
+   "top": {
+    "file": "vb-shops-foliage-color.top.ktx2",
+    "bytes": 68151,
+    "width": 512,
+    "height": 512
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 9.6,
+   "upShare": 0.51,
+   "srcW": 512,
+   "srcH": 512,
+   "width": 512,
+   "height": 512,
+   "pxPerM": 184,
+   "srcPxPerM": 184.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 52257,
+   "gpu": {
+    "desktop": 349552,
+    "phone": 87408,
+    "astc4": 87408,
+    "etc2": 87408
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "vb-shops",
+   "bounds": {
+    "min": [
+     -248.31,
+     0,
+     1711.19
+    ],
+    "max": [
+     -248.28,
+     0,
+     1711.22
+    ]
+   },
+   "triangles": 1,
+   "vertices": 3,
+   "nodes": 1,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 237,
+   "decodedBytes": 296,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "vb-shops",
+   "material": "vb-shops",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.79,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-shops-trunks",
+   "material": "vb-shops-trunks",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.79,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-shopart",
+   "material": "vb-shopart",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-shopart-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-sailcloth",
+   "material": "vb-sailcloth",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-sailcloth-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-shopart-eats",
+   "material": "vb-shopart-eats",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-shopart-eats-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-eatscloth",
+   "material": "vb-eatscloth",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-eatscloth-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-shops-straw",
+   "material": "vb-shops-straw",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.88,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.42,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-shops-straw-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-shops-straw-near",
+   "material": "vb-shops-straw",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.88,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.42,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-shops-straw-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-shops-foliage",
+   "material": "vb-shops-foliage",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.32,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-shops-foliage-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {},
+ "bounds": {
+  "min": [
+   -530.1500244140625,
+   9.399999618530273,
+   1614.6009521484375
+  ],
+  "max": [
+   -195.68553161621094,
+   24.305158615112305,
+   1817.1500244140625
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

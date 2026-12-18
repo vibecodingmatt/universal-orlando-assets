@@ -1,0 +1,5829 @@
+{
+ "version": 2,
+ "place": "toon-north",
+ "land": "ioa-toon",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 343840,
+  "glbBytes": 766456,
+  "encoding": "gzip",
+  "gpuBytes": 2461320,
+  "kinds": {
+   "TEXCOORD_0 Float32": 631512,
+   "POSITION Int16 norm": 497862,
+   "NORMAL Int8 norm": 248931,
+   "COLOR_0 Uint8 norm": 245577,
+   "index": 323424,
+   "TEXCOORD_0 Uint16 norm": 16152
+  },
+  "meshes": 82,
+  "primitives": 82,
+  "vertices": 82977,
+  "triangles": 53904,
+  "rawVertexBytes": 3637572
+ },
+ "textures": [
+  {
+   "id": "toon-north-word-TUMBLEWEEDS-color",
+   "file": "toon-north-word-TUMBLEWEEDS-color.ktx2",
+   "top": {
+    "file": "toon-north-word-TUMBLEWEEDS-color.top.ktx2",
+    "bytes": 25991,
+    "width": 1416,
+    "height": 160
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.01,
+   "upShare": 0,
+   "srcW": 1412,
+   "srcH": 159,
+   "width": 1416,
+   "height": 160,
+   "pxPerM": 555,
+   "srcPxPerM": 553.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 24588,
+   "gpu": {
+    "desktop": 302656,
+    "phone": 76096,
+    "astc4": 76096,
+    "etc2": 76096
+   }
+  },
+  {
+   "id": "toon-north-word-edge-TUMBLEWEEDS-color",
+   "file": "toon-north-word-edge-TUMBLEWEEDS-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-TUMBLEWEEDS-color.top.ktx2",
+    "bytes": 13683,
+    "width": 1416,
+    "height": 160
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.01,
+   "upShare": 0,
+   "srcW": 1412,
+   "srcH": 159,
+   "width": 1416,
+   "height": 160,
+   "pxPerM": 555,
+   "srcPxPerM": 553.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 22238,
+   "gpu": {
+    "desktop": 302656,
+    "phone": 76096,
+    "astc4": 76096,
+    "etc2": 76096
+   }
+  },
+  {
+   "id": "toon-north-news-sunday-color",
+   "file": "toon-north-news-sunday-color.ktx2",
+   "top": {
+    "file": "toon-north-news-sunday-color.top.ktx2",
+    "bytes": 31273,
+    "width": 1024,
+    "height": 760
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 0.87,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 761,
+   "width": 1024,
+   "height": 760,
+   "pxPerM": 122,
+   "srcPxPerM": 121.6,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 52215,
+   "gpu": {
+    "desktop": 1038384,
+    "phone": 260144,
+    "astc4": 260144,
+    "etc2": 130072
+   }
+  },
+  {
+   "id": "toon-north-word-HAGAR-color",
+   "file": "toon-north-word-HAGAR-color.ktx2",
+   "top": {
+    "file": "toon-north-word-HAGAR-color.top.ktx2",
+    "bytes": 17733,
+    "width": 680,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 10.36,
+   "upShare": 0,
+   "srcW": 680,
+   "srcH": 167,
+   "width": 680,
+   "height": 168,
+   "pxPerM": 227,
+   "srcPxPerM": 226.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 19299,
+   "gpu": {
+    "desktop": 153312,
+    "phone": 39072,
+    "astc4": 39072,
+    "etc2": 39072
+   }
+  },
+  {
+   "id": "toon-north-word-edge-HAGAR-color",
+   "file": "toon-north-word-edge-HAGAR-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-HAGAR-color.top.ktx2",
+    "bytes": 7591,
+    "width": 680,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 10.36,
+   "upShare": 0,
+   "srcW": 680,
+   "srcH": 167,
+   "width": 680,
+   "height": 168,
+   "pxPerM": 227,
+   "srcPxPerM": 226.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 12170,
+   "gpu": {
+    "desktop": 153312,
+    "phone": 39072,
+    "astc4": 39072,
+    "etc2": 39072
+   }
+  },
+  {
+   "id": "toon-north-news-comics-color",
+   "file": "toon-north-news-comics-color.ktx2",
+   "top": {
+    "file": "toon-north-news-comics-color.top.ktx2",
+    "bytes": 50412,
+    "width": 1024,
+    "height": 1040
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 0.82,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 1037,
+   "width": 1024,
+   "height": 1040,
+   "pxPerM": 186,
+   "srcPxPerM": 186.4,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 67259,
+   "gpu": {
+    "desktop": 1420400,
+    "phone": 355440,
+    "astc4": 355440,
+    "etc2": 177720
+   }
+  },
+  {
+   "id": "toon-north-word-CROCK-color",
+   "file": "toon-north-word-CROCK-color.ktx2",
+   "top": {
+    "file": "toon-north-word-CROCK-color.top.ktx2",
+    "bytes": 24107,
+    "width": 680,
+    "height": 160
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.95,
+   "upShare": 0,
+   "srcW": 676,
+   "srcH": 163,
+   "width": 680,
+   "height": 160,
+   "pxPerM": 222,
+   "srcPxPerM": 220.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 20070,
+   "gpu": {
+    "desktop": 145472,
+    "phone": 36672,
+    "astc4": 36672,
+    "etc2": 36672
+   }
+  },
+  {
+   "id": "toon-north-word-edge-CROCK-color",
+   "file": "toon-north-word-edge-CROCK-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-CROCK-color.top.ktx2",
+    "bytes": 11878,
+    "width": 680,
+    "height": 160
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.95,
+   "upShare": 0,
+   "srcW": 676,
+   "srcH": 163,
+   "width": 680,
+   "height": 160,
+   "pxPerM": 222,
+   "srcPxPerM": 220.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 15633,
+   "gpu": {
+    "desktop": 145472,
+    "phone": 36672,
+    "astc4": 36672,
+    "etc2": 36672
+   }
+  },
+  {
+   "id": "toon-north-word-F-color",
+   "file": "toon-north-word-F-color.ktx2",
+   "top": {
+    "file": "toon-north-word-F-color.top.ktx2",
+    "bytes": 1802,
+    "width": 152,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.83,
+   "upShare": 0,
+   "srcW": 151,
+   "srcH": 168,
+   "width": 152,
+   "height": 168,
+   "pxPerM": 178,
+   "srcPxPerM": 176.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 3314,
+   "gpu": {
+    "desktop": 34368,
+    "phone": 8832,
+    "astc4": 8832,
+    "etc2": 8832
+   }
+  },
+  {
+   "id": "toon-north-word-edge-F-color",
+   "file": "toon-north-word-edge-F-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-F-color.top.ktx2",
+    "bytes": 1195,
+    "width": 152,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.83,
+   "upShare": 0,
+   "srcW": 151,
+   "srcH": 168,
+   "width": 152,
+   "height": 168,
+   "pxPerM": 178,
+   "srcPxPerM": 176.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2679,
+   "gpu": {
+    "desktop": 34368,
+    "phone": 8832,
+    "astc4": 8832,
+    "etc2": 8832
+   }
+  },
+  {
+   "id": "toon-north-word-L-color",
+   "file": "toon-north-word-L-color.ktx2",
+   "top": {
+    "file": "toon-north-word-L-color.top.ktx2",
+    "bytes": 1340,
+    "width": 152,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.39,
+   "upShare": 0,
+   "srcW": 151,
+   "srcH": 168,
+   "width": 152,
+   "height": 168,
+   "pxPerM": 178,
+   "srcPxPerM": 176.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2763,
+   "gpu": {
+    "desktop": 34368,
+    "phone": 8832,
+    "astc4": 8832,
+    "etc2": 8832
+   }
+  },
+  {
+   "id": "toon-north-word-edge-L-color",
+   "file": "toon-north-word-edge-L-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-L-color.top.ktx2",
+    "bytes": 1006,
+    "width": 152,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.39,
+   "upShare": 0,
+   "srcW": 151,
+   "srcH": 168,
+   "width": 152,
+   "height": 168,
+   "pxPerM": 178,
+   "srcPxPerM": 176.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2440,
+   "gpu": {
+    "desktop": 34368,
+    "phone": 8832,
+    "astc4": 8832,
+    "etc2": 8832
+   }
+  },
+  {
+   "id": "toon-north-word-A-color",
+   "file": "toon-north-word-A-color.ktx2",
+   "top": {
+    "file": "toon-north-word-A-color.top.ktx2",
+    "bytes": 5231,
+    "width": 168,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.88,
+   "upShare": 0,
+   "srcW": 169,
+   "srcH": 168,
+   "width": 168,
+   "height": 168,
+   "pxPerM": 176,
+   "srcPxPerM": 176.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 5038,
+   "gpu": {
+    "desktop": 38032,
+    "phone": 9808,
+    "astc4": 9808,
+    "etc2": 9808
+   }
+  },
+  {
+   "id": "toon-north-word-edge-A-color",
+   "file": "toon-north-word-edge-A-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-A-color.top.ktx2",
+    "bytes": 2463,
+    "width": 168,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.88,
+   "upShare": 0,
+   "srcW": 169,
+   "srcH": 168,
+   "width": 168,
+   "height": 168,
+   "pxPerM": 176,
+   "srcPxPerM": 176.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 3914,
+   "gpu": {
+    "desktop": 38032,
+    "phone": 9808,
+    "astc4": 9808,
+    "etc2": 9808
+   }
+  },
+  {
+   "id": "toon-north-word-S-color",
+   "file": "toon-north-word-S-color.ktx2",
+   "top": {
+    "file": "toon-north-word-S-color.top.ktx2",
+    "bytes": 6725,
+    "width": 160,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 6.39,
+   "upShare": 0,
+   "srcW": 160,
+   "srcH": 169,
+   "width": 160,
+   "height": 168,
+   "pxPerM": 178,
+   "srcPxPerM": 177.9,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 5787,
+   "gpu": {
+    "desktop": 36080,
+    "phone": 9200,
+    "astc4": 9200,
+    "etc2": 9200
+   }
+  },
+  {
+   "id": "toon-north-word-edge-S-color",
+   "file": "toon-north-word-edge-S-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-S-color.top.ktx2",
+    "bytes": 2808,
+    "width": 160,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 6.39,
+   "upShare": 0,
+   "srcW": 160,
+   "srcH": 169,
+   "width": 160,
+   "height": 168,
+   "pxPerM": 178,
+   "srcPxPerM": 177.9,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 4181,
+   "gpu": {
+    "desktop": 36080,
+    "phone": 9200,
+    "astc4": 9200,
+    "etc2": 9200
+   }
+  },
+  {
+   "id": "toon-north-word-H-color",
+   "file": "toon-north-word-H-color.ktx2",
+   "top": {
+    "file": "toon-north-word-H-color.top.ktx2",
+    "bytes": 1932,
+    "width": 176,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 6.78,
+   "upShare": 0,
+   "srcW": 178,
+   "srcH": 168,
+   "width": 176,
+   "height": 168,
+   "pxPerM": 175,
+   "srcPxPerM": 176.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 3511,
+   "gpu": {
+    "desktop": 39712,
+    "phone": 10144,
+    "astc4": 10144,
+    "etc2": 10144
+   }
+  },
+  {
+   "id": "toon-north-word-edge-H-color",
+   "file": "toon-north-word-edge-H-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-H-color.top.ktx2",
+    "bytes": 1321,
+    "width": 176,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 6.78,
+   "upShare": 0,
+   "srcW": 178,
+   "srcH": 168,
+   "width": 176,
+   "height": 168,
+   "pxPerM": 175,
+   "srcPxPerM": 176.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 3141,
+   "gpu": {
+    "desktop": 39712,
+    "phone": 10144,
+    "astc4": 10144,
+    "etc2": 10144
+   }
+  },
+  {
+   "id": "toon-north-word-G-color",
+   "file": "toon-north-word-G-color.ktx2",
+   "top": {
+    "file": "toon-north-word-G-color.top.ktx2",
+    "bytes": 6885,
+    "width": 176,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.34,
+   "upShare": 0,
+   "srcW": 178,
+   "srcH": 169,
+   "width": 176,
+   "height": 168,
+   "pxPerM": 145,
+   "srcPxPerM": 147,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 5992,
+   "gpu": {
+    "desktop": 39712,
+    "phone": 10144,
+    "astc4": 10144,
+    "etc2": 10144
+   }
+  },
+  {
+   "id": "toon-north-word-edge-G-color",
+   "file": "toon-north-word-edge-G-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-G-color.top.ktx2",
+    "bytes": 3180,
+    "width": 176,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.34,
+   "upShare": 0,
+   "srcW": 178,
+   "srcH": 169,
+   "width": 176,
+   "height": 168,
+   "pxPerM": 145,
+   "srcPxPerM": 147,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 4422,
+   "gpu": {
+    "desktop": 39712,
+    "phone": 10144,
+    "astc4": 10144,
+    "etc2": 10144
+   }
+  },
+  {
+   "id": "toon-north-word-O-color",
+   "file": "toon-north-word-O-color.ktx2",
+   "top": {
+    "file": "toon-north-word-O-color.top.ktx2",
+    "bytes": 7260,
+    "width": 176,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.98,
+   "upShare": 0,
+   "srcW": 178,
+   "srcH": 169,
+   "width": 176,
+   "height": 168,
+   "pxPerM": 145,
+   "srcPxPerM": 147,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 5879,
+   "gpu": {
+    "desktop": 39712,
+    "phone": 10144,
+    "astc4": 10144,
+    "etc2": 10144
+   }
+  },
+  {
+   "id": "toon-north-word-edge-O-color",
+   "file": "toon-north-word-edge-O-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-O-color.top.ktx2",
+    "bytes": 3371,
+    "width": 176,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.98,
+   "upShare": 0,
+   "srcW": 178,
+   "srcH": 169,
+   "width": 176,
+   "height": 168,
+   "pxPerM": 145,
+   "srcPxPerM": 147,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 4716,
+   "gpu": {
+    "desktop": 39712,
+    "phone": 10144,
+    "astc4": 10144,
+    "etc2": 10144
+   }
+  },
+  {
+   "id": "toon-north-word-R-color",
+   "file": "toon-north-word-R-color.ktx2",
+   "top": {
+    "file": "toon-north-word-R-color.top.ktx2",
+    "bytes": 4129,
+    "width": 168,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.13,
+   "upShare": 0,
+   "srcW": 169,
+   "srcH": 168,
+   "width": 168,
+   "height": 168,
+   "pxPerM": 145,
+   "srcPxPerM": 146.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 4761,
+   "gpu": {
+    "desktop": 38032,
+    "phone": 9808,
+    "astc4": 9808,
+    "etc2": 9808
+   }
+  },
+  {
+   "id": "toon-north-word-edge-R-color",
+   "file": "toon-north-word-edge-R-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-R-color.top.ktx2",
+    "bytes": 2153,
+    "width": 168,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.13,
+   "upShare": 0,
+   "srcW": 169,
+   "srcH": 168,
+   "width": 168,
+   "height": 168,
+   "pxPerM": 145,
+   "srcPxPerM": 146.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 3541,
+   "gpu": {
+    "desktop": 38032,
+    "phone": 9808,
+    "astc4": 9808,
+    "etc2": 9808
+   }
+  },
+  {
+   "id": "toon-north-word-D-color",
+   "file": "toon-north-word-D-color.ktx2",
+   "top": {
+    "file": "toon-north-word-D-color.top.ktx2",
+    "bytes": 3796,
+    "width": 168,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 6.64,
+   "upShare": 0,
+   "srcW": 169,
+   "srcH": 168,
+   "width": 168,
+   "height": 168,
+   "pxPerM": 145,
+   "srcPxPerM": 146.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 4261,
+   "gpu": {
+    "desktop": 38032,
+    "phone": 9808,
+    "astc4": 9808,
+    "etc2": 9808
+   }
+  },
+  {
+   "id": "toon-north-word-edge-D-color",
+   "file": "toon-north-word-edge-D-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-D-color.top.ktx2",
+    "bytes": 1983,
+    "width": 168,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 6.64,
+   "upShare": 0,
+   "srcW": 169,
+   "srcH": 168,
+   "width": 168,
+   "height": 168,
+   "pxPerM": 145,
+   "srcPxPerM": 146.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 3380,
+   "gpu": {
+    "desktop": 38032,
+    "phone": 9808,
+    "astc4": 9808,
+    "etc2": 9808
+   }
+  },
+  {
+   "id": "toon-north-word-N-color",
+   "file": "toon-north-word-N-color.ktx2",
+   "top": {
+    "file": "toon-north-word-N-color.top.ktx2",
+    "bytes": 3236,
+    "width": 176,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.23,
+   "upShare": 0,
+   "srcW": 178,
+   "srcH": 168,
+   "width": 176,
+   "height": 168,
+   "pxPerM": 144,
+   "srcPxPerM": 146.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 4043,
+   "gpu": {
+    "desktop": 39712,
+    "phone": 10144,
+    "astc4": 10144,
+    "etc2": 10144
+   }
+  },
+  {
+   "id": "toon-north-word-edge-N-color",
+   "file": "toon-north-word-edge-N-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-N-color.top.ktx2",
+    "bytes": 1714,
+    "width": 176,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.23,
+   "upShare": 0,
+   "srcW": 178,
+   "srcH": 168,
+   "width": 176,
+   "height": 168,
+   "pxPerM": 144,
+   "srcPxPerM": 146.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 3192,
+   "gpu": {
+    "desktop": 39712,
+    "phone": 10144,
+    "astc4": 10144,
+    "etc2": 10144
+   }
+  },
+  {
+   "id": "toon-north-word-Shoe-color",
+   "file": "toon-north-word-Shoe-color.ktx2",
+   "top": {
+    "file": "toon-north-word-Shoe-color.top.ktx2",
+    "bytes": 17190,
+    "width": 480,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.25,
+   "upShare": 0,
+   "srcW": 482,
+   "srcH": 171,
+   "width": 480,
+   "height": 168,
+   "pxPerM": 141,
+   "srcPxPerM": 141.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 14431,
+   "gpu": {
+    "desktop": 108096,
+    "phone": 27456,
+    "astc4": 27456,
+    "etc2": 27456
+   }
+  },
+  {
+   "id": "toon-north-word-edge-Shoe-color",
+   "file": "toon-north-word-edge-Shoe-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-Shoe-color.top.ktx2",
+    "bytes": 6689,
+    "width": 480,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.25,
+   "upShare": 0,
+   "srcW": 482,
+   "srcH": 171,
+   "width": 480,
+   "height": 168,
+   "pxPerM": 141,
+   "srcPxPerM": 141.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 9207,
+   "gpu": {
+    "desktop": 108096,
+    "phone": 27456,
+    "astc4": 27456,
+    "etc2": 27456
+   }
+  },
+  {
+   "id": "toon-north-word-Photo-Funnies-color",
+   "file": "toon-north-word-Photo-Funnies-color.ktx2",
+   "top": {
+    "file": "toon-north-word-Photo-Funnies-color.top.ktx2",
+    "bytes": 41289,
+    "width": 1232,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.62,
+   "upShare": 0,
+   "srcW": 1234,
+   "srcH": 167,
+   "width": 1232,
+   "height": 168,
+   "pxPerM": 308,
+   "srcPxPerM": 308.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 33723,
+   "gpu": {
+    "desktop": 277472,
+    "phone": 70496,
+    "astc4": 70496,
+    "etc2": 70496
+   }
+  },
+  {
+   "id": "toon-north-word-edge-Photo-Funnies-color",
+   "file": "toon-north-word-edge-Photo-Funnies-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-Photo-Funnies-color.top.ktx2",
+    "bytes": 18422,
+    "width": 1232,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.62,
+   "upShare": 0,
+   "srcW": 1234,
+   "srcH": 167,
+   "width": 1232,
+   "height": 168,
+   "pxPerM": 308,
+   "srcPxPerM": 308.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 24590,
+   "gpu": {
+    "desktop": 277472,
+    "phone": 70496,
+    "astc4": 70496,
+    "etc2": 70496
+   }
+  },
+  {
+   "id": "toon-north-word-S-2-color",
+   "file": "toon-north-word-S-2-color.ktx2",
+   "top": {
+    "file": "toon-north-word-S-2-color.top.ktx2",
+    "bytes": 4474,
+    "width": 96,
+    "height": 112
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.26,
+   "upShare": 0,
+   "srcW": 134,
+   "srcH": 154,
+   "width": 96,
+   "height": 112,
+   "pxPerM": 248,
+   "srcPxPerM": 345.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 3599,
+   "gpu": {
+    "desktop": 14400,
+    "phone": 3648,
+    "astc4": 3648,
+    "etc2": 3648
+   }
+  },
+  {
+   "id": "toon-north-word-edge-S-2-color",
+   "file": "toon-north-word-edge-S-2-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-S-2-color.top.ktx2",
+    "bytes": 3073,
+    "width": 96,
+    "height": 112
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.26,
+   "upShare": 0,
+   "srcW": 134,
+   "srcH": 154,
+   "width": 96,
+   "height": 112,
+   "pxPerM": 248,
+   "srcPxPerM": 345.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 3252,
+   "gpu": {
+    "desktop": 14400,
+    "phone": 3648,
+    "astc4": 3648,
+    "etc2": 3648
+   }
+  },
+  {
+   "id": "toon-north-word-U-color",
+   "file": "toon-north-word-U-color.ktx2",
+   "top": {
+    "file": "toon-north-word-U-color.top.ktx2",
+    "bytes": 2681,
+    "width": 96,
+    "height": 96
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.68,
+   "upShare": 0,
+   "srcW": 164,
+   "srcH": 154,
+   "width": 96,
+   "height": 96,
+   "pxPerM": 248,
+   "srcPxPerM": 423.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2605,
+   "gpu": {
+    "desktop": 12336,
+    "phone": 3120,
+    "astc4": 3120,
+    "etc2": 3120
+   }
+  },
+  {
+   "id": "toon-north-word-edge-U-color",
+   "file": "toon-north-word-edge-U-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-U-color.top.ktx2",
+    "bytes": 1943,
+    "width": 96,
+    "height": 96
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.68,
+   "upShare": 0,
+   "srcW": 164,
+   "srcH": 154,
+   "width": 96,
+   "height": 96,
+   "pxPerM": 248,
+   "srcPxPerM": 423.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2457,
+   "gpu": {
+    "desktop": 12336,
+    "phone": 3120,
+    "astc4": 3120,
+    "etc2": 3120
+   }
+  },
+  {
+   "id": "toon-north-word-N-2-color",
+   "file": "toon-north-word-N-2-color.ktx2",
+   "top": {
+    "file": "toon-north-word-N-2-color.top.ktx2",
+    "bytes": 2931,
+    "width": 96,
+    "height": 96
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 8.01,
+   "upShare": 0,
+   "srcW": 165,
+   "srcH": 154,
+   "width": 96,
+   "height": 96,
+   "pxPerM": 248,
+   "srcPxPerM": 425.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2870,
+   "gpu": {
+    "desktop": 12336,
+    "phone": 3120,
+    "astc4": 3120,
+    "etc2": 3120
+   }
+  },
+  {
+   "id": "toon-north-word-edge-N-2-color",
+   "file": "toon-north-word-edge-N-2-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-N-2-color.top.ktx2",
+    "bytes": 2071,
+    "width": 96,
+    "height": 96
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 8.01,
+   "upShare": 0,
+   "srcW": 165,
+   "srcH": 154,
+   "width": 96,
+   "height": 96,
+   "pxPerM": 248,
+   "srcPxPerM": 425.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2707,
+   "gpu": {
+    "desktop": 12336,
+    "phone": 3120,
+    "astc4": 3120,
+    "etc2": 3120
+   }
+  },
+  {
+   "id": "toon-north-word-D-2-color",
+   "file": "toon-north-word-D-2-color.ktx2",
+   "top": {
+    "file": "toon-north-word-D-2-color.top.ktx2",
+    "bytes": 2765,
+    "width": 96,
+    "height": 96
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 8.27,
+   "upShare": 0,
+   "srcW": 164,
+   "srcH": 154,
+   "width": 96,
+   "height": 96,
+   "pxPerM": 248,
+   "srcPxPerM": 423.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2696,
+   "gpu": {
+    "desktop": 12336,
+    "phone": 3120,
+    "astc4": 3120,
+    "etc2": 3120
+   }
+  },
+  {
+   "id": "toon-north-word-edge-D-2-color",
+   "file": "toon-north-word-edge-D-2-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-D-2-color.top.ktx2",
+    "bytes": 1936,
+    "width": 96,
+    "height": 96
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 8.27,
+   "upShare": 0,
+   "srcW": 164,
+   "srcH": 154,
+   "width": 96,
+   "height": 96,
+   "pxPerM": 248,
+   "srcPxPerM": 423.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2559,
+   "gpu": {
+    "desktop": 12336,
+    "phone": 3120,
+    "astc4": 3120,
+    "etc2": 3120
+   }
+  },
+  {
+   "id": "toon-north-word-A-2-color",
+   "file": "toon-north-word-A-2-color.ktx2",
+   "top": {
+    "file": "toon-north-word-A-2-color.top.ktx2",
+    "bytes": 3187,
+    "width": 96,
+    "height": 104
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 8.45,
+   "upShare": 0,
+   "srcW": 152,
+   "srcH": 154,
+   "width": 96,
+   "height": 104,
+   "pxPerM": 248,
+   "srcPxPerM": 392.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2889,
+   "gpu": {
+    "desktop": 13440,
+    "phone": 3456,
+    "astc4": 3456,
+    "etc2": 3456
+   }
+  },
+  {
+   "id": "toon-north-word-edge-A-2-color",
+   "file": "toon-north-word-edge-A-2-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-A-2-color.top.ktx2",
+    "bytes": 2246,
+    "width": 96,
+    "height": 104
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 8.45,
+   "upShare": 0,
+   "srcW": 152,
+   "srcH": 154,
+   "width": 96,
+   "height": 104,
+   "pxPerM": 248,
+   "srcPxPerM": 392.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2690,
+   "gpu": {
+    "desktop": 13440,
+    "phone": 3456,
+    "astc4": 3456,
+    "etc2": 3456
+   }
+  },
+  {
+   "id": "toon-north-word-Y-color",
+   "file": "toon-north-word-Y-color.ktx2",
+   "top": {
+    "file": "toon-north-word-Y-color.top.ktx2",
+    "bytes": 2921,
+    "width": 96,
+    "height": 104
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 8.59,
+   "upShare": 0,
+   "srcW": 148,
+   "srcH": 154,
+   "width": 96,
+   "height": 104,
+   "pxPerM": 248,
+   "srcPxPerM": 381.9,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2857,
+   "gpu": {
+    "desktop": 13440,
+    "phone": 3456,
+    "astc4": 3456,
+    "etc2": 3456
+   }
+  },
+  {
+   "id": "toon-north-word-edge-Y-color",
+   "file": "toon-north-word-edge-Y-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-Y-color.top.ktx2",
+    "bytes": 2090,
+    "width": 96,
+    "height": 104
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 8.59,
+   "upShare": 0,
+   "srcW": 148,
+   "srcH": 154,
+   "width": 96,
+   "height": 104,
+   "pxPerM": 248,
+   "srcPxPerM": 381.9,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2730,
+   "gpu": {
+    "desktop": 13440,
+    "phone": 3456,
+    "astc4": 3456,
+    "etc2": 3456
+   }
+  },
+  {
+   "id": "toon-north-word-F-2-color",
+   "file": "toon-north-word-F-2-color.ktx2",
+   "top": {
+    "file": "toon-north-word-F-2-color.top.ktx2",
+    "bytes": 2258,
+    "width": 96,
+    "height": 112
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 8.67,
+   "upShare": 0,
+   "srcW": 138,
+   "srcH": 154,
+   "width": 96,
+   "height": 112,
+   "pxPerM": 248,
+   "srcPxPerM": 356.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2739,
+   "gpu": {
+    "desktop": 14400,
+    "phone": 3648,
+    "astc4": 3648,
+    "etc2": 3648
+   }
+  },
+  {
+   "id": "toon-north-word-edge-F-2-color",
+   "file": "toon-north-word-edge-F-2-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-F-2-color.top.ktx2",
+    "bytes": 1753,
+    "width": 96,
+    "height": 112
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 8.67,
+   "upShare": 0,
+   "srcW": 138,
+   "srcH": 154,
+   "width": 96,
+   "height": 112,
+   "pxPerM": 248,
+   "srcPxPerM": 356.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2545,
+   "gpu": {
+    "desktop": 14400,
+    "phone": 3648,
+    "astc4": 3648,
+    "etc2": 3648
+   }
+  },
+  {
+   "id": "toon-north-word-I-color",
+   "file": "toon-north-word-I-color.ktx2",
+   "top": {
+    "file": "toon-north-word-I-color.top.ktx2",
+    "bytes": 1840,
+    "width": 104,
+    "height": 152
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.92,
+   "upShare": 0,
+   "srcW": 102,
+   "srcH": 154,
+   "width": 104,
+   "height": 152,
+   "pxPerM": 268,
+   "srcPxPerM": 263.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2693,
+   "gpu": {
+    "desktop": 21344,
+    "phone": 5536,
+    "astc4": 5536,
+    "etc2": 5536
+   }
+  },
+  {
+   "id": "toon-north-word-edge-I-color",
+   "file": "toon-north-word-edge-I-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-I-color.top.ktx2",
+    "bytes": 1233,
+    "width": 104,
+    "height": 152
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.92,
+   "upShare": 0,
+   "srcW": 102,
+   "srcH": 154,
+   "width": 104,
+   "height": 152,
+   "pxPerM": 268,
+   "srcPxPerM": 263.2,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2466,
+   "gpu": {
+    "desktop": 21344,
+    "phone": 5536,
+    "astc4": 5536,
+    "etc2": 5536
+   }
+  },
+  {
+   "id": "toon-north-word-E-color",
+   "file": "toon-north-word-E-color.ktx2",
+   "top": {
+    "file": "toon-north-word-E-color.top.ktx2",
+    "bytes": 2585,
+    "width": 96,
+    "height": 104
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.67,
+   "upShare": 0,
+   "srcW": 146,
+   "srcH": 154,
+   "width": 96,
+   "height": 104,
+   "pxPerM": 248,
+   "srcPxPerM": 376.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2816,
+   "gpu": {
+    "desktop": 13440,
+    "phone": 3456,
+    "astc4": 3456,
+    "etc2": 3456
+   }
+  },
+  {
+   "id": "toon-north-word-edge-E-color",
+   "file": "toon-north-word-edge-E-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-E-color.top.ktx2",
+    "bytes": 1998,
+    "width": 96,
+    "height": 104
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 7.67,
+   "upShare": 0,
+   "srcW": 146,
+   "srcH": 154,
+   "width": 96,
+   "height": 104,
+   "pxPerM": 248,
+   "srcPxPerM": 376.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 2663,
+   "gpu": {
+    "desktop": 13440,
+    "phone": 3456,
+    "astc4": 3456,
+    "etc2": 3456
+   }
+  },
+  {
+   "id": "toon-north-plate-PHANTOM-board-color",
+   "file": "toon-north-plate-PHANTOM-board-color.ktx2",
+   "top": {
+    "file": "toon-north-plate-PHANTOM-board-color.top.ktx2",
+    "bytes": 25463,
+    "width": 1264,
+    "height": 256
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.95,
+   "upShare": 0,
+   "srcW": 1265,
+   "srcH": 253,
+   "width": 1264,
+   "height": 256,
+   "pxPerM": 352,
+   "srcPxPerM": 352.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 15941,
+   "gpu": {
+    "desktop": 431600,
+    "phone": 108016,
+    "astc4": 108016,
+    "etc2": 108016
+   }
+  },
+  {
+   "id": "toon-north-plate-edge-PHANTOM-board-color",
+   "file": "toon-north-plate-edge-PHANTOM-board-color.ktx2",
+   "top": {
+    "file": "toon-north-plate-edge-PHANTOM-board-color.top.ktx2",
+    "bytes": 8918,
+    "width": 1264,
+    "height": 256
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.95,
+   "upShare": 0,
+   "srcW": 1265,
+   "srcH": 253,
+   "width": 1264,
+   "height": 256,
+   "pxPerM": 352,
+   "srcPxPerM": 352.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 13777,
+   "gpu": {
+    "desktop": 431600,
+    "phone": 108016,
+    "astc4": 108016,
+    "etc2": 108016
+   }
+  },
+  {
+   "id": "toon-north-plate-PHANTOM-color",
+   "file": "toon-north-plate-PHANTOM-color.ktx2",
+   "top": {
+    "file": "toon-north-plate-PHANTOM-color.top.ktx2",
+    "bytes": 51453,
+    "width": 1264,
+    "height": 256
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.95,
+   "upShare": 0,
+   "srcW": 1265,
+   "srcH": 253,
+   "width": 1264,
+   "height": 256,
+   "pxPerM": 352,
+   "srcPxPerM": 352.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 37197,
+   "gpu": {
+    "desktop": 431600,
+    "phone": 108016,
+    "astc4": 108016,
+    "etc2": 108016
+   }
+  },
+  {
+   "id": "toon-north-plate-edge-PHANTOM-color",
+   "file": "toon-north-plate-edge-PHANTOM-color.ktx2",
+   "top": {
+    "file": "toon-north-plate-edge-PHANTOM-color.top.ktx2",
+    "bytes": 21117,
+    "width": 1264,
+    "height": 256
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.95,
+   "upShare": 0,
+   "srcW": 1265,
+   "srcH": 253,
+   "width": 1264,
+   "height": 256,
+   "pxPerM": 352,
+   "srcPxPerM": 352.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 26802,
+   "gpu": {
+    "desktop": 431600,
+    "phone": 108016,
+    "astc4": 108016,
+    "etc2": 108016
+   }
+  },
+  {
+   "id": "toon-north-word-The-color",
+   "file": "toon-north-word-The-color.ktx2",
+   "top": {
+    "file": "toon-north-word-The-color.top.ktx2",
+    "bytes": 10684,
+    "width": 240,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.47,
+   "upShare": 0,
+   "srcW": 239,
+   "srcH": 171,
+   "width": 240,
+   "height": 168,
+   "pxPerM": 316,
+   "srcPxPerM": 315,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 8900,
+   "gpu": {
+    "desktop": 54096,
+    "phone": 13776,
+    "astc4": 13776,
+    "etc2": 13776
+   }
+  },
+  {
+   "id": "toon-north-word-edge-The-color",
+   "file": "toon-north-word-edge-The-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-The-color.top.ktx2",
+    "bytes": 4743,
+    "width": 240,
+    "height": 168
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.47,
+   "upShare": 0,
+   "srcW": 239,
+   "srcH": 171,
+   "width": 240,
+   "height": 168,
+   "pxPerM": 316,
+   "srcPxPerM": 315,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 5955,
+   "gpu": {
+    "desktop": 54096,
+    "phone": 13776,
+    "astc4": 13776,
+    "etc2": 13776
+   }
+  },
+  {
+   "id": "toon-north-word-BEETLE-BAILEY-color",
+   "file": "toon-north-word-BEETLE-BAILEY-color.ktx2",
+   "top": {
+    "file": "toon-north-word-BEETLE-BAILEY-color.top.ktx2",
+    "bytes": 10174,
+    "width": 688,
+    "height": 80
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.78,
+   "upShare": 0,
+   "srcW": 1436,
+   "srcH": 158,
+   "width": 688,
+   "height": 80,
+   "pxPerM": 255,
+   "srcPxPerM": 531.9,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 10049,
+   "gpu": {
+    "desktop": 73856,
+    "phone": 18816,
+    "astc4": 18816,
+    "etc2": 18816
+   }
+  },
+  {
+   "id": "toon-north-word-Gasoline-Alley-color",
+   "file": "toon-north-word-Gasoline-Alley-color.ktx2",
+   "top": {
+    "file": "toon-north-word-Gasoline-Alley-color.top.ktx2",
+    "bytes": 30641,
+    "width": 800,
+    "height": 192
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.76,
+   "upShare": 0,
+   "srcW": 796,
+   "srcH": 195,
+   "width": 800,
+   "height": 192,
+   "pxPerM": 250,
+   "srcPxPerM": 248.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 21588,
+   "gpu": {
+    "desktop": 204960,
+    "phone": 51360,
+    "astc4": 51360,
+    "etc2": 51360
+   }
+  },
+  {
+   "id": "toon-north-word-edge-Gasoline-Alley-color",
+   "file": "toon-north-word-edge-Gasoline-Alley-color.ktx2",
+   "top": {
+    "file": "toon-north-word-edge-Gasoline-Alley-color.top.ktx2",
+    "bytes": 13855,
+    "width": 800,
+    "height": 192
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 4.76,
+   "upShare": 0,
+   "srcW": 796,
+   "srcH": 195,
+   "width": 800,
+   "height": 192,
+   "pxPerM": 250,
+   "srcPxPerM": 248.7,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 17023,
+   "gpu": {
+    "desktop": 204960,
+    "phone": 51360,
+    "astc4": 51360,
+    "etc2": 51360
+   }
+  },
+  {
+   "id": "toon-north-fin-face-color",
+   "file": "toon-north-fin-face-color.ktx2",
+   "top": {
+    "file": "toon-north-fin-face-color.top.ktx2",
+    "bytes": 114514,
+    "width": 512,
+    "height": 1256
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0.87,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 1252,
+   "width": 512,
+   "height": 1256,
+   "pxPerM": 114,
+   "srcPxPerM": 113.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 76554,
+   "gpu": {
+    "desktop": 857984,
+    "phone": 214912,
+    "astc4": 214912,
+    "etc2": 107456
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-toon-north",
+   "bounds": {
+    "min": [
+     -261.88,
+     3.42,
+     828.68
+    ],
+    "max": [
+     -178.52,
+     10.61,
+     876.22
+    ]
+   },
+   "triangles": 350,
+   "vertices": 352,
+   "nodes": 95,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 4742,
+   "decodedBytes": 9608,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-toon-north-paint-far",
+   "material": "toon-north-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.62,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-glass-far",
+   "material": "toon-north-glass",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.1,
+    "metalness": 0.2,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-ink-far",
+   "material": "toon-north-ink",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-metal-far",
+   "material": "toon-north-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0.5,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-lit-far",
+   "material": "toon-north-lit",
+   "branch": "archetype",
+   "archetype": "lit",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-TUMBLEWEEDS",
+   "material": "toon-north-word-TUMBLEWEEDS",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-TUMBLEWEEDS-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-TUMBLEWEEDS",
+   "material": "toon-north-word-edge-TUMBLEWEEDS",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#2a1c12",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-TUMBLEWEEDS-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-news-sunday",
+   "material": "toon-north-news-sunday",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.72,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-news-sunday-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-HAGAR",
+   "material": "toon-north-word-HAGAR",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-HAGAR-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-HAGAR",
+   "material": "toon-north-word-edge-HAGAR",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1c1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-HAGAR-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-HAGAR-d2",
+   "material": "toon-north-word-HAGAR-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-HAGAR-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-HAGAR-d2",
+   "material": "toon-north-word-edge-HAGAR-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1c1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-HAGAR-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-news-comics",
+   "material": "toon-north-news-comics",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.72,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-news-comics-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-CROCK",
+   "material": "toon-north-word-CROCK",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-CROCK-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-CROCK",
+   "material": "toon-north-word-edge-CROCK",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1d3f8a",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-CROCK-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-F",
+   "material": "toon-north-word-F",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-F-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-F",
+   "material": "toon-north-word-edge-F",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#7a1c18",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-F-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-L",
+   "material": "toon-north-word-L",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-L-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-L",
+   "material": "toon-north-word-edge-L",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#7a1c18",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-L-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-A",
+   "material": "toon-north-word-A",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-A-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-A",
+   "material": "toon-north-word-edge-A",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#7a1c18",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-A-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-S",
+   "material": "toon-north-word-S",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-S-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-S",
+   "material": "toon-north-word-edge-S",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#7a1c18",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-S-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-H",
+   "material": "toon-north-word-H",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-H-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-H",
+   "material": "toon-north-word-edge-H",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#7a1c18",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-H-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-G",
+   "material": "toon-north-word-G",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-G-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-G",
+   "material": "toon-north-word-edge-G",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#7a1c18",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-G-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-O",
+   "material": "toon-north-word-O",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-O-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-O",
+   "material": "toon-north-word-edge-O",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#7a1c18",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-O-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-R",
+   "material": "toon-north-word-R",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-R-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-R",
+   "material": "toon-north-word-edge-R",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#7a1c18",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-R-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-D",
+   "material": "toon-north-word-D",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-D-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-D",
+   "material": "toon-north-word-edge-D",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#7a1c18",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-D-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-O-d2",
+   "material": "toon-north-word-O-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-O-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-O-d2",
+   "material": "toon-north-word-edge-O-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#7a1c18",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-O-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-N",
+   "material": "toon-north-word-N",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-N-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-N",
+   "material": "toon-north-word-edge-N",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#7a1c18",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-N-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-Shoe",
+   "material": "toon-north-word-Shoe",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-Shoe-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-Shoe",
+   "material": "toon-north-word-edge-Shoe",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#4a2a1c",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-Shoe-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-Photo-Funnies",
+   "material": "toon-north-word-Photo-Funnies",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-Photo-Funnies-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-Photo-Funnies",
+   "material": "toon-north-word-edge-Photo-Funnies",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#173d3a",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-Photo-Funnies-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-S-d2",
+   "material": "toon-north-word-S-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-S-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-S-d2",
+   "material": "toon-north-word-edge-S-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1c1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-S-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-U",
+   "material": "toon-north-word-U",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-U-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-U",
+   "material": "toon-north-word-edge-U",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1c1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-U-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-N-d2",
+   "material": "toon-north-word-N-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-N-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-N-d2",
+   "material": "toon-north-word-edge-N-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1c1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-N-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-D-d2",
+   "material": "toon-north-word-D-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-D-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-D-d2",
+   "material": "toon-north-word-edge-D-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1c1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-D-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-A-d2",
+   "material": "toon-north-word-A-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-A-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-A-d2",
+   "material": "toon-north-word-edge-A-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1c1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-A-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-Y",
+   "material": "toon-north-word-Y",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-Y-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-Y",
+   "material": "toon-north-word-edge-Y",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1c1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-Y-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-F-d2",
+   "material": "toon-north-word-F-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-F-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-F-d2",
+   "material": "toon-north-word-edge-F-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1c1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-F-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-U-d2",
+   "material": "toon-north-word-U-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-U-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-U-d2",
+   "material": "toon-north-word-edge-U-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1c1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-U-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-N-d3",
+   "material": "toon-north-word-N-3",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-N-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-N-d3",
+   "material": "toon-north-word-edge-N-3",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1c1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-N-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-N-d4",
+   "material": "toon-north-word-N-4",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-N-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-N-d4",
+   "material": "toon-north-word-edge-N-4",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1c1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-N-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-I",
+   "material": "toon-north-word-I",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-I-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-I",
+   "material": "toon-north-word-edge-I",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1c1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-I-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-E",
+   "material": "toon-north-word-E",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-E-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-E",
+   "material": "toon-north-word-edge-E",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1c1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-E-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-S-d3",
+   "material": "toon-north-word-S-3",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-S-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-S-d3",
+   "material": "toon-north-word-edge-S-3",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#1c1a24",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-S-2-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-plate-PHANTOM-board",
+   "material": "toon-north-plate-PHANTOM-board",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-plate-PHANTOM-board-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-plate-edge-PHANTOM-board",
+   "material": "toon-north-plate-edge-PHANTOM-board",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#7a1c18",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-plate-edge-PHANTOM-board-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-plate-PHANTOM",
+   "material": "toon-north-plate-PHANTOM",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-plate-PHANTOM-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-plate-edge-PHANTOM",
+   "material": "toon-north-plate-edge-PHANTOM",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#b8291f",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-plate-edge-PHANTOM-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-The",
+   "material": "toon-north-word-The",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-The-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-The",
+   "material": "toon-north-word-edge-The",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#2a1450",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-The-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-BEETLE-BAILEY",
+   "material": "toon-north-word-BEETLE-BAILEY",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-BEETLE-BAILEY-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-Gasoline-Alley",
+   "material": "toon-north-word-Gasoline-Alley",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-Gasoline-Alley-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-Gasoline-Alley",
+   "material": "toon-north-word-edge-Gasoline-Alley",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#2a1c12",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-Gasoline-Alley-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-Gasoline-Alley-d2",
+   "material": "toon-north-word-Gasoline-Alley-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-Gasoline-Alley-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-word-edge-Gasoline-Alley-d2",
+   "material": "toon-north-word-edge-Gasoline-Alley-2",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#2a1c12",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-word-edge-Gasoline-Alley-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-fin-m0",
+   "material": "toon-north-fin-face",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-north-fin-face-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-fin-m1",
+   "material": "toon-north-fin-side",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.6,
+    "metalness": 0,
+    "color": "#4b3290",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-paint-near",
+   "material": "toon-north-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.62,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-north-metal-near",
+   "material": "toon-north-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0.5,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -214,
+   852
+  ],
+  "nearM": 170,
+  "nearPhoneM": 95,
+  "near": [
+   "ioa-toon-north-paint-near",
+   "ioa-toon-north-metal-near"
+  ],
+  "marks": [
+   {
+    "name": "mount-clap-sign",
+    "kind": "mount",
+    "at": [
+     -201.131,
+     8.336,
+     844.905
+    ],
+    "out": [
+     -0.881,
+     0,
+     -0.474
+    ],
+    "note": "the vulture and the balloons over the TUMBLEWEEDS board (eo0650-001, eo0805-002): 8.4j"
+   },
+   {
+    "name": "mount-tumbleweeds-cactus",
+    "kind": "mount",
+    "at": [
+     -201.548,
+     4.736,
+     843.781
+    ],
+    "out": [
+     -0.881,
+     0,
+     -0.474
+    ],
+    "note": "the tall cactus figure and the skunk before the TUMBLEWEEDS front (eo0650-001, smt0300-009; was mount-hagar-cactus): 8.4j"
+   },
+   {
+    "name": "mount-sunday-art",
+    "kind": "mount",
+    "at": [
+     -205.489,
+     7.504,
+     849.099
+    ],
+    "out": [
+     -0.999,
+     0,
+     0.035
+    ],
+    "note": "the strip art on the SUNDAY drum (flat color blocks drawn; smt0300-010): 8.4j"
+   },
+   {
+    "name": "mount-hagar",
+    "kind": "mount",
+    "at": [
+     -203.74,
+     12.054,
+     849.038
+    ],
+    "out": [
+     -0.999,
+     0,
+     0.035
+    ],
+    "note": "Hagar in his boat on the SUNDAY drum (EO 5:20, 6:50): 8.4j"
+   },
+   {
+    "name": "mount-bringing-up-art",
+    "kind": "mount",
+    "at": [
+     -204.108,
+     6.111,
+     853.526
+    ],
+    "out": [
+     -0.988,
+     0,
+     0.155
+    ],
+    "note": "the BRINGING UP figure on the COMICS drum (flat block drawn; eo0508-005): 8.4j"
+   },
+   {
+    "name": "mount-crock",
+    "kind": "mount",
+    "at": [
+     -202.144,
+     12.054,
+     856.579
+    ],
+    "out": [
+     -0.955,
+     0,
+     0.295
+    ],
+    "note": "the CROCK figure on the lookout tower and the fort balloon (EO 5:17): 8.4j"
+   },
+   {
+    "name": "mount-flash-gordon",
+    "kind": "mount",
+    "at": [
+     -199.943,
+     12.66,
+     865.833
+    ],
+    "out": [
+     -0.885,
+     0,
+     0.465
+    ],
+    "note": "Flash Gordon (and the rocket) standing on top of the shell (EO 6:05): 8.4j"
+   },
+   {
+    "name": "mount-fin-editor",
+    "kind": "mount",
+    "at": [
+     -196.678,
+     4.796,
+     868.347
+    ],
+    "out": [
+     -0.068,
+     0,
+     0.998
+    ],
+    "note": "the SHOE editor asleep at his desk and A GOOD EDITOR NEVER SLEEPS at the fin's foot (smt0455-007): 8.4j"
+   },
+   {
+    "name": "mount-shoe-scene",
+    "kind": "mount",
+    "at": [
+     -191.203,
+     6.466,
+     872.205
+    ],
+    "out": [
+     -0.446,
+     0,
+     0.895
+    ],
+    "note": "the SHOE comic scene under the board: the hatched rock, NEITHER DOES HIS STAFF and the desk (smt0455-007): 8.4j"
+   },
+   {
+    "name": "mount-photo-panel",
+    "kind": "mount",
+    "at": [
+     -184.098,
+     8.966,
+     873.023
+    ],
+    "out": [
+     -0.086,
+     0,
+     0.996
+    ],
+    "note": "the strip panel over the Photo Funnies overhang (smt0455-005): 8.4j"
+   },
+   {
+    "name": "mount-shoe-birds",
+    "kind": "mount",
+    "at": [
+     -189.82,
+     5.966,
+     872.732
+    ],
+    "out": [
+     -0.086,
+     0,
+     0.996
+    ],
+    "note": "the SHOE birds at the tree and the boat, the editor's balloons on the SHOE wall (SMT 5:04-5:10): 8.4j"
+   },
+   {
+    "name": "mount-shoe-boat",
+    "kind": "mount",
+    "at": [
+     -189.855,
+     4.958,
+     874.734
+    ],
+    "out": [
+     0.833,
+     0,
+     0.553
+    ],
+    "note": "the turtle with his banjo and the owl in the plank boat (smt0455-005): 8.4j"
+   },
+   {
+    "name": "mount-phantom",
+    "kind": "mount",
+    "at": [
+     -178.223,
+     10.14,
+     867.931
+    ],
+    "out": [
+     1,
+     0,
+     0.001
+    ],
+    "note": "the Phantom with his arms folded over the jungle panel (photo 06): 8.4j"
+   },
+   {
+    "name": "mount-phantom-panel-left",
+    "kind": "mount",
+    "at": [
+     -178.325,
+     9.24,
+     869.448
+    ],
+    "out": [
+     1,
+     0,
+     0.001
+    ],
+    "note": "the left panel (the SHOE tree mural, photo 06): 8.4j"
+   },
+   {
+    "name": "mount-bailey-panel",
+    "kind": "mount",
+    "at": [
+     -194.77,
+     8.21,
+     840.765
+    ],
+    "out": [
+     -0.398,
+     0,
+     -0.918
+    ],
+    "note": "the Beetle Bailey strip panel on the white front facing the statue circle (smt0300-003): 8.4j"
+   },
+   {
+    "name": "mount-beetle-bailey",
+    "kind": "mount",
+    "at": [
+     -199.24,
+     5.21,
+     840.523
+    ],
+    "out": [
+     -0.398,
+     0,
+     -0.918
+    ],
+    "note": "Beetle Bailey asleep against his tent, the ZZZ balloon (EO 8:05-8:17): 8.4j"
+   },
+   {
+    "name": "mount-gasoline-alley-figure",
+    "kind": "mount",
+    "at": [
+     -239.853,
+     9.93,
+     848.851
+    ],
+    "out": [
+     -0.108,
+     0,
+     0.994
+    ],
+    "note": "the Gasoline Alley figure on top of the board (4KU 4:35; EO 22:12): 8.4j"
+   }
+  ],
+  "closes": [
+   [
+    -200.78491393507565,
+    843.586475726187,
+    1,
+    0,
+    0.25,
+    0.25
+   ],
+   [
+    -202.04083506496846,
+    845.9195701492555,
+    1,
+    0,
+    0.25,
+    0.25
+   ],
+   [
+    -204.09,
+    849.05,
+    1,
+    0,
+    1.55,
+    1.55
+   ],
+   [
+    -203.189,
+    853.382,
+    1,
+    0,
+    1.08,
+    1.08
+   ],
+   [
+    -202.29145177571394,
+    856.1019959549478,
+    1,
+    0,
+    0.7,
+    0.7
+   ],
+   [
+    -201.5480500182669,
+    858.5078443368203,
+    1,
+    0,
+    0.7,
+    0.7
+   ],
+   [
+    -200.43093357113457,
+    862.7849402746126,
+    1,
+    0,
+    1.6,
+    1.6
+   ],
+   [
+    -197.71135718708734,
+    867.9643615059215,
+    1,
+    0,
+    1.6,
+    1.6
+   ],
+   [
+    -195.53278561832732,
+    867.7133220437398,
+    1,
+    0,
+    1,
+    0.6
+   ],
+   [
+    -188.321,
+    873.965,
+    1,
+    0,
+    1,
+    1
+   ],
+   [
+    -189.938,
+    874.679,
+    1,
+    0,
+    1.4,
+    1.4
+   ],
+   [
+    -198.75300871443767,
+    841.6467357266515,
+    1,
+    0,
+    1.8499999999999999,
+    1.8499999999999999
+   ],
+   [
+    -244.80607222077057,
+    841.2367425739608,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -242.98611000206756,
+    843.6354125063322,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -241.3573520961976,
+    845.912109557287,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -239.80451462649975,
+    848.4036196600692,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -236.9380292634215,
+    846.1107770872561,
+    1,
+    0,
+    0.5,
+    0.5
+   ],
+   [
+    -233.88792379869807,
+    844.0044726913189,
+    1,
+    0,
+    0.5,
+    0.5
+   ]
+  ],
+  "walk": [
+   [
+    [
+     -239.225,
+     845.01,
+     -234.806,
+     841.706,
+     -233.441,
+     844.057,
+     -233.345,
+     844.185,
+     -239.745,
+     848.995,
+     -239.853,
+     848.851,
+     -240.009,
+     848.959,
+     -240.017,
+     848.956,
+     -245.266,
+     841.357,
+     -245.266,
+     841.357,
+     -245.267,
+     841.356,
+     -245.267,
+     841.356,
+     -245.267,
+     841.356,
+     -245.268,
+     841.356,
+     -245.268,
+     841.355,
+     -245.269,
+     841.355,
+     -245.269,
+     841.355,
+     -245.27,
+     841.355,
+     -245.27,
+     841.355,
+     -245.271,
+     841.355,
+     -245.271,
+     841.355,
+     -245.272,
+     841.355,
+     -245.272,
+     841.355,
+     -245.273,
+     841.356,
+     -245.273,
+     841.356,
+     -245.29,
+     841.369,
+     -245.407,
+     841.2,
+     -245.226,
+     841.075,
+     -245.045,
+     840.95,
+     -243.005,
+     839.54
+    ]
+   ]
+  ],
+  "collisionId": "ioa-toon-north",
+  "stats": {
+   "meshes": 81,
+   "tris": 53788,
+   "nearTris": 273,
+   "colliders": 350,
+   "words": 36,
+   "walkPieces": 0,
+   "holes": 23
+  },
+  "eyes": [
+   [
+    -205.21,
+    4.36,
+    851.83
+   ],
+   [
+    -204.74,
+    4.36,
+    855.4
+   ],
+   [
+    -202.61,
+    4.33,
+    858.3
+   ],
+   [
+    -203.62,
+    4.32,
+    860.93
+   ],
+   [
+    -203.61,
+    4.31,
+    863.9
+   ],
+   [
+    -201.75,
+    4.29,
+    867.44
+   ],
+   [
+    -199.89,
+    4.27,
+    870.98
+   ],
+   [
+    -196.97,
+    4.32,
+    871.1
+   ],
+   [
+    -194.11,
+    4.33,
+    871.4
+   ],
+   [
+    -192.88,
+    4.29,
+    874.53
+   ],
+   [
+    -190.72,
+    4.25,
+    877.52
+   ],
+   [
+    -187.19,
+    4.25,
+    876.2
+   ],
+   [
+    -184.26,
+    4.29,
+    874.1
+   ],
+   [
+    -180.46,
+    4.32,
+    874.97
+   ],
+   [
+    -177.94,
+    4.27,
+    872.56
+   ],
+   [
+    -176.81,
+    4.24,
+    868.8
+   ],
+   [
+    -177.16,
+    4.24,
+    864.83
+   ],
+   [
+    -177.67,
+    3.97,
+    860.86
+   ],
+   [
+    -179.19,
+    3.85,
+    857.19
+   ],
+   [
+    -180.9,
+    3.81,
+    853.58
+   ],
+   [
+    -182.61,
+    3.89,
+    849.96
+   ],
+   [
+    -184.32,
+    4.6,
+    846.34
+   ],
+   [
+    -186.18,
+    4.59,
+    842.8
+   ],
+   [
+    -188.1,
+    4.59,
+    839.3
+   ],
+   [
+    -190.59,
+    4.58,
+    837.43
+   ],
+   [
+    -194.26,
+    4.63,
+    839.02
+   ],
+   [
+    -197.93,
+    4.61,
+    840.61
+   ],
+   [
+    -201.4,
+    4.46,
+    842.44
+   ],
+   [
+    -203.31,
+    4.41,
+    845.91
+   ],
+   [
+    -206.64,
+    4.36,
+    847.47
+   ],
+   [
+    -206.23,
+    4.33,
+    851.16
+   ],
+   [
+    -263.83,
+    4.58,
+    835.54
+   ],
+   [
+    -261.54,
+    4.56,
+    838.82
+   ],
+   [
+    -259.25,
+    4.57,
+    842.1
+   ],
+   [
+    -256.96,
+    4.49,
+    845.38
+   ],
+   [
+    -254.67,
+    4.49,
+    848.66
+   ],
+   [
+    -251.67,
+    4.62,
+    847.6
+   ],
+   [
+    -248.46,
+    4.6,
+    845.22
+   ],
+   [
+    -245.34,
+    4.6,
+    843.38
+   ],
+   [
+    -243.06,
+    4.53,
+    846.67
+   ],
+   [
+    -240.79,
+    4.46,
+    849.96
+   ],
+   [
+    -237.83,
+    4.44,
+    849.09
+   ],
+   [
+    -234.63,
+    4.46,
+    846.69
+   ],
+   [
+    -231.72,
+    4.45,
+    844.24
+   ],
+   [
+    -233.72,
+    4.57,
+    840.78
+   ],
+   [
+    -235.2,
+    4.64,
+    837.25
+   ],
+   [
+    -232.3,
+    4.65,
+    836.15
+   ],
+   [
+    -231.17,
+    4.68,
+    832.49
+   ],
+   [
+    -232.27,
+    4.74,
+    829.62
+   ],
+   [
+    -235.92,
+    4.73,
+    827.98
+   ],
+   [
+    -239.37,
+    4.69,
+    828.14
+   ],
+   [
+    -242.52,
+    4.62,
+    829.59
+   ],
+   [
+    -245.74,
+    4.61,
+    830.97
+   ],
+   [
+    -248.69,
+    4.61,
+    830.91
+   ],
+   [
+    -251.61,
+    4.58,
+    830.81
+   ],
+   [
+    -254.37,
+    4.59,
+    830.07
+   ],
+   [
+    -257.45,
+    4.59,
+    831.1
+   ],
+   [
+    -260.73,
+    4.59,
+    833.39
+   ],
+   [
+    -244.11,
+    4.61,
+    841.28
+   ],
+   [
+    -235.05,
+    4.51,
+    842.88
+   ],
+   [
+    -238.88,
+    4.49,
+    845.73
+   ],
+   [
+    -239.11,
+    4.48,
+    845.8
+   ],
+   [
+    -239.35,
+    4.49,
+    845.8
+   ],
+   [
+    -239.58,
+    4.5,
+    845.73
+   ],
+   [
+    -239.78,
+    4.51,
+    845.59
+   ],
+   [
+    -243.21,
+    4.61,
+    840.65
+   ],
+   [
+    -239.56,
+    4.52,
+    844.29
+   ]
+  ],
+  "replaced": [
+   "r3531389",
+   "r2455545"
+  ],
+  "bake": {
+   "split": 1,
+   "canvases": 74,
+   "shared": 14
+  }
+ },
+ "bounds": {
+  "min": [
+   -262.5531921386719,
+   3.430000066757202,
+   828.1112670898438
+  ],
+  "max": [
+   -177.79501342773438,
+   16.20400047302246,
+   875.9838256835938
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

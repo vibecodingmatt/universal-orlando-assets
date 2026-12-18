@@ -1,0 +1,1 @@
+{"version":1,"format":1,"walkable":[],"water":[],"parts":[{"id":"drift-hoarding","kind":"zone","file":"drift-hoarding-collision.bvhz","encoding":"gzip","bytes":11289,"decodedBytes":21768,"bounds":{"min":[-149.16,-1.36,217.63],"max":[251.12,5.06,438.31]},"triangles":900,"vertices":600}]}

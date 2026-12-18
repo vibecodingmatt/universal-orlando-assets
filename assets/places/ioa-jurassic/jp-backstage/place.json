@@ -1,0 +1,135 @@
+{
+ "version": 2,
+ "place": "jp-backstage",
+ "land": "ioa-jurassic",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 31490,
+  "glbBytes": 51128,
+  "encoding": "gzip",
+  "gpuBytes": 84321,
+  "kinds": {
+   "POSITION Float32": 41940,
+   "COLOR_0 Uint16 norm": 20970,
+   "NORMAL Int8 norm": 10485,
+   "index": 10926
+  },
+  "meshes": 1,
+  "primitives": 1,
+  "vertices": 3495,
+  "triangles": 1821,
+  "rawVertexBytes": 125820
+ },
+ "textures": [],
+ "collision": [
+  {
+   "id": "ioa-jurassic-backstage",
+   "bounds": {
+    "min": [
+     -518.58,
+     2.44,
+     697.06
+    ],
+    "max": [
+     -403.21,
+     16.54,
+     872.96
+    ]
+   },
+   "triangles": 1821,
+   "vertices": 1421,
+   "nodes": 571,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 22634,
+   "decodedBytes": 46512,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-jurassic-backstage",
+   "material": "ioa-jurassic-backstage",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "replaced": [
+   "r17295620",
+   "r17295619",
+   "r17295616",
+   "r17295603",
+   "r17295606",
+   "r17295624",
+   "w985221892",
+   "r17295613",
+   "r17295615",
+   "r17295865",
+   "r17295691",
+   "r17295864",
+   "r17297381",
+   "r17295693",
+   "r17295695"
+  ],
+  "stats": {
+   "triangles": 1821,
+   "blocks": 15,
+   "walls": 9,
+   "draws": 1
+  }
+ },
+ "bounds": {
+  "min": [
+   -518.5701904296875,
+   2.444000005722046,
+   697.0640258789062
+  ],
+  "max": [
+   -403.21856689453125,
+   16.531999588012695,
+   872.958984375
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

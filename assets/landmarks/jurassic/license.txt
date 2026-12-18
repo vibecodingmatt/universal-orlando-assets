@@ -1,0 +1,16 @@
+rex.glb
+This work is based on "Tyrannosaurus rex – Animated" (https://sketchfab.com/3d-models/tyrannosaurus-rex-animated-3f39bdd3b5ee4e9494700c6addf51c23) by Animal Animator (https://sketchfab.com/animalanimator) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Changes: Static neck section with the park’s custom reptile eyes and hide. Cropped atlas, decimation and compression.
+
+spino.glb
+This work is based on "Spinosaurus" (https://sketchfab.com/3d-models/spinosaurus-d17af5b56182427dbc8fce9d6aed93ae) by kenchoo (https://sketchfab.com/kenchoo) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Original model: "Jurassic Park 3 - Spinosaurus" by nnneagu (https://sketchfab.com/nnneagu), CC BY 4.0. https://sketchfab.com/3d-models/jurassic-park-3-spinosaurus-4334d28570834df09a5c802677be5046. Idle animation by kenchoo. The bust uses the original open mouth pose.
+Changes: Static cropped and sealed neck section, reduced textures and compressed geometry.
+
+raptor.glb
+This work is based on "Velociraptor" (https://sketchfab.com/3d-models/velociraptor-b227da6c817043ab9a249dbbd127db67) by Tomas Ibar (https://sketchfab.com/tomasibar) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Changes: Reposed tail and stance, cornea removed, geometry simplified and textures reduced.
+
+blue.glb
+This work is based on "PBR Velociraptor (Animated)" (https://sketchfab.com/3d-models/pbr-velociraptor-animated-8f1744af7b0847a2aabe3df90be802f0) by Ferocious Industries (https://sketchfab.com/ferociousindustries.matthias) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Changes: Color and stripe treatment, selected and resampled animations, reduced materials, textures and compression.

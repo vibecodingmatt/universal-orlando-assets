@@ -1,0 +1,175 @@
+{
+ "version": 2,
+ "place": "skull-ground",
+ "land": "ioa-skull",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 2102964,
+  "glbBytes": 2847792,
+  "encoding": "gzip",
+  "gpuBytes": 6425389,
+  "kinds": {
+   "POSITION Float32": 3011220,
+   "COLOR_0 Uint16 norm": 1489656,
+   "NORMAL Int8 norm": 752805,
+   "index": 1161072,
+   "TEXCOORD_0 Uint16 norm": 10636
+  },
+  "meshes": 2,
+  "primitives": 5,
+  "vertices": 250935,
+  "triangles": 193512,
+  "rawVertexBytes": 9023024
+ },
+ "textures": [
+  {
+   "id": "ioa-skull-walk-marks-color",
+   "file": "ioa-skull-walk-marks-color.ktx2",
+   "top": {
+    "file": "ioa-skull-walk-marks-color.top.ktx2",
+    "bytes": 328992,
+    "width": 1856,
+    "height": 1376
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 1.32,
+   "upShare": 1,
+   "srcW": 1856,
+   "srcH": 1376,
+   "width": 1856,
+   "height": 1376,
+   "pxPerM": 16,
+   "srcPxPerM": 16,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 183463,
+   "gpu": {
+    "desktop": 3405744,
+    "phone": 851888,
+    "astc4": 851888,
+    "etc2": 851888
+   }
+  }
+ ],
+ "collision": [],
+ "meshes": [
+  {
+   "name": "ioa-skull-walls",
+   "material": "ioa-skull-stone",
+   "branch": "archetype",
+   "archetype": "stone",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.94,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-skull-walk-marks",
+   "material": "ioa-skull-walk-marks",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 1,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": true,
+    "maps": {
+     "map": "ioa-skull-walk-marks-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -377,
+   923
+  ],
+  "coverR": 12,
+  "closes": [],
+  "stats": {
+   "walls": 11,
+   "stones": 2545,
+   "wallTriangles": 192022,
+   "decalTriangles": 1490,
+   "texturePx": 2553856,
+   "tiles": {
+    "walls": 1,
+    "marks": 1
+   }
+  }
+ },
+ "bounds": {
+  "min": [
+   -441.5,
+   1.7340326309204102,
+   850.5
+  ],
+  "max": [
+   -325.5,
+   5.618374824523926,
+   936.5
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

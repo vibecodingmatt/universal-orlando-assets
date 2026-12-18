@@ -1,0 +1,144 @@
+{
+  "coordinates": "metres, +Y up, +Z forward",
+  "assets": {
+    "rex": {
+      "source": "trex.glb",
+      "sourceSHA256": "0aaedf1b9b6cae1e2c093c0019c5d81e4e5523be764ff6bba5468b62e5e73fd0",
+      "credit": "This work is based on \"Tyrannosaurus rex – Animated\" (https://sketchfab.com/3d-models/tyrannosaurus-rex-animated-3f39bdd3b5ee4e9494700c6addf51c23) by Animal Animator (https://sketchfab.com/animalanimator) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "changes": "Static neck section with the park’s custom reptile eyes and hide. Cropped atlas, decimation and compression.",
+      "bounds": {
+        "min": [
+          -0.726,
+          -1.5221,
+          0
+        ],
+        "max": [
+          0.8502,
+          1.203,
+          2.9435
+        ],
+        "size": [
+          1.5762,
+          2.7251,
+          2.9435
+        ]
+      },
+      "nose": [
+        -0.0087,
+        0.4365,
+        2.9435
+      ],
+      "triangles": 11350,
+      "draws": 1,
+      "clips": {},
+      "bytes": 996264,
+      "sha256": "e35e55dfdc376faecd34fd4b7746056516a3eb81ad463838817e7df1d78ff3e4"
+    },
+    "spino": {
+      "source": "spinosaurus.zip",
+      "sourceSHA256": "ba6cde5729827f6ca39048f570400079abf3c0b7e1d5ba5cf7b3ac40b0eae0fa",
+      "credit": "This work is based on \"Spinosaurus\" (https://sketchfab.com/3d-models/spinosaurus-d17af5b56182427dbc8fce9d6aed93ae) by kenchoo (https://sketchfab.com/kenchoo) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)\nOriginal model: \"Jurassic Park 3 - Spinosaurus\" by nnneagu (https://sketchfab.com/nnneagu), CC BY 4.0. https://sketchfab.com/3d-models/jurassic-park-3-spinosaurus-4334d28570834df09a5c802677be5046. Idle animation by kenchoo. The bust uses the original open mouth pose.",
+      "changes": "Static cropped and sealed neck section, reduced textures and compressed geometry.",
+      "bounds": {
+        "min": [
+          -0.4581,
+          -0.7826,
+          0
+        ],
+        "max": [
+          0.4581,
+          1.0888,
+          2.6883
+        ],
+        "size": [
+          0.9163,
+          1.8715,
+          2.6883
+        ]
+      },
+      "nose": [
+        -0.0002,
+        0.4164,
+        2.6883
+      ],
+      "triangles": 11199,
+      "draws": 1,
+      "clips": {},
+      "bytes": 671492,
+      "sha256": "ec78e4802f08cbbe89c7f6f5bd58618bba1084552b895082342818bcba769e1e"
+    },
+    "raptor": {
+      "source": "velociraptor.zip",
+      "sourceSHA256": "76f7a5a21293fc2eeb222ef2abb81c2c0e7dc319f7274f8c44fa3f45e16e5576",
+      "credit": "This work is based on \"Velociraptor\" (https://sketchfab.com/3d-models/velociraptor-b227da6c817043ab9a249dbbd127db67) by Tomas Ibar (https://sketchfab.com/tomasibar) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "changes": "Reposed tail and stance, cornea removed, geometry simplified and textures reduced.",
+      "bounds": {
+        "min": [
+          -0.7907,
+          0,
+          -1.8524
+        ],
+        "max": [
+          0.4198,
+          1.7311,
+          1.1852
+        ],
+        "size": [
+          1.2104,
+          1.7311,
+          3.0376
+        ]
+      },
+      "nose": [
+        -0.08,
+        1.5568,
+        1.1852
+      ],
+      "triangles": 10930,
+      "draws": 1,
+      "clips": {},
+      "bytes": 679448,
+      "sha256": "8095dc86b4dd21d3bee69b721ab079da6b481fe94d2e8774c4f684e81cecfca3"
+    },
+    "blue": {
+      "source": "pbr_velociraptor_animated.zip",
+      "sourceSHA256": "110add9c1ff229f2b57f61fc24a83f9f87a3242c43d59c52728a99b82e80efdc",
+      "credit": "This work is based on \"PBR Velociraptor (Animated)\" (https://sketchfab.com/3d-models/pbr-velociraptor-animated-8f1744af7b0847a2aabe3df90be802f0) by Ferocious Industries (https://sketchfab.com/ferociousindustries.matthias) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "changes": "Color and stripe treatment, selected and resampled animations, reduced materials, textures and compression.",
+      "bounds": {
+        "min": [
+          -0.4725,
+          0.0013,
+          -2.5132
+        ],
+        "max": [
+          0.4726,
+          1.9823,
+          1.3908
+        ],
+        "size": [
+          0.9451,
+          1.981,
+          3.904
+        ]
+      },
+      "nose": [
+        0.0002,
+        1.7462,
+        1.3908
+      ],
+      "triangles": 15098,
+      "draws": 2,
+      "clips": {
+        "Sniff": 2.9167,
+        "Call_Alert": 2.5417,
+        "Idle_02": 4.0417,
+        "Roar_01": 2.3333,
+        "Bite_02": 1.9583,
+        "Walk": 1.2917
+      },
+      "bytes": 1024580,
+      "sha256": "d6e175d4d3b98d93fb59476ec017cddabd39cd0ddd941031fc6953249e74d28a"
+    }
+  }
+}

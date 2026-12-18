@@ -1,0 +1,430 @@
+{
+ "version": 2,
+ "place": "marvel-paving",
+ "land": "ioa-marvel",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 8672,
+  "glbBytes": 23980,
+  "encoding": "gzip",
+  "gpuBytes": 31188,
+  "kinds": {
+   "POSITION Int16 norm": 8352,
+   "TEXCOORD_0 Uint16 norm": 5568,
+   "NORMAL Int8 norm": 4176,
+   "index": 4740
+  },
+  "meshes": 5,
+  "primitives": 5,
+  "vertices": 1392,
+  "triangles": 790,
+  "rawVertexBytes": 44544
+ },
+ "textures": [
+  {
+   "id": "ioa-marvel-paving-bridge-color",
+   "file": "ioa-marvel-paving-bridge-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-paving-bridge-color.top.ktx2",
+    "bytes": 27614,
+    "width": 320,
+    "height": 400
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0.16,
+   "upShare": 1,
+   "srcW": 320,
+   "srcH": 400,
+   "width": 320,
+   "height": 400,
+   "pxPerM": 20,
+   "srcPxPerM": 20,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 20880,
+   "gpu": {
+    "desktop": 170880,
+    "phone": 42880,
+    "astc4": 42880,
+    "etc2": 42880
+   }
+  },
+  {
+   "id": "ioa-marvel-paving-alley-band-color",
+   "file": "ioa-marvel-paving-alley-band-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-paving-alley-band-color.top.ktx2",
+    "bytes": 5354,
+    "width": 192,
+    "height": 192
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0,
+   "upShare": 1,
+   "srcW": 192,
+   "srcH": 192,
+   "width": 192,
+   "height": 192,
+   "pxPerM": 24,
+   "srcPxPerM": 24,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 5970,
+   "gpu": {
+    "desktop": 49200,
+    "phone": 12336,
+    "astc4": 12336,
+    "etc2": 12336
+   }
+  },
+  {
+   "id": "ioa-marvel-paving-alley-color",
+   "file": "ioa-marvel-paving-alley-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-paving-alley-color.top.ktx2",
+    "bytes": 14653,
+    "width": 528,
+    "height": 336
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0.12,
+   "upShare": 1,
+   "srcW": 528,
+   "srcH": 336,
+   "width": 528,
+   "height": 336,
+   "pxPerM": 24,
+   "srcPxPerM": 24,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 12496,
+   "gpu": {
+    "desktop": 237008,
+    "phone": 59600,
+    "astc4": 59600,
+    "etc2": 59600
+   }
+  },
+  {
+   "id": "ioa-marvel-paving-toon-band-color",
+   "file": "ioa-marvel-paving-toon-band-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-paving-toon-band-color.top.ktx2",
+    "bytes": 8410,
+    "width": 288,
+    "height": 192
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0.19,
+   "upShare": 1,
+   "srcW": 288,
+   "srcH": 192,
+   "width": 288,
+   "height": 192,
+   "pxPerM": 24,
+   "srcPxPerM": 24,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 8512,
+   "gpu": {
+    "desktop": 73824,
+    "phone": 18528,
+    "astc4": 18528,
+    "etc2": 18528
+   }
+  },
+  {
+   "id": "ioa-marvel-paving-meet-color",
+   "file": "ioa-marvel-paving-meet-color.ktx2",
+   "top": {
+    "file": "ioa-marvel-paving-meet-color.top.ktx2",
+    "bytes": 137344,
+    "width": 1056,
+    "height": 864
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 0,
+   "upShare": 1,
+   "srcW": 1056,
+   "srcH": 864,
+   "width": 1056,
+   "height": 864,
+   "pxPerM": 24,
+   "srcPxPerM": 24,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 91941,
+   "gpu": {
+    "desktop": 1216944,
+    "phone": 304560,
+    "astc4": 304560,
+    "etc2": 304560
+   }
+  }
+ ],
+ "collision": [],
+ "meshes": [
+  {
+   "name": "ioa-marvel-paving-bridge",
+   "material": "ioa-marvel-paving-bridge",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 1,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": true,
+    "maps": {
+     "map": "ioa-marvel-paving-bridge-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-paving-alley-band",
+   "material": "ioa-marvel-paving-alley-band",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 1,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": true,
+    "maps": {
+     "map": "ioa-marvel-paving-alley-band-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-paving-alley",
+   "material": "ioa-marvel-paving-alley",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 1,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": true,
+    "maps": {
+     "map": "ioa-marvel-paving-alley-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-paving-toon-band",
+   "material": "ioa-marvel-paving-toon-band",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 1,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": true,
+    "maps": {
+     "map": "ioa-marvel-paving-toon-band-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-marvel-paving-meet",
+   "material": "ioa-marvel-paving-meet",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 1,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": true,
+    "maps": {
+     "map": "ioa-marvel-paving-meet-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "stats": {
+   "decals": 5,
+   "triangles": 790,
+   "texturePx": 1309952,
+   "ids": [
+    "bridge",
+    "alley-band",
+    "alley",
+    "toon-band",
+    "meet"
+   ]
+  },
+  "bake": {
+   "art": [],
+   "uastc": [
+    "ioa-marvel-paving-bridge",
+    "ioa-marvel-paving-alley-band",
+    "ioa-marvel-paving-alley",
+    "ioa-marvel-paving-toon-band",
+    "ioa-marvel-paving-meet"
+   ]
+  }
+ },
+ "bounds": {
+  "min": [
+   -123.5,
+   1.930999994277954,
+   716.5
+  ],
+  "max": [
+   -17.5,
+   2.75600004196167,
+   816.5
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}
