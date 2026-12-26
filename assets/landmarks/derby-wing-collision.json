@@ -1,0 +1,1 @@
+{"version":1,"format":1,"walkable":[],"water":[],"parts":[{"id":"derby-wing","kind":"zone","file":"derby-wing-collision.bvhz","encoding":"gzip","bytes":3355,"decodedBytes":7808,"bounds":{"min":[159.66,0.69,197.68],"max":[187.25,3.41,235.13]},"triangles":324,"vertices":216}]}

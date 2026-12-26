@@ -1,0 +1,433 @@
+{
+ "version": 2,
+ "place": "vb-planting",
+ "land": "volcano-bay",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 708395,
+  "glbBytes": 1472384,
+  "encoding": "gzip",
+  "gpuBytes": 3667046,
+  "kinds": {
+   "POSITION Int16 norm": 995916,
+   "COLOR_0 Uint8 norm": 497958,
+   "TEXCOORD_0 Uint16 norm": 572792,
+   "index": 604464
+  },
+  "meshes": 9,
+  "primitives": 9,
+  "vertices": 165986,
+  "triangles": 100744,
+  "rawVertexBytes": 5129248,
+  "shaped": {
+   "vb-planting-walk-0-leaves": {
+    "normal": "face"
+   },
+   "vb-planting-walk-1-leaves": {
+    "normal": "face"
+   },
+   "vb-planting-walk-2-leaves": {
+    "normal": "face"
+   },
+   "vb-planting-walk-3-leaves": {
+    "normal": "face"
+   },
+   "vb-planting-fill-0-leaves": {
+    "normal": "face"
+   },
+   "vb-planting-fill-1-leaves": {
+    "normal": "face"
+   },
+   "vb-planting-fill-2-leaves": {
+    "normal": "face"
+   },
+   "vb-planting-fill-3-leaves": {
+    "normal": "face"
+   },
+   "vb-planting-wood": {
+    "normal": "face"
+   }
+  }
+ },
+ "textures": [
+  {
+   "id": "vb-planting-leaves-color",
+   "file": "vb-planting-leaves-color.ktx2",
+   "top": {
+    "file": "vb-planting-leaves-color.top.ktx2",
+    "bytes": 158878,
+    "width": 1024,
+    "height": 1024
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.07,
+   "upShare": 0.27,
+   "srcW": 1024,
+   "srcH": 1024,
+   "width": 1024,
+   "height": 1024,
+   "pxPerM": 89,
+   "srcPxPerM": 89.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 116089,
+   "gpu": {
+    "desktop": 1398128,
+    "phone": 349552,
+    "astc4": 349552,
+    "etc2": 349552
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "vb-planting",
+   "bounds": {
+    "min": [
+     -541.93,
+     9.37,
+     1624.2
+    ],
+    "max": [
+     -158.57,
+     11.79,
+     1986.56
+    ]
+   },
+   "triangles": 7144,
+   "vertices": 7144,
+   "nodes": 1787,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 118170,
+   "decodedBytes": 186024,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "vb-planting-walk-0-leaves",
+   "material": "vb-planting-leaves",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.4,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-planting-leaves-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-planting-walk-1-leaves",
+   "material": "vb-planting-leaves",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.4,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-planting-leaves-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-planting-walk-2-leaves",
+   "material": "vb-planting-leaves",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.4,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-planting-leaves-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-planting-walk-3-leaves",
+   "material": "vb-planting-leaves",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.4,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-planting-leaves-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-planting-fill-0-leaves",
+   "material": "vb-planting-leaves",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.4,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-planting-leaves-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-planting-fill-1-leaves",
+   "material": "vb-planting-leaves",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.4,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-planting-leaves-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-planting-fill-2-leaves",
+   "material": "vb-planting-leaves",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.4,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-planting-leaves-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-planting-fill-3-leaves",
+   "material": "vb-planting-leaves",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.4,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-planting-leaves-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-planting-wood",
+   "material": "vb-planting-wood",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.79,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {},
+ "bounds": {
+  "min": [
+   -547.7232666015625,
+   9.289856910705566,
+   1614.9027099609375
+  ],
+  "max": [
+   -155.2928466796875,
+   26.239025115966797,
+   1995.7576904296875
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

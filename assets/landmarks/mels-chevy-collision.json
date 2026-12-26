@@ -1,0 +1,1 @@
+{"version":1,"format":1,"walkable":[],"water":[],"parts":[{"id":"mels-chevy","kind":"zone","file":"mels-chevy-collision.bvhz","encoding":"gzip","bytes":529,"decodedBytes":784,"bounds":{"min":[149.87,0.57,111.82],"max":[155.14,2.21,114.97]},"triangles":24,"vertices":16}]}

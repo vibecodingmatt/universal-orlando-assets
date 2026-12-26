@@ -1,0 +1,1 @@
+{"version":1,"format":1,"walkable":[],"water":[],"parts":[{"id":"central-park-crepes","kind":"zone","file":"central-park-crepes-collision.bvhz","encoding":"gzip","bytes":7307,"decodedBytes":15712,"bounds":{"min":[123.33,-0.51,47.37],"max":[138.13,4.51,71.99]},"triangles":476,"vertices":686}]}

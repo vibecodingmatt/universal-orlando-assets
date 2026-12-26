@@ -1,0 +1,994 @@
+{
+ "version": 2,
+ "place": "vb-cabanas",
+ "land": "volcano-bay",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 926843,
+  "glbBytes": 1751824,
+  "encoding": "gzip",
+  "gpuBytes": 4474876,
+  "kinds": {
+   "TEXCOORD_0 Float32": 1219264,
+   "POSITION Int16 norm": 914448,
+   "NORMAL Int8 norm": 457224,
+   "COLOR_0 Uint8 norm": 457224,
+   "index": 512268
+  },
+  "meshes": 29,
+  "primitives": 29,
+  "vertices": 152408,
+  "triangles": 85378,
+  "rawVertexBytes": 6705952
+ },
+ "textures": [
+  {
+   "id": "vb-cabanas-color",
+   "file": "vb-cabanas-color.ktx2",
+   "top": {
+    "file": "vb-cabanas-color.top.ktx2",
+    "bytes": 315008,
+    "width": 1024,
+    "height": 1024
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 0,
+   "upShare": 0.46,
+   "srcW": 1024,
+   "srcH": 1024,
+   "width": 1024,
+   "height": 1024,
+   "pxPerM": 301,
+   "srcPxPerM": 300.8,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 171379,
+   "gpu": {
+    "desktop": 1398128,
+    "phone": 349552,
+    "astc4": 349552,
+    "etc2": 349552
+   }
+  }
+ ],
+ "collision": [],
+ "meshes": [
+  {
+   "name": "vb-cabanas-body-walled-left-597",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-roof-aqua",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-body-walled-right-627",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-roof-yellow-figure",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-link-H",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-far-H",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-body-open-left-568",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-body-open-right-601",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-roof-yellow",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-link-F",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-far-F",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-link-F34",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-far-F34",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-body-open-left-601",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-link-G",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-far-G",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-link-M",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-far-M",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-body-walled-left-627",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-body-walled-right-597",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-link-N12",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-far-N12",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-link-N34",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-far-N34",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-link-P",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-far-P",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-single-15",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-farsingle-15-yellow",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-cabanas-farsingle-15-aqua",
+   "material": "vb-cabanas",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.45,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-cabanas-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {},
+ "bounds": {
+  "min": [
+   -7.038166522979736,
+   -0.3683556020259857,
+   -5.235000133514404
+  ],
+  "max": [
+   7.010805130004883,
+   11.59000015258789,
+   3.6451034545898438
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

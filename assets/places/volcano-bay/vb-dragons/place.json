@@ -1,0 +1,223 @@
+{
+ "version": 2,
+ "place": "vb-dragons",
+ "land": "volcano-bay",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 765165,
+  "glbBytes": 957848,
+  "encoding": "gzip",
+  "gpuBytes": 2000590,
+  "kinds": {
+   "TEXCOORD_0 Float32": 471184,
+   "POSITION Int16 norm": 404046,
+   "NORMAL Int8 norm": 202023,
+   "COLOR_0 Uint8 norm": 202023,
+   "index": 317268
+  },
+  "meshes": 3,
+  "primitives": 3,
+  "vertices": 67341,
+  "triangles": 52878,
+  "rawVertexBytes": 2895460
+ },
+ "textures": [
+  {
+   "id": "vb-dragons-color",
+   "file": "vb-dragons-color.ktx2",
+   "top": {
+    "file": "vb-dragons-color.top.ktx2",
+    "bytes": 38619,
+    "width": 336,
+    "height": 336
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.21,
+   "upShare": 0.24,
+   "srcW": 512,
+   "srcH": 512,
+   "width": 336,
+   "height": 336,
+   "pxPerM": 1019,
+   "srcPxPerM": 1552.5,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 28584,
+   "gpu": {
+    "desktop": 150928,
+    "phone": 38032,
+    "astc4": 38032,
+    "etc2": 19016
+   }
+  },
+  {
+   "id": "vb-dragons-words-color",
+   "file": "vb-dragons-words-color.ktx2",
+   "top": {
+    "file": "vb-dragons-words-color.top.ktx2",
+    "bytes": 10036,
+    "width": 200,
+    "height": 200
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.23,
+   "upShare": 0.02,
+   "srcW": 512,
+   "srcH": 512,
+   "width": 200,
+   "height": 200,
+   "pxPerM": 1012,
+   "srcPxPerM": 2591.1,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 7291,
+   "gpu": {
+    "desktop": 53728,
+    "phone": 13728,
+    "astc4": 13728,
+    "etc2": 6864
+   }
+  }
+ ],
+ "collision": [],
+ "meshes": [
+  {
+   "name": "vb-dragons",
+   "material": "vb-dragons",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.62,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-dragons-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-dragons-iron",
+   "material": "vb-dragons-iron",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.42,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-dragons-words",
+   "material": "vb-dragons-words",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-dragons-words-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {},
+ "bounds": {
+  "min": [
+   -381.196044921875,
+   12.242280006408691,
+   1688.79248046875
+  ],
+  "max": [
+   -375.1852722167969,
+   13.631386756896973,
+   1689.734619140625
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

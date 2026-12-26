@@ -1,0 +1,1 @@
+{"version":1,"format":1,"walkable":[],"water":[],"parts":[{"id":"streetcar-snacks","kind":"zone","file":"streetcar-snacks-collision.bvhz","encoding":"gzip","bytes":804,"decodedBytes":1392,"bounds":{"min":[-19.94,-0.26,-111.63],"max":[-15.37,2.76,-102.17]},"triangles":48,"vertices":32}]}

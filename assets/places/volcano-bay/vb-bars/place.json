@@ -1,0 +1,753 @@
+{
+ "version": 2,
+ "place": "vb-bars",
+ "land": "volcano-bay",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 535685,
+  "glbBytes": 984096,
+  "encoding": "gzip",
+  "gpuBytes": 3155486,
+  "kinds": {
+   "POSITION Int16 norm": 798408,
+   "COLOR_0 Uint8 norm": 399204,
+   "NORMAL Int8 norm": 399204,
+   "index": 546402,
+   "TEXCOORD_0 Float32": 86928,
+   "TEXCOORD_0 Uint16 norm": 126932
+  },
+  "meshes": 11,
+  "primitives": 12,
+  "vertices": 133068,
+  "triangles": 91067,
+  "rawVertexBytes": 5131240
+ },
+ "textures": [
+  {
+   "id": "vb-dragonlite-color",
+   "file": "vb-dragonlite-color.ktx2",
+   "top": {
+    "file": "vb-dragonlite-color.top.ktx2",
+    "bytes": 10907,
+    "width": 168,
+    "height": 168
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 3.01,
+   "upShare": 0.24,
+   "srcW": 256,
+   "srcH": 256,
+   "width": 168,
+   "height": 168,
+   "pxPerM": 523,
+   "srcPxPerM": 797.1,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 8971,
+   "gpu": {
+    "desktop": 38032,
+    "phone": 9808,
+    "astc4": 9808,
+    "etc2": 4904
+   }
+  },
+  {
+   "id": "vb-dragonlite-hide-color",
+   "file": "vb-dragonlite-hide-color.ktx2",
+   "top": {
+    "file": "vb-dragonlite-hide-color.top.ktx2",
+    "bytes": 4734,
+    "width": 128,
+    "height": 128
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 3.06,
+   "upShare": 0.19,
+   "srcW": 256,
+   "srcH": 256,
+   "width": 128,
+   "height": 128,
+   "pxPerM": 503,
+   "srcPxPerM": 1006.8,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 3678,
+   "gpu": {
+    "desktop": 21872,
+    "phone": 5488,
+    "astc4": 5488,
+    "etc2": 2744
+   }
+  },
+  {
+   "id": "vb-dragonlite-words-color",
+   "file": "vb-dragonlite-words-color.ktx2",
+   "top": {
+    "file": "vb-dragonlite-words-color.top.ktx2",
+    "bytes": 4057,
+    "width": 104,
+    "height": 104
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 3.03,
+   "upShare": 0,
+   "srcW": 256,
+   "srcH": 256,
+   "width": 104,
+   "height": 104,
+   "pxPerM": 527,
+   "srcPxPerM": 1297.3,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 3436,
+   "gpu": {
+    "desktop": 14656,
+    "phone": 3840,
+    "astc4": 3840,
+    "etc2": 1920
+   }
+  },
+  {
+   "id": "vb-barcarve-color",
+   "file": "vb-barcarve-color.ktx2",
+   "top": {
+    "file": "vb-barcarve-color.top.ktx2",
+    "bytes": 272234,
+    "width": 1024,
+    "height": 1728
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 9.5,
+   "upShare": 0.31,
+   "srcW": 1024,
+   "srcH": 1728,
+   "width": 1024,
+   "height": 1728,
+   "pxPerM": 222,
+   "srcPxPerM": 221.5,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 124426,
+   "gpu": {
+    "desktop": 2359424,
+    "phone": 589952,
+    "astc4": 589952,
+    "etc2": 294976
+   }
+  },
+  {
+   "id": "vb-barsign-color",
+   "file": "vb-barsign-color.ktx2",
+   "top": {
+    "file": "vb-barsign-color.top.ktx2",
+    "bytes": 196568,
+    "width": 2048,
+    "height": 640
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 3,
+   "upShare": 0.01,
+   "srcW": 2048,
+   "srcH": 640,
+   "width": 2048,
+   "height": 640,
+   "pxPerM": 395,
+   "srcPxPerM": 395,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 98771,
+   "gpu": {
+    "desktop": 1747792,
+    "phone": 437072,
+    "astc4": 437072,
+    "etc2": 218536
+   }
+  },
+  {
+   "id": "vb-barart-color",
+   "file": "vb-barart-color.ktx2",
+   "top": {
+    "file": "vb-barart-color.top.ktx2",
+    "bytes": 159687,
+    "width": 1024,
+    "height": 720
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 9.77,
+   "upShare": 0,
+   "srcW": 1024,
+   "srcH": 720,
+   "width": 1024,
+   "height": 720,
+   "pxPerM": 161,
+   "srcPxPerM": 161,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 120374,
+   "gpu": {
+    "desktop": 983600,
+    "phone": 246320,
+    "astc4": 246320,
+    "etc2": 246320
+   }
+  },
+  {
+   "id": "vb-barcloth-color",
+   "file": "vb-barcloth-color.ktx2",
+   "top": {
+    "file": "vb-barcloth-color.top.ktx2",
+    "bytes": 46532,
+    "width": 1024,
+    "height": 512
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 10.11,
+   "upShare": 0.58,
+   "srcW": 1024,
+   "srcH": 512,
+   "width": 1024,
+   "height": 512,
+   "pxPerM": 90,
+   "srcPxPerM": 90.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 30683,
+   "gpu": {
+    "desktop": 699088,
+    "phone": 174800,
+    "astc4": 174800,
+    "etc2": 174800
+   }
+  },
+  {
+   "id": "vb-bars-thatch-color",
+   "file": "vb-bars-thatch-color.ktx2",
+   "top": {
+    "file": "vb-bars-thatch-color.top.ktx2",
+    "bytes": 19412,
+    "width": 256,
+    "height": 256
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 10.35,
+   "upShare": 0.67,
+   "srcW": 256,
+   "srcH": 256,
+   "width": 256,
+   "height": 256,
+   "pxPerM": 202,
+   "srcPxPerM": 202.3,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 13164,
+   "gpu": {
+    "desktop": 87408,
+    "phone": 21872,
+    "astc4": 21872,
+    "etc2": 10936
+   }
+  },
+  {
+   "id": "vb-bars-foliage-color",
+   "file": "vb-bars-foliage-color.ktx2",
+   "top": {
+    "file": "vb-bars-foliage-color.top.ktx2",
+    "bytes": 68151,
+    "width": 512,
+    "height": 512
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 9.58,
+   "upShare": 0,
+   "srcW": 512,
+   "srcH": 512,
+   "width": 512,
+   "height": 512,
+   "pxPerM": 252,
+   "srcPxPerM": 252,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 52257,
+   "gpu": {
+    "desktop": 349552,
+    "phone": 87408,
+    "astc4": 87408,
+    "etc2": 87408
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "vb-bars",
+   "bounds": {
+    "min": [
+     -448.41,
+     0,
+     1882.09
+    ],
+    "max": [
+     -448.39,
+     0,
+     1882.12
+    ]
+   },
+   "triangles": 1,
+   "vertices": 3,
+   "nodes": 1,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 230,
+   "decodedBytes": 296,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "vb-bars",
+   "material": "vb-bars",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.79,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-dragonlite-beach",
+   "material": "vb-dragonlite",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.62,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-dragonlite-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-dragonlite-hide-beach",
+   "material": "vb-dragonlite-hide",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.62,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-dragonlite-hide-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-dragonlite-iron-beach",
+   "material": "vb-dragonlite-iron",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.42,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-dragonlite-words-beach",
+   "material": "vb-dragonlite-words",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-dragonlite-words-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-barcarve",
+   "material": "vb-barcarve",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.84,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-barcarve-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-barsign",
+   "material": "vb-barsign",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.84,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-barsign-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-barart",
+   "material": "vb-barart",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-barart-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-barcloth",
+   "material": "vb-barcloth",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.86,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-barcloth-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-bars-thatch",
+   "material": "vb-bars-thatch",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-bars-thatch-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "vb-bars-foliage",
+   "material": "vb-bars-foliage",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.32,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "vb-bars-foliage-color"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {},
+ "bounds": {
+  "min": [
+   -466.6411437988281,
+   9.449999809265137,
+   1677.8173828125
+  ],
+  "max": [
+   -369.35595703125,
+   34.27000045776367,
+   1888.7921142578125
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

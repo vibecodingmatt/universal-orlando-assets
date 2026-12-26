@@ -1,0 +1,1 @@
+{"version":1,"format":1,"walkable":[],"water":[],"parts":[{"id":"mels-rod","kind":"zone","file":"mels-rod-collision.bvhz","encoding":"gzip","bytes":769,"decodedBytes":1248,"bounds":{"min":[135.72,0.43,111.9],"max":[139.67,2.04,114.61]},"triangles":48,"vertices":32}]}

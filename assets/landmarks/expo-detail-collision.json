@@ -1,0 +1,1 @@
+{"version":1,"format":1,"walkable":[],"water":[],"parts":[{"id":"expo-detail","kind":"zone","file":"expo-detail-collision.bvhz","encoding":"gzip","bytes":4301,"decodedBytes":8880,"bounds":{"min":[84.74,-0.76,-292.61],"max":[173.22,6.02,-137.76]},"triangles":352,"vertices":232}]}

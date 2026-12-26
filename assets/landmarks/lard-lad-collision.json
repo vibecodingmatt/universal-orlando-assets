@@ -1,0 +1,1 @@
+{"version":1,"format":1,"walkable":[],"water":[],"parts":[{"id":"lard-lad-solids","kind":"zone","file":"lard-lad-collision.bvhz","encoding":"gzip","bytes":2551,"decodedBytes":5168,"bounds":{"min":[98.49,-0.58,-106.77],"max":[110.11,3.24,-78.22]},"triangles":216,"vertices":124}]}

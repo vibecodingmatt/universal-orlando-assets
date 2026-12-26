@@ -1,0 +1,5 @@
+Lagoon creature body file (creature.glb, creature-phone.glb)
+
+A hand-made fan recreation of the creature of the 1954 film for this personal, non-commercial project. Shape, fins, frills, claws, eyes, skin color
+and relief are our own work, made by script (tools/assets/lagoon-figure). No third-party mesh, texture, picture or font is in the files. Photographs of
+the original suit were used for looking at and measuring only. The character belongs to its owners; the files are not offered for reuse.

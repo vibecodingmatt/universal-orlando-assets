@@ -1,0 +1,1 @@
+{"version":1,"format":1,"walkable":[],"water":[],"parts":[{"id":"springfield-detail","kind":"zone","file":"springfield-detail-collision.bvhz","encoding":"gzip","bytes":10498,"decodedBytes":19808,"bounds":{"min":[92.37,-1.42,-190.58],"max":[129.78,2.99,-95.35]},"triangles":844,"vertices":560}]}

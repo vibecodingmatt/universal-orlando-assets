@@ -1,0 +1,856 @@
+{
+ "version": 2,
+ "place": "toon-wossamotta",
+ "land": "ioa-toon",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 60124,
+  "glbBytes": 119848,
+  "encoding": "gzip",
+  "gpuBytes": 296020,
+  "kinds": {
+   "POSITION Int16 norm": 59712,
+   "NORMAL Int8 norm": 29856,
+   "TEXCOORD_0 Uint16 norm": 9664,
+   "COLOR_0 Uint8 norm": 29124,
+   "index": 47664,
+   "TEXCOORD_0 Float32": 60288
+  },
+  "meshes": 11,
+  "primitives": 11,
+  "vertices": 9952,
+  "triangles": 7944,
+  "rawVertexBytes": 434960
+ },
+ "textures": [
+  {
+   "id": "toon-wossa-word-WOSSAMOTTA-color",
+   "file": "toon-wossa-word-WOSSAMOTTA-color.ktx2",
+   "top": {
+    "file": "toon-wossa-word-WOSSAMOTTA-color.top.ktx2",
+    "bytes": 60877,
+    "width": 1328,
+    "height": 184
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 6.8,
+   "upShare": 0,
+   "srcW": 1331,
+   "srcH": 185,
+   "width": 1328,
+   "height": 184,
+   "pxPerM": 217,
+   "srcPxPerM": 217.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 45480,
+   "gpu": {
+    "desktop": 326960,
+    "phone": 82608,
+    "astc4": 82608,
+    "etc2": 82608
+   }
+  },
+  {
+   "id": "toon-wossa-word-edge-WOSSAMOTTA-color",
+   "file": "toon-wossa-word-edge-WOSSAMOTTA-color.ktx2",
+   "top": {
+    "file": "toon-wossa-word-edge-WOSSAMOTTA-color.top.ktx2",
+    "bytes": 13312,
+    "width": 1328,
+    "height": 184
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 6.8,
+   "upShare": 0,
+   "srcW": 1331,
+   "srcH": 185,
+   "width": 1328,
+   "height": 184,
+   "pxPerM": 217,
+   "srcPxPerM": 217.1,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 17991,
+   "gpu": {
+    "desktop": 326960,
+    "phone": 82608,
+    "astc4": 82608,
+    "etc2": 82608
+   }
+  },
+  {
+   "id": "toon-wossa-word-STADIUM-color",
+   "file": "toon-wossa-word-STADIUM-color.ktx2",
+   "top": {
+    "file": "toon-wossa-word-STADIUM-color.top.ktx2",
+    "bytes": 19416,
+    "width": 808,
+    "height": 160
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.68,
+   "upShare": 0,
+   "srcW": 808,
+   "srcH": 160,
+   "width": 808,
+   "height": 160,
+   "pxPerM": 289,
+   "srcPxPerM": 288.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 19506,
+   "gpu": {
+    "desktop": 172800,
+    "phone": 43520,
+    "astc4": 43520,
+    "etc2": 43520
+   }
+  },
+  {
+   "id": "toon-wossa-word-edge-STADIUM-color",
+   "file": "toon-wossa-word-edge-STADIUM-color.ktx2",
+   "top": {
+    "file": "toon-wossa-word-edge-STADIUM-color.top.ktx2",
+    "bytes": 8446,
+    "width": 808,
+    "height": 160
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 256,
+   "why": "above 15 ft",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 5.68,
+   "upShare": 0,
+   "srcW": 808,
+   "srcH": 160,
+   "width": 808,
+   "height": 160,
+   "pxPerM": 289,
+   "srcPxPerM": 288.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 14933,
+   "gpu": {
+    "desktop": 172800,
+    "phone": 43520,
+    "astc4": 43520,
+    "etc2": 43520
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-toon-wossamotta",
+   "bounds": {
+    "min": [
+     -244.86,
+     4.18,
+     854.26
+    ],
+    "max": [
+     -231.59,
+     7.7,
+     870.55
+    ]
+   },
+   "triangles": 108,
+   "vertices": 116,
+   "nodes": 31,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 1737,
+   "decodedBytes": 3272,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-toon-wossamotta-metal-far",
+   "material": "toon-wossa-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0.5,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-wossamotta-paint-far",
+   "material": "toon-wossa-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.66,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-wossamotta-ink-far",
+   "material": "toon-wossa-ink",
+   "branch": "archetype",
+   "archetype": "ink",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-wossamotta-gloss-far",
+   "material": "toon-wossa-gloss",
+   "branch": "archetype",
+   "archetype": "gloss",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.35,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-wossamotta-word-WOSSAMOTTA",
+   "material": "toon-wossa-word-WOSSAMOTTA",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.45,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-wossa-word-WOSSAMOTTA-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-wossamotta-word-edge-WOSSAMOTTA",
+   "material": "toon-wossa-word-edge-WOSSAMOTTA",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#2a2140",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-wossa-word-edge-WOSSAMOTTA-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-wossamotta-word-STADIUM",
+   "material": "toon-wossa-word-STADIUM",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.5,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-wossa-word-STADIUM-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-wossamotta-word-edge-STADIUM",
+   "material": "toon-wossa-word-edge-STADIUM",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#2b2550",
+    "alphaTest": 0.5,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "toon-wossa-word-edge-STADIUM-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-wossamotta-paint-near",
+   "material": "toon-wossa-paint",
+   "branch": "archetype",
+   "archetype": "paint",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.66,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-wossamotta-metal-near",
+   "material": "toon-wossa-metal",
+   "branch": "archetype",
+   "archetype": "metal",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0.5,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-toon-wossamotta-clear-near",
+   "material": "toon-wossa-clear",
+   "branch": "archetype",
+   "archetype": "clear",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.06,
+    "metalness": 0.3,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": true,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 0.42,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {
+  "center": [
+   -239,
+   861
+  ],
+  "nearM": 150,
+  "nearPhoneM": 85,
+  "near": [
+   "ioa-toon-wossamotta-paint-near",
+   "ioa-toon-wossamotta-metal-near",
+   "ioa-toon-wossamotta-clear-near"
+  ],
+  "marks": [
+   {
+    "name": "mount-wossa-door",
+    "kind": "mount",
+    "at": [
+     -236.55,
+     4.524,
+     857.105
+    ],
+    "out": [
+     -0.674,
+     0,
+     -0.738
+    ],
+    "note": "a character cut-out beside Wossamotta U's door, if 8.4j places one (none in the 2025 frames)"
+   },
+   {
+    "name": "mount-wossa-window-1",
+    "kind": "mount",
+    "at": [
+     -235.498,
+     5.083,
+     856.302
+    ],
+    "out": [
+     -0.98,
+     0,
+     0.201
+    ],
+    "note": "a display window's figures (SMT 2:01 shows characters inside): 8.4j"
+   },
+   {
+    "name": "mount-wossa-window-2",
+    "kind": "mount",
+    "at": [
+     -235.76,
+     5.083,
+     855.028
+    ],
+    "out": [
+     -0.98,
+     0,
+     0.201
+    ],
+    "note": "a display window's figures (SMT 2:01 shows characters inside): 8.4j"
+   },
+   {
+    "name": "mount-wossa-window-3",
+    "kind": "mount",
+    "at": [
+     -234.461,
+     5.05,
+     855.478
+    ],
+    "out": [
+     0.466,
+     0,
+     -0.885
+    ],
+    "note": "a display window's figures (SMT 2:01 shows characters inside): 8.4j"
+   },
+   {
+    "name": "mount-wossa-window-4",
+    "kind": "mount",
+    "at": [
+     -232.78,
+     5.05,
+     856.364
+    ],
+    "out": [
+     0.466,
+     0,
+     -0.885
+    ],
+    "note": "a display window's figures (SMT 2:01 shows characters inside): 8.4j"
+   },
+   {
+    "name": "mount-wossa-pediment",
+    "kind": "mount",
+    "at": [
+     -238.136,
+     13.703,
+     857.741
+    ],
+    "out": [
+     -0.674,
+     0,
+     -0.738
+    ],
+    "note": "any figure over the pediment (none in the 2025 frames): 8.4j"
+   },
+   {
+    "name": "mount-wossa-window-bay",
+    "kind": "mount",
+    "at": [
+     -239.95,
+     5.049,
+     861.226
+    ],
+    "out": [
+     -0.674,
+     0,
+     -0.738
+    ],
+    "note": "the bay's display window figures (smt0135-014 shows a character inside): 8.4j"
+   },
+   {
+    "name": "mount-wossa-drum-door",
+    "kind": "mount",
+    "at": [
+     -243.923,
+     4.485,
+     866.548
+    ],
+    "out": [
+     -0.892,
+     0,
+     0.451
+    ],
+    "note": "a character greeter beside the STADIUM door (4KU 4:20 shows none): 8.4j"
+   },
+   {
+    "name": "mount-wossa-window-drum",
+    "kind": "mount",
+    "at": [
+     -243.763,
+     5.045,
+     862.419
+    ],
+    "out": [
+     -0.783,
+     0,
+     -0.622
+    ],
+    "note": "the drum's display window figures: 8.4j"
+   },
+   {
+    "name": "mount-wossa-drum-rim",
+    "kind": "mount",
+    "at": [
+     -244.615,
+     10.443,
+     862.207
+    ],
+    "out": [
+     -0.849,
+     0,
+     -0.529
+    ],
+    "note": "a character on the STADIUM rim (none in the 2025 frames): 8.4j"
+   }
+  ],
+  "closes": [
+   [
+    -239.27044093295183,
+    859.1156020099997,
+    0.7384527613085274,
+    -0.6743052122858098,
+    0.4,
+    0.4
+   ],
+   [
+    -236.66373897039122,
+    856.7353377435142,
+    0.7384527613085274,
+    -0.6743052122858098,
+    0.4,
+    0.4
+   ],
+   [
+    -240.1188030680278,
+    861.041324390762,
+    0.7384527613085274,
+    -0.6743052122858098,
+    1.4749999999999999,
+    0.8999999999999999
+   ],
+   [
+    -241.9,
+    863.9,
+    1,
+    0,
+    2.85,
+    2.85
+   ]
+  ],
+  "walk": null,
+  "collisionId": "ioa-toon-wossamotta",
+  "stats": {
+   "meshes": 11,
+   "tris": 7944,
+   "nearTris": 1696,
+   "colliders": 108,
+   "words": 2
+  },
+  "eyes": [
+   [
+    -247.5,
+    4.54,
+    858
+   ],
+   [
+    -246.5,
+    4.48,
+    863.5
+   ],
+   [
+    -246.5,
+    4.45,
+    869
+   ],
+   [
+    -244.5,
+    4.62,
+    853.5
+   ],
+   [
+    -241,
+    4.62,
+    853
+   ],
+   [
+    -237.5,
+    4.59,
+    852
+   ],
+   [
+    -233.5,
+    4.51,
+    853.5
+   ],
+   [
+    -237.7,
+    4.52,
+    858.2
+   ],
+   [
+    -240.6,
+    4.5,
+    859.8
+   ],
+   [
+    -244.6,
+    4.51,
+    860
+   ],
+   [
+    -245.2,
+    4.45,
+    866.8
+   ],
+   [
+    -250,
+    4.61,
+    884
+   ]
+  ],
+  "replaced": null,
+  "ground": 4.493,
+  "bake": {
+   "split": 0,
+   "canvases": 4,
+   "shared": 0
+  }
+ },
+ "bounds": {
+  "min": [
+   -245.3920440673828,
+   4.184999942779541,
+   853.9617919921875
+  ],
+  "max": [
+   -231.17471313476562,
+   15.503000259399414,
+   870.6936645507812
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

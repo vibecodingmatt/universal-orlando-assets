@@ -1,0 +1,1 @@
+{"version":1,"format":1,"walkable":[],"water":[],"parts":[{"id":"krusty-burger-sign-solids","kind":"zone","file":"krusty-burger-sign-collision.bvhz","encoding":"gzip","bytes":650,"decodedBytes":1032,"bounds":{"min":[118.84,4.12,-102.4],"max":[119.73,6.8,-99.08]},"triangles":36,"vertices":24}]}

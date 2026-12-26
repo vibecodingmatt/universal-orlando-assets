@@ -1,0 +1,676 @@
+{
+ "version": 2,
+ "place": "jp-terrace",
+ "land": "ioa-jurassic",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 306097,
+  "glbBytes": 745832,
+  "encoding": "gzip",
+  "gpuBytes": 3096286,
+  "kinds": {
+   "_INFO Float32": 495492,
+   "POSITION Int16 norm": 601248,
+   "NORMAL Int8 norm": 300624,
+   "COLOR_0 Uint8 norm": 300576,
+   "index": 443628,
+   "_INFO Int16 norm": 334524,
+   "_INFO Uint16 norm": 18882,
+   "TEXCOORD_0 Uint16 norm": 64
+  },
+  "meshes": 7,
+  "primitives": 7,
+  "vertices": 100208,
+  "triangles": 73938,
+  "rawVertexBytes": 4809728
+ },
+ "textures": [
+  {
+   "id": "boards-color",
+   "file": "boards-color.ktx2",
+   "top": {
+    "file": "boards-color.top.ktx2",
+    "bytes": 219711,
+    "width": 2048,
+    "height": 2048
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 1.26,
+   "upShare": 0,
+   "srcW": 2048,
+   "srcH": 2048,
+   "width": 2048,
+   "height": 2048,
+   "pxPerM": 1022,
+   "srcPxPerM": 1021.8,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 16,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 242937,
+   "gpu": {
+    "desktop": 5592432,
+    "phone": 1398128,
+    "astc4": 1398128,
+    "etc2": 1398128
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "ioa-jurassic-terrace",
+   "bounds": {
+    "min": [
+     -440.44,
+     3.02,
+     864.49
+    ],
+    "max": [
+     -389.64,
+     16.4,
+     931.14
+    ]
+   },
+   "triangles": 54010,
+   "vertices": 35325,
+   "nodes": 15977,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 651922,
+   "decodedBytes": 1259496,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ioa-jurassic-terrace-thatch",
+   "material": "ioa-jurassic-terrace-thatch",
+   "branch": "archetype",
+   "archetype": "thatch",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.97,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-terrace-timber",
+   "material": "ioa-jurassic-terrace-timber",
+   "branch": "archetype",
+   "archetype": "timber",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.82,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-terrace-plain",
+   "material": "ioa-jurassic-terrace-plain",
+   "branch": "archetype",
+   "archetype": "plain",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-terrace-glass",
+   "material": "ioa-jurassic-terrace-glass",
+   "branch": "archetype",
+   "archetype": "glass",
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.08,
+    "metalness": 0.25,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-terrace-soft",
+   "material": "ioa-jurassic-terrace-plain",
+   "branch": "archetype",
+   "archetype": "plain",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-terrace-bushes",
+   "material": "ioa-jurassic-terrace-plain",
+   "branch": "archetype",
+   "archetype": "plain",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "ioa-jurassic-terrace-boards",
+   "material": "ioa-jurassic-terrace-boards",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "noCollide": true
+   },
+   "mat": {
+    "roughness": 0.7,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "boards-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "replaced": [
+   "r17295426",
+   "r17295422",
+   "r17295423",
+   "r17295424",
+   "r17295425",
+   "w985212494",
+   "w985212495",
+   "w985212496",
+   "w985212497",
+   "w985212498",
+   "w985212502",
+   "w985212503",
+   "r17295451",
+   "w985202905"
+  ],
+  "triangles": 73938,
+  "stats": {
+   "posts": 21,
+   "rafters": 112,
+   "mullions": 39,
+   "umbrellas": 8,
+   "plants": 38,
+   "blocks": 110
+  },
+  "planted": {
+   "palms": {},
+   "plants": [
+    [
+     -404.25,
+     4.719,
+     886.816,
+     1.23,
+     0.668,
+     3
+    ],
+    [
+     -403.19,
+     4.719,
+     886.672,
+     0.921,
+     0.601,
+     5
+    ],
+    [
+     -402.695,
+     4.722,
+     886.643,
+     1.2,
+     0.522,
+     0
+    ],
+    [
+     -401.742,
+     4.731,
+     886.62,
+     0.993,
+     0.54,
+     6
+    ],
+    [
+     -401.172,
+     4.725,
+     886.635,
+     0.987,
+     0.644,
+     0
+    ],
+    [
+     -400.261,
+     4.708,
+     886.713,
+     1.169,
+     0.508,
+     3
+    ],
+    [
+     -399.646,
+     4.7,
+     886.668,
+     1.191,
+     0.647,
+     5
+    ],
+    [
+     -398.735,
+     4.687,
+     886.834,
+     0.928,
+     0.605,
+     0
+    ],
+    [
+     -398.152,
+     4.681,
+     887.05,
+     0.936,
+     0.407,
+     6
+    ],
+    [
+     -397.245,
+     4.671,
+     887.325,
+     0.948,
+     0.515,
+     2
+    ],
+    [
+     -396.729,
+     4.665,
+     887.596,
+     0.973,
+     0.635,
+     2
+    ],
+    [
+     -395.906,
+     4.652,
+     887.944,
+     1.01,
+     0.439,
+     5
+    ],
+    [
+     -395.336,
+     4.636,
+     888.144,
+     0.954,
+     0.519,
+     0
+    ],
+    [
+     -394.56,
+     4.597,
+     888.633,
+     1.13,
+     0.737,
+     6
+    ],
+    [
+     -392.078,
+     4.532,
+     890.793,
+     1.213,
+     0.527,
+     0
+    ],
+    [
+     -391.438,
+     4.554,
+     891.551,
+     1.08,
+     0.587,
+     3
+    ],
+    [
+     -391.189,
+     4.561,
+     891.934,
+     1.119,
+     0.73,
+     5
+    ],
+    [
+     -390.623,
+     4.572,
+     892.743,
+     1.008,
+     0.438,
+     0
+    ],
+    [
+     -390.514,
+     4.574,
+     893.212,
+     1.198,
+     0.651,
+     6
+    ],
+    [
+     -390.043,
+     4.576,
+     894.02,
+     1.187,
+     0.774,
+     0
+    ],
+    [
+     -435.58,
+     4.135,
+     892.203,
+     1.013,
+     0.441,
+     3
+    ],
+    [
+     -435.181,
+     4.116,
+     891.317,
+     1.211,
+     0.658,
+     5
+    ],
+    [
+     -434.95,
+     4.122,
+     890.904,
+     1.236,
+     0.806,
+     0
+    ],
+    [
+     -434.452,
+     4.139,
+     890.072,
+     1.175,
+     0.511,
+     6
+    ],
+    [
+     -434.242,
+     4.142,
+     889.631,
+     1.116,
+     0.606,
+     0
+    ],
+    [
+     -433.649,
+     4.148,
+     888.897,
+     1.12,
+     0.73,
+     3
+    ],
+    [
+     -433.519,
+     4.141,
+     888.575,
+     1.213,
+     0.527,
+     2
+    ],
+    [
+     -432.846,
+     4.122,
+     887.668,
+     1.072,
+     0.582,
+     0
+    ],
+    [
+     -432.508,
+     4.115,
+     887.417,
+     0.96,
+     0.626,
+     6
+    ],
+    [
+     -431.812,
+     4.099,
+     886.77,
+     0.944,
+     0.41,
+     0
+    ],
+    [
+     -429.451,
+     4.073,
+     885.083,
+     1.071,
+     0.582,
+     3
+    ],
+    [
+     -428.612,
+     4.052,
+     884.527,
+     0.954,
+     0.622,
+     5
+    ],
+    [
+     -428.2,
+     4.044,
+     884.45,
+     1.03,
+     0.448,
+     0
+    ],
+    [
+     -427.316,
+     4.028,
+     884.008,
+     1.176,
+     0.639,
+     6
+    ],
+    [
+     -426.816,
+     4.037,
+     883.912,
+     1.197,
+     0.781,
+     0
+    ],
+    [
+     -426.004,
+     4.063,
+     883.602,
+     1.205,
+     0.524,
+     2
+    ],
+    [
+     -425.571,
+     4.066,
+     883.51,
+     0.955,
+     0.519,
+     5
+    ],
+    [
+     -424.55,
+     4.072,
+     883.287,
+     1.02,
+     0.665,
+     0
+    ]
+   ]
+  }
+ },
+ "bounds": {
+  "min": [
+   -440.4309997558594,
+   3.0209999084472656,
+   864.4922485351562
+  ],
+  "max": [
+   -389.5087890625,
+   16.395000457763672,
+   931.135986328125
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

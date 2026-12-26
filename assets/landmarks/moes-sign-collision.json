@@ -1,0 +1,1 @@
+{"version":1,"format":1,"walkable":[],"water":[],"parts":[{"id":"moes-sign-solids","kind":"zone","file":"moes-sign-collision.bvhz","encoding":"gzip","bytes":376,"decodedBytes":496,"bounds":{"min":[120.27,2.75,-116.45],"max":[121.93,4.11,-113.79]},"triangles":12,"vertices":8}]}

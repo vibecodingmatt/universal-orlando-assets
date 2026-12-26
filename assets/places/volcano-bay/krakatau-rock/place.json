@@ -1,0 +1,340 @@
+{
+ "version": 2,
+ "place": "krakatau-rock",
+ "land": "volcano-bay",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 1103379,
+  "glbBytes": 1246536,
+  "encoding": "gzip",
+  "gpuBytes": 2913368,
+  "kinds": {
+   "TEXCOORD_0 Float32": 640272,
+   "POSITION Int16 norm": 538368,
+   "NORMAL Int8 norm": 269184,
+   "COLOR_0 Uint8 norm": 358912,
+   "index": 529488,
+   "TEXCOORD_0 Uint16 norm": 38776
+  },
+  "meshes": 2,
+  "primitives": 3,
+  "vertices": 89728,
+  "triangles": 88248,
+  "rawVertexBytes": 4306944
+ },
+ "textures": [
+  {
+   "id": "krakatau-rock-color",
+   "file": "krakatau-rock-color.ktx2",
+   "top": {
+    "file": "krakatau-rock-color.top.ktx2",
+    "bytes": 128235,
+    "width": 704,
+    "height": 704
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.03,
+   "upShare": 0.19,
+   "srcW": 704,
+   "srcH": 704,
+   "width": 704,
+   "height": 704,
+   "pxPerM": 103,
+   "srcPxPerM": 103,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 71464,
+   "gpu": {
+    "desktop": 660992,
+    "phone": 165376,
+    "astc4": 165376,
+    "etc2": 82688
+   }
+  },
+  {
+   "id": "krakatau-rock-normal",
+   "file": "krakatau-rock-normal.ktx2",
+   "top": {
+    "file": "krakatau-rock-normal.top.ktx2",
+    "bytes": 240113,
+    "width": 512,
+    "height": 512
+   },
+   "kind": "normal",
+   "mode": "uastc",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": null,
+   "drawsText": false,
+   "aboveGround": 0.03,
+   "upShare": 0.19,
+   "srcW": 512,
+   "srcH": 512,
+   "width": 512,
+   "height": 512,
+   "pxPerM": 75,
+   "srcPxPerM": 74.9,
+   "srgb": false,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 82094,
+   "gpu": {
+    "desktop": 349552,
+    "phone": 87408,
+    "astc4": 87408,
+    "etc2": 43704
+   }
+  },
+  {
+   "id": "krakatau-rock-emissive",
+   "file": "krakatau-rock-emissive.ktx2",
+   "top": {
+    "file": "krakatau-rock-emissive.top.ktx2",
+    "bytes": 403695,
+    "width": 1104,
+    "height": 1104
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.03,
+   "upShare": 0.19,
+   "srcW": 1104,
+   "srcH": 1104,
+   "width": 1104,
+   "height": 1104,
+   "pxPerM": 162,
+   "srcPxPerM": 161.5,
+   "srgb": true,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 193361,
+   "gpu": {
+    "desktop": 1626288,
+    "phone": 407472,
+    "astc4": 407472,
+    "etc2": 407472
+   }
+  },
+  {
+   "id": "krakatau-rock-roughness",
+   "file": "krakatau-rock-roughness.ktx2",
+   "top": {
+    "file": "krakatau-rock-roughness.top.ktx2",
+    "bytes": 44531,
+    "width": 256,
+    "height": 256
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.03,
+   "upShare": 0.19,
+   "srcW": 256,
+   "srcH": 256,
+   "width": 256,
+   "height": 256,
+   "pxPerM": 37,
+   "srcPxPerM": 37.4,
+   "srgb": false,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 31759,
+   "gpu": {
+    "desktop": 87408,
+    "phone": 21872,
+    "astc4": 21872,
+    "etc2": 21872
+   }
+  },
+  {
+   "id": "krakatau-rock-bump",
+   "file": "krakatau-rock-bump.ktx2",
+   "top": {
+    "file": "krakatau-rock-bump.top.ktx2",
+    "bytes": 45148,
+    "width": 256,
+    "height": 256
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.03,
+   "upShare": 0.19,
+   "srcW": 256,
+   "srcH": 256,
+   "width": 256,
+   "height": 256,
+   "pxPerM": 37,
+   "srcPxPerM": 37.4,
+   "srgb": false,
+   "repeat": true,
+   "anisotropy": 8,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 33156,
+   "gpu": {
+    "desktop": 87408,
+    "phone": 21872,
+    "astc4": 21872,
+    "etc2": 21872
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "krakatau-rock",
+   "bounds": {
+    "min": [
+     -420.26,
+     6.11,
+     1760.85
+    ],
+    "max": [
+     -357.91,
+     67.69,
+     1851.03
+    ]
+   },
+   "triangles": 8429,
+   "vertices": 4207,
+   "nodes": 2485,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 118379,
+   "decodedBytes": 180832,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "krakatau-rock-near",
+   "material": "krakatau-rock",
+   "branch": "archetype",
+   "archetype": "rock",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.93,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "krakatau-rock-color",
+     "normalMap": "krakatau-rock-normal",
+     "emissiveMap": "krakatau-rock-emissive",
+     "roughnessMap": "krakatau-rock-roughness",
+     "bumpMap": "krakatau-rock-bump"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true,
+     "bumpScale": 1
+    }
+   }
+  },
+  {
+   "name": "krakatau-rock-far",
+   "material": "krakatau-rock",
+   "branch": "archetype",
+   "archetype": "rock",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.93,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "map": "krakatau-rock-color",
+     "normalMap": "krakatau-rock-normal",
+     "emissiveMap": "krakatau-rock-emissive",
+     "roughnessMap": "krakatau-rock-roughness",
+     "bumpMap": "krakatau-rock-bump"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true,
+     "bumpScale": 1
+    }
+   }
+  }
+ ],
+ "extra": {},
+ "bounds": {
+  "min": [
+   -420.2625427246094,
+   6.136943817138672,
+   1760.8533935546875
+  ],
+  "max": [
+   -357.9186706542969,
+   67.68714141845703,
+   1851.1448974609375
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "version": 2,
+ "place": "vb-drops",
+ "land": "volcano-bay",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 1296458,
+  "glbBytes": 1662268,
+  "encoding": "gzip",
+  "gpuBytes": 4587839,
+  "kinds": {
+   "POSITION Int16 norm": 1529376,
+   "COLOR_0 Uint8 norm": 764688,
+   "NORMAL Int8 norm": 79029,
+   "index": 679398,
+   "TEXCOORD_0 Uint16 norm": 5972
+  },
+  "meshes": 5,
+  "primitives": 8,
+  "vertices": 254896,
+  "triangles": 113233,
+  "rawVertexBytes": 6445564,
+  "shaped": {
+   "vb-drops-steel": {
+    "normal": "face"
+   },
+   "vb-drops-rock": {
+    "normal": "face"
+   }
+  }
+ },
+ "textures": [],
+ "collision": [
+  {
+   "id": "vb-drops",
+   "bounds": {
+    "min": [
+     -352.41,
+     0,
+     1829.59
+    ],
+    "max": [
+     -352.39,
+     0,
+     1829.62
+    ]
+   },
+   "triangles": 1,
+   "vertices": 3,
+   "nodes": 1,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 233,
+   "decodedBytes": 296,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "vb-drops-flume",
+   "material": "vb-drops-flume",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.27,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "vb-drops-steel",
+   "material": "vb-drops-steel",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.79,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": true,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "vb-drops-water",
+   "material": "vb-drops-water",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.17,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": true,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "vb-drops-rock",
+   "material": "vb-drops-rock",
+   "branch": "standard",
+   "archetype": null,
+   "normal": "face",
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.9,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": true,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "vb-drops-falls",
+   "material": "vb-drops-falls",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.71,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0.37,
+    "side": 2,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {},
+ "bounds": {
+  "min": [
+   -352.48516845703125,
+   8.5600004196167,
+   1829.467041015625
+  ],
+  "max": [
+   -321.6802978515625,
+   22.852067947387695,
+   1865.8470458984375
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

@@ -1,0 +1,1 @@
+helldiver.glb, helldiver-phone.glb: a US Navy Curtiss O2C-1 Helldiver of about 1930, modeled and painted by us in code (tools/assets/helldiver/), measured from photographs that are not included. No downloaded model, drawing or texture is in it. For this personal, non-commercial fan project.

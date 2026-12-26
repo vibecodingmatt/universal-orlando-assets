@@ -1,0 +1,1 @@
+{"version":1,"format":1,"walkable":[],"water":[],"parts":[{"id":"twirl-n-hurl-solids","kind":"zone","file":"twirl-n-hurl-collision.bvhz","encoding":"gzip","bytes":2932,"decodedBytes":6072,"bounds":{"min":[107.54,-2.05,-184.8],"max":[129.08,5.17,-154.84]},"triangles":272,"vertices":160}]}

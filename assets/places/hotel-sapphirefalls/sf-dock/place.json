@@ -1,0 +1,607 @@
+{
+ "version": 2,
+ "place": "sf-dock",
+ "land": "hotel-sapphirefalls",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 279879,
+  "glbBytes": 617376,
+  "encoding": "gzip",
+  "gpuBytes": 1707404,
+  "kinds": {
+   "POSITION Int16 norm": 491772,
+   "NORMAL Int8 norm": 245886,
+   "TEXCOORD_0 Uint16 norm": 32,
+   "index": 232080,
+   "COLOR_0 Uint8 norm": 245862
+  },
+  "meshes": 3,
+  "primitives": 3,
+  "vertices": 81962,
+  "triangles": 38680,
+  "rawVertexBytes": 2950600
+ },
+ "textures": [
+  {
+   "id": "sapphire-lettering-color",
+   "file": "sapphire-lettering-color.ktx2",
+   "top": {
+    "file": "sapphire-lettering-color.top.ktx2",
+    "bytes": 32256,
+    "width": 1792,
+    "height": 448
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "text up close",
+   "hero": false,
+   "lettered": true,
+   "drawsText": true,
+   "aboveGround": 3.83,
+   "upShare": 0,
+   "srcW": 1792,
+   "srcH": 448,
+   "width": 1792,
+   "height": 448,
+   "pxPerM": 552,
+   "srcPxPerM": 552.3,
+   "srgb": true,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 60755,
+   "gpu": {
+    "desktop": 1070624,
+    "phone": 267808,
+    "astc4": 267808,
+    "etc2": 133904
+   }
+  }
+ ],
+ "collision": [
+  {
+   "id": "sf-dock",
+   "bounds": {
+    "min": [
+     -95.42,
+     -1.66,
+     1160.82
+    ],
+    "max": [
+     -54.17,
+     3.34,
+     1205.77
+    ]
+   },
+   "triangles": 584,
+   "vertices": 480,
+   "nodes": 149,
+   "kind": "scene",
+   "file": "collision.bvhz",
+   "bytes": 7897,
+   "decodedBytes": 14264,
+   "encoding": "gzip"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "sf-boards",
+   "material": "sapphire-lettering",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.75,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {
+     "map": "sapphire-lettering-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "sf-dock-bushes",
+   "material": "sf-dock-bushes",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  },
+  {
+   "name": "sf-pavilion",
+   "material": "sf-finishes",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": true,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.8,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 0,
+    "transparent": false,
+    "maps": {},
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": false
+    }
+   }
+  }
+ ],
+ "extra": {
+  "planted": {
+   "palms": {
+    "queen": [
+     [
+      -82.413,
+      -0.89,
+      1188.135,
+      -2.52,
+      0.844,
+      0.674,
+      0.083
+     ],
+     [
+      -66.099,
+      -0.73,
+      1180.984,
+      3.39,
+      0.844,
+      0.822,
+      0.042
+     ],
+     [
+      -67.494,
+      -0.22,
+      1185.483,
+      -1.83,
+      0.844,
+      0.564,
+      0.72
+     ],
+     [
+      -85.579,
+      -0.09,
+      1195.979,
+      -3.81,
+      0.844,
+      0.621,
+      0.481
+     ],
+     [
+      -67.584,
+      0.21,
+      1193.354,
+      2.13,
+      0.844,
+      0.926,
+      0.276
+     ],
+     [
+      -76.85,
+      0.15,
+      1196.087,
+      -2.79,
+      0.844,
+      0.846,
+      0.787
+     ]
+    ]
+   },
+   "plants": [
+    [
+     -74.831,
+     -0.297,
+     1184.426,
+     1.451,
+     0.919,
+     0
+    ],
+    [
+     -74.437,
+     -0.219,
+     1185.365,
+     1.332,
+     0.718,
+     6
+    ],
+    [
+     -73.755,
+     -0.14,
+     1186.152,
+     1.869,
+     1.184,
+     5
+    ],
+    [
+     -73.317,
+     -0.062,
+     1187.068,
+     1.566,
+     0.992,
+     3
+    ],
+    [
+     -78.779,
+     -0.297,
+     1186.502,
+     1.763,
+     1.116,
+     0
+    ],
+    [
+     -78.437,
+     -0.219,
+     1187.468,
+     1.459,
+     0.787,
+     7
+    ],
+    [
+     -77.958,
+     -0.14,
+     1188.363,
+     1.688,
+     1.069,
+     0
+    ],
+    [
+     -77.496,
+     -0.062,
+     1189.266,
+     1.134,
+     0.611,
+     6
+    ],
+    [
+     -74.017,
+     -0.45,
+     1184.222,
+     2.146,
+     1.359,
+     5
+    ],
+    [
+     -72.847,
+     -0.45,
+     1183.677,
+     1.999,
+     1.266,
+     3
+    ],
+    [
+     -71.588,
+     -0.45,
+     1183.31,
+     1.809,
+     1.146,
+     0
+    ],
+    [
+     -70.477,
+     -0.45,
+     1182.648,
+     1.674,
+     0.902,
+     7
+    ],
+    [
+     -69.394,
+     -0.45,
+     1181.929,
+     2.163,
+     1.37,
+     0
+    ],
+    [
+     -68.166,
+     -0.45,
+     1181.501,
+     1.354,
+     0.73,
+     6
+    ],
+    [
+     -67.096,
+     -0.45,
+     1180.757,
+     1.714,
+     1.086,
+     5
+    ],
+    [
+     -67.66,
+     -0.51,
+     1176.812,
+     1.98,
+     1.254,
+     3
+    ],
+    [
+     -66.707,
+     -0.51,
+     1176.593,
+     1.98,
+     1.254,
+     0
+    ],
+    [
+     -65.754,
+     -0.51,
+     1176.374,
+     1.518,
+     0.818,
+     7
+    ],
+    [
+     -64.802,
+     -0.51,
+     1176.154,
+     1.98,
+     1.254,
+     0
+    ],
+    [
+     -80.432,
+     -0.53,
+     1186.373,
+     1.748,
+     0.942,
+     6
+    ],
+    [
+     -81.179,
+     -0.53,
+     1187.227,
+     2.28,
+     1.444,
+     5
+    ],
+    [
+     -81.926,
+     -0.53,
+     1188.082,
+     2.28,
+     1.444,
+     3
+    ],
+    [
+     -82.673,
+     -0.53,
+     1188.936,
+     2.28,
+     1.444,
+     0
+    ],
+    [
+     -83.419,
+     -0.53,
+     1189.79,
+     1.748,
+     0.942,
+     7
+    ],
+    [
+     -81.599,
+     -0.67,
+     1187.728,
+     2.16,
+     1.368,
+     0
+    ],
+    [
+     -82.418,
+     -0.67,
+     1188.972,
+     1.656,
+     0.893,
+     6
+    ],
+    [
+     -83.223,
+     -0.67,
+     1187.846,
+     2.16,
+     1.368,
+     5
+    ],
+    [
+     -65.285,
+     -0.51,
+     1180.577,
+     2.16,
+     1.368,
+     3
+    ],
+    [
+     -66.104,
+     -0.51,
+     1181.821,
+     2.16,
+     1.368,
+     0
+    ],
+    [
+     -66.908,
+     -0.51,
+     1180.695,
+     1.656,
+     0.893,
+     7
+    ],
+    [
+     -66.68,
+     0,
+     1185.076,
+     2.16,
+     1.368,
+     0
+    ],
+    [
+     -67.499,
+     0,
+     1186.32,
+     1.656,
+     0.893,
+     6
+    ],
+    [
+     -68.304,
+     0,
+     1185.194,
+     2.16,
+     1.368,
+     5
+    ],
+    [
+     -84.766,
+     0.13,
+     1195.572,
+     2.16,
+     1.368,
+     3
+    ],
+    [
+     -85.585,
+     0.13,
+     1196.816,
+     2.16,
+     1.368,
+     0
+    ],
+    [
+     -86.389,
+     0.13,
+     1195.69,
+     1.656,
+     0.893,
+     7
+    ],
+    [
+     -66.77,
+     0.43,
+     1192.947,
+     2.16,
+     1.368,
+     0
+    ],
+    [
+     -67.589,
+     0.43,
+     1194.191,
+     1.656,
+     0.893,
+     6
+    ],
+    [
+     -68.393,
+     0.43,
+     1193.065,
+     2.16,
+     1.368,
+     5
+    ],
+    [
+     -76.036,
+     0.37,
+     1195.68,
+     2.16,
+     1.368,
+     3
+    ],
+    [
+     -76.855,
+     0.37,
+     1196.923,
+     2.16,
+     1.368,
+     0
+    ],
+    [
+     -77.659,
+     0.37,
+     1195.798,
+     1.656,
+     0.893,
+     7
+    ]
+   ]
+  }
+ },
+ "bounds": {
+  "min": [
+   -95.44500732421875,
+   -2.700000047683716,
+   1160.7747802734375
+  ],
+  "max": [
+   -54.17738723754883,
+   6.059999942779541,
+   1205.7626953125
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

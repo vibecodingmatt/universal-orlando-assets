@@ -1,0 +1,330 @@
+{
+ "version": 2,
+ "place": "krakatau-falls",
+ "land": "volcano-bay",
+ "glb": {
+  "file": "place.glbz",
+  "bytes": 258046,
+  "glbBytes": 376524,
+  "encoding": "gzip",
+  "gpuBytes": 1054109,
+  "kinds": {
+   "TEXCOORD_0 Float32": 44624,
+   "_INFO Float32": 265312,
+   "POSITION Int16 norm": 163218,
+   "NORMAL Int8 norm": 81609,
+   "index": 207144,
+   "TEXCOORD_0 Uint16 norm": 86500,
+   "COLOR_0 Uint8 norm": 42484
+  },
+  "meshes": 5,
+  "primitives": 5,
+  "vertices": 27203,
+  "triangles": 34524,
+  "rawVertexBytes": 1305744
+ },
+ "textures": [
+  {
+   "id": "kf-water-color",
+   "file": "kf-water-color.ktx2",
+   "top": {
+    "file": "kf-water-color.top.ktx2",
+    "bytes": 104523,
+    "width": 512,
+    "height": 512
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0,
+   "upShare": 0.35,
+   "srcW": 512,
+   "srcH": 512,
+   "width": 512,
+   "height": 512,
+   "pxPerM": 227,
+   "srcPxPerM": 227.3,
+   "srgb": false,
+   "repeat": true,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 71279,
+   "gpu": {
+    "desktop": 349552,
+    "phone": 87408,
+    "astc4": 87408,
+    "etc2": 43704
+   }
+  },
+  {
+   "id": "kf-mist-color",
+   "file": "kf-mist-color.ktx2",
+   "top": {
+    "file": "kf-mist-color.top.ktx2",
+    "bytes": 22529,
+    "width": 512,
+    "height": 512
+   },
+   "kind": "art",
+   "mode": "etc1s",
+   "rule": 512,
+   "why": "within reach",
+   "hero": false,
+   "lettered": false,
+   "drawsText": false,
+   "aboveGround": 0.52,
+   "upShare": 1,
+   "srcW": 512,
+   "srcH": 512,
+   "width": 512,
+   "height": 512,
+   "pxPerM": 415,
+   "srcPxPerM": 415.2,
+   "srgb": false,
+   "repeat": false,
+   "anisotropy": 4,
+   "opaque": true,
+   "rgb": true,
+   "bytes": 15673,
+   "gpu": {
+    "desktop": 349552,
+    "phone": 87408,
+    "astc4": 87408,
+    "etc2": 43704
+   }
+  },
+  {
+   "id": "kf-stone-roughness",
+   "file": "kf-stone-roughness.ktx2",
+   "top": {
+    "file": "kf-stone-roughness.top.ktx2",
+    "bytes": 404260,
+    "width": 1024,
+    "height": 1024
+   },
+   "kind": "text",
+   "mode": "uastc",
+   "rule": 1024,
+   "why": "hero",
+   "hero": true,
+   "lettered": true,
+   "drawsText": false,
+   "aboveGround": 3.28,
+   "upShare": 0.26,
+   "srcW": 1024,
+   "srcH": 1024,
+   "width": 1024,
+   "height": 1024,
+   "pxPerM": 0,
+   "srcPxPerM": 0,
+   "srgb": false,
+   "repeat": true,
+   "anisotropy": 1,
+   "opaque": false,
+   "rgb": false,
+   "bytes": 189333,
+   "gpu": {
+    "desktop": 1398128,
+    "phone": 349552,
+    "astc4": 349552,
+    "etc2": 349552
+   }
+  }
+ ],
+ "collision": [],
+ "meshes": [
+  {
+   "name": "krakatau-falls-water",
+   "material": "kf-water",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {
+    "boundsCoverGpu": true
+   },
+   "mat": {
+    "roughness": 0.4,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": true,
+    "maps": {
+     "map": "kf-water-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   },
+   "renderOrder": 2
+  },
+  {
+   "name": "krakatau-falls-mist",
+   "material": "kf-mist",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "boundsCoverGpu": true
+   },
+   "mat": {
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": true,
+    "maps": {
+     "map": "kf-mist-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "envMapIntensity": 1,
+     "graph": true,
+     "type": "MeshBasicNodeMaterial"
+    }
+   },
+   "renderOrder": 1
+  },
+  {
+   "name": "krakatau-falls-smoke",
+   "material": "kf-smoke",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": false,
+   "visible": true,
+   "userData": {
+    "boundsCoverGpu": true
+   },
+   "mat": {
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": true,
+    "maps": {
+     "map": "kf-mist-color"
+    },
+    "std": {
+     "vertexColors": false,
+     "opacity": 1,
+     "depthWrite": false,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "envMapIntensity": 1,
+     "graph": true,
+     "type": "MeshBasicNodeMaterial"
+    }
+   }
+  },
+  {
+   "name": "krakatau-falls-stones",
+   "material": "kf-stone",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.93,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "roughnessMap": "kf-stone-roughness"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  },
+  {
+   "name": "krakatau-falls-stones-far",
+   "material": "kf-stone",
+   "branch": "standard",
+   "archetype": null,
+   "castShadow": false,
+   "receiveShadow": true,
+   "visible": true,
+   "userData": {},
+   "mat": {
+    "roughness": 0.93,
+    "metalness": 0,
+    "color": "#ffffff",
+    "alphaTest": 0,
+    "side": 2,
+    "transparent": false,
+    "maps": {
+     "roughnessMap": "kf-stone-roughness"
+    },
+    "std": {
+     "vertexColors": true,
+     "opacity": 1,
+     "depthWrite": true,
+     "emissive": "#000000",
+     "emissiveIntensity": 1,
+     "flatShading": false,
+     "envMapIntensity": 1,
+     "graph": true
+    }
+   }
+  }
+ ],
+ "extra": {},
+ "bounds": {
+  "min": [
+   -388.97320556640625,
+   7.761000156402588,
+   1779.97705078125
+  ],
+  "max": [
+   -359.76300048828125,
+   59.797306060791016,
+   1804.0576171875
+  ]
+ },
+ "density": {
+  "hero": 1024,
+  "closeText": 1024,
+  "reach": 512,
+  "high": 256,
+  "normalMax": 512,
+  "maxSide": 2048,
+  "tolerance": 1.25,
+  "highM": 4.5,
+  "roofM": 2.4,
+  "roofShare": 0.5
+ },
+ "rdo": {
+  "text": 2,
+  "normal": 0.5
+ }
+}

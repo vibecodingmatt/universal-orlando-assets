@@ -1,0 +1,6 @@
+hw-bones.bin: skeleton, heart and eyes made from BodyParts3D, (c) The Database Center for Life Science, licensed under CC Attribution 4.0 International
+(https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html), release 4.0. Reduced, joined and mirrored by tools/halloween/bones-build.mjs; colors, flesh and blood are ours.
+lantern/lantern-hand.gzbin, lantern-hand-c, -n, -m.webp: the arm of the MakeHuman base mesh and rig (MakeHuman Community), CC0 1.0, resculpted and painted by us.
+lantern/lantern-skull.gzbin: "Skull - Realistic" (Blender Studio human base meshes: Paul Kotelevets, Tonatiuh de San Julian), CC0 1.0, reduced and split by us.
+lantern/lantern-face.gzbin: the head of the MakeHuman base mesh, CC0 1.0, resculpted by us.
+lantern/lantern-epitaphs.webp: six lines of our own, drawn with IM Fell English SC by Igino Marini (SIL Open Font License 1.1); the font itself is not included.
